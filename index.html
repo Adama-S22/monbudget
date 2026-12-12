@@ -542,6 +542,7 @@
        1. CONSTANTES & OUTILS
        ========================================================================= */
 
+    const APP_VERSION = '2026.12.12-5';                // affichée dans l'onglet Actus pour vérifier la mise à jour
     const VAULT_KEY = 'mon_budget_coffre_v3';          // données chiffrées
     const LEGACY_PLAIN_KEY = 'mon_budget_v2';          // ancienne version non chiffrée (migrée puis effacée)
     const PBKDF2_ITER = 600000;                        // dérivation de clé volontairement lente (anti force brute, code à 6 chiffres)
@@ -1993,7 +1994,7 @@
       NEWS.forEach(n => { counts[n.zone] = (counts[n.zone] || 0) + 1; });
 
       document.getElementById('newsMeta').innerHTML =
-        `${dataStatusHtml()} · ${NEWS.length} brèves · cliquez sur une brève pour l'approfondir`;
+        `${dataStatusHtml()} · ${NEWS.length} brèves · cliquez sur une brève pour l'approfondir · <span class="text-zinc-500">appli v${APP_VERSION}</span>`;
 
       document.getElementById('newsFilters').innerHTML = Object.entries(NEWS_ZONES).map(([key, z]) => `
         <button onclick="setNewsZone('${key}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition ${
@@ -3185,8 +3186,21 @@
       else showToast(msg, 'error');
     });
 
+    // Mise à jour de l'appli : vérifie s'il existe une nouvelle version à chaque ouverture et retour au premier plan
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
-      window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => {}); });
+      let reloadedForUpdate = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (reloadedForUpdate) return;
+        reloadedForUpdate = true;
+        if (!dekKey) location.reload();   // écran verrouillé : on recharge tout de suite
+        else showToast('Nouvelle version de l\'appli installée : elle s\'appliquera à la prochaine ouverture.', 'info');
+      });
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then((reg) => {
+          reg.update().catch(() => {});
+          document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
+        }).catch(() => {});
+      });
     }
 
     window.addEventListener('DOMContentLoaded', () => {
