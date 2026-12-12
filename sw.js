@@ -1,6 +1,6 @@
 // MonBudget — fonctionnement hors ligne. Ne met en cache que le code de l'application et les actus publiques.
 // Les données du budget ne passent jamais par ici : elles restent chiffrées dans le stockage du téléphone.
-const CACHE = 'monbudget-v2';
+const CACHE = 'monbudget-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
