@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T06:45:09",
+ "updatedAt": "2026-12-13T18:41:39",
  "news": [
   {
    "id": "fr-budget-2027-49-3-recettes",
@@ -64,6 +64,30 @@
     {
      "label": "Selectra (11/12/2026)",
      "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
+    }
+   ]
+  },
+  {
+   "id": "fr-croissance-2026-0-2",
+   "zone": "france",
+   "cat": "Croissance",
+   "date": "2026-12-09",
+   "title": "Bercy abaisse sa prévision de croissance 2026 à 0,2 % et cherche 3 à 4 Md€ d'économies",
+   "summary": "Le ministre de l'Économie Roland Lescure a ramené la croissance attendue pour 2026 à 0,2 %, contre 1 % initialement, et à 0,5 % pour 2027.",
+   "details": "C'est la quatrième révision à la baisse de l'année, après 0,9 %, 0,7 % en juillet et 0,5 % en septembre. Le déficit public de 2026 est désormais attendu à 5,4 % du PIB. Le gouvernement maintient malgré tout son objectif de 5 %, ce qui suppose 3 à 4 milliards d'euros de mesures supplémentaires. Le budget 2027 prévoyait déjà 43 milliards d'euros d'efforts.",
+   "figures": [
+    "Croissance 2026 : 0,2 % (contre 1 % prévu au départ)",
+    "Croissance 2027 : 0,5 % (contre 1 %)",
+    "Déficit 2026 attendu : 5,4 % du PIB"
+   ],
+   "sources": [
+    {
+     "label": "La Nouvelle Tribune (09/12/2026)",
+     "url": "https://lanouvelletribune.info/2026/12/france-la-croissance-2026-tombe-de-1-a-02-et-letat-cherche-encore-3-a-4-milliards-deuros/"
+    },
+    {
+     "label": "Eurasia Business News (10/12/2026)",
+     "url": "https://eurasiabusinessnews.com/2026/12/10/france-cuts-its-2026-growth-forecast-to-0-2-as-the-economy-shrinks/"
     }
    ]
   },
@@ -189,26 +213,50 @@
    ]
   },
   {
+   "id": "gh-obligations-2030-2033",
+   "zone": "ghana",
+   "cat": "Dette",
+   "date": "2026-12-12",
+   "title": "Ghana : l'État rouvre ses obligations en cédis 2030 et 2033 à partir de lundi 14 décembre",
+   "summary": "Le Trésor ghanéen remet en vente deux obligations issues de la restructuration de la dette, échéances septembre 2030 et mars 2033, ouvertes aussi aux investisseurs étrangers.",
+   "details": "Les offres sont reçues du lundi 14 décembre à 9 h jusqu'au jeudi 17 décembre vers 15 h, avec un règlement le 21 décembre. La mise minimale est de 50 000 GH¢. Ni le montant recherché ni les rendements n'ont été annoncés. Cette opération suit un premier rachat d'obligations qui a versé 12,89 Md GH¢ et retiré 44,1 % des titres arrivant à échéance en février 2027.",
+   "figures": [
+    "Souscription : 14–17 décembre, règlement le 21",
+    "Mise minimale : 50 000 GH¢",
+    "Rachat précédent : 12,89 Md GH¢ versés"
+   ],
+   "sources": [
+    {
+     "label": "NewsGhana (12/12/2026)",
+     "url": "https://newsghana.com.gh/ghana-to-reopen-2030-and-2033-cedi-bonds-on-monday/"
+    }
+   ]
+  },
+  {
    "id": "af-cedeao-sommet-abuja-eco",
    "zone": "afrique",
    "cat": "CEDEAO",
    "date": "2026-12-13",
-   "title": "CEDEAO : 70e sommet à Abuja ce dimanche, avec l'Eco 2027 et les arriérés de cotisations au menu",
-   "summary": "Les chefs d'État de la CEDEAO se réunissent ce 13 décembre à Abuja sous la présidence du Sénégalais Bassirou Diomaye Faye. La monnaie unique Eco, prévue pour 2027, figure parmi les priorités.",
-   "details": "Ce 70e sommet ordinaire suit la session du Conseil des ministres ouverte le 9 décembre. L'Eco doit être lancé en 2027 avec les pays qui respectent les critères de convergence. Les États membres cumulent environ 873 M$ d'arriérés sur le prélèvement communautaire, selon le président de la Commission Birame Diop. Les dirigeants doivent aussi aborder la brigade antiterroriste, attendue pleinement opérationnelle en juillet 2027, et les négociations avec les pays de l'AES (Burkina Faso, Mali, Niger).",
+   "title": "CEDEAO : à Abuja, les dirigeants veulent un « nouveau cadre » avec l'AES et visent toujours l'Eco en 2027",
+   "summary": "Réunis ce 13 décembre pour leur 70e sommet, les chefs d'État de la CEDEAO ont plaidé pour de nouvelles relations avec le Burkina Faso, le Mali et le Niger. Le Sénégalais Birame Diop a prêté serment à la tête de la Commission.",
+   "details": "Le président en exercice, Bassirou Diomaye Faye, a appelé à « réinventer » l'organisation et à lui donner les moyens de se financer elle-même. Il a relié cette réforme au lancement de la monnaie unique Eco, toujours visé pour 2027. Le dialogue avec l'Alliance des États du Sahel, relancé à Dakar cet automne, doit déboucher sur un accord-cadre de coopération ; les trois pays ont quitté la CEDEAO en janvier 2025. Le général Birame Diop, en fonction depuis le 1er septembre, dirigera la Commission jusqu'en 2030. Avant le sommet, les arriérés des États sur le prélèvement communautaire étaient estimés à environ 873 M$.",
    "figures": [
-    "Eco : lancement visé en 2027",
-    "Arriérés de prélèvement : ≈ 873 M$",
-    "Brigade antiterroriste : opérationnelle visée en juillet 2027"
+    "Eco : lancement toujours visé en 2027",
+    "Mandat de Birame Diop à la Commission : jusqu'en 2030",
+    "Arriérés de prélèvement communautaire : ≈ 873 M$"
    ],
    "sources": [
     {
-     "label": "AfricActu (13/12/2026)",
-     "url": "https://www.africactu.com/politique/sommet-cedeao-abuja-eco-aes/"
+     "label": "Seneweb/AFP (13/12/2026)",
+     "url": "https://www.seneweb.com/fr/news/Diplomatie/sommet-cedeao-diomaye-faye-et-ses-pairs-plaident-pour-un-nouveau-cadre-de-relations-avec-laes_n_999006337.html"
     },
     {
-     "label": "Africaguinee (12/12/2026)",
-     "url": "https://www.africaguinee.com/abuja-securite-eco-dette-les-enjeux-du-sommet-de-cedeao-ce-dimanche/"
+     "label": "Sunugal24 (13/12/2026)",
+     "url": "https://www.sunugal24.net/sommet-cedeao-abuja-diomaye-faye-cedeao-reinventee-birame-diop-serment/"
+    },
+    {
+     "label": "AfricActu (13/12/2026)",
+     "url": "https://www.africactu.com/politique/sommet-cedeao-abuja-eco-aes/"
     }
    ]
   },
