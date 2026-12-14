@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:00:11",
+ "updatedAt": "2026-12-14T08:40:00",
  "news": [
   {
    "id": "fr-budget-2027-49-3-recettes",
@@ -165,6 +165,51 @@
     {
      "label": "Banque du Ghana – CPM de novembre",
      "url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/MPC-Decision-Statement-November-2026-101226.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gh-pib-t3-6-9",
+   "zone": "ghana",
+   "cat": "Croissance",
+   "date": "2026-12-09",
+   "title": "PIB du Ghana : +6,9 % au 3e trimestre, rythme le plus rapide depuis deux ans",
+   "summary": "Le Service statistique du Ghana a publié le 9 décembre une croissance de 6,9 % sur un an au 3e trimestre 2026, portée par les services et l'industrie.",
+   "details": "Entre juillet et septembre 2026, l'économie ghanéenne a progressé de 6,9 % sur un an, contre 5,3 % un an plus tôt et 6 % au 2e trimestre. Les services, qui pèsent près de 43 % du PIB, ont fourni plus de la moitié de la croissance. L'industrie rebondit nettement (+5,7 % contre +0,8 %), tandis que l'agriculture ralentit (+3,8 % contre +8,6 %), plombée par une chute de 17,5 % de la pêche. Hors pétrole, la croissance atteint 6,3 %. Ces chiffres restent provisoires.",
+   "figures": [
+    "PIB T3 2026 : +6,9 % sur un an (5,3 % au T3 2025)",
+    "Hors pétrole : +6,3 %",
+    "Industrie : +5,7 % · agriculture : +3,8 %",
+    "PIB nominal du trimestre : 392,4 Md GH¢ (+13,8 %)"
+   ],
+   "sources": [
+    {
+     "label": "World Today News (10/12/2026)",
+     "url": "https://www.world-today-news.com/ghana-economy-grows-6-9-in-q3-2026-fastest-pace-in-two-years/"
+    },
+    {
+     "label": "Rio Times (10/12/2026)",
+     "url": "https://www.riotimesonline.com/ghana-economy-grows-third-quarter-2026"
+    }
+   ]
+  },
+  {
+   "id": "gh-hausses-prix-selectives",
+   "zone": "ghana",
+   "cat": "Prix",
+   "date": "2026-12-13",
+   "title": "Ghana : des entreprises préparent des hausses de prix ciblées jusqu'au début 2027",
+   "summary": "Face à la remontée des coûts et à la baisse du cédi, des entreprises prévoient d'augmenter certains prix à partir de mi-décembre et au 1er trimestre 2027.",
+   "details": "Selon Business Post, relayé par GhanaWeb, les hausses resteraient ciblées sur certains biens et services. L'indice PMI de novembre montre une huitième hausse mensuelle d'affilée des prix de vente, au plus haut depuis 19 mois. L'inflation des prix à la production est remontée à 5,2 % en octobre. Le cédi est passé d'environ 10,69 à 11,90 GH¢ pour 1 $ en 2026, ce qui renchérit les importations. L'association des commerçants GUTA juge toutefois peu probable une flambée des prix pour les fêtes, les stocks de Noël étant déjà importés.",
+   "figures": [
+    "Inflation à la production : 5,2 % en octobre (1,4 % un an plus tôt)",
+    "Prix de vente (PMI) : 8e mois de hausse, au plus haut depuis 19 mois",
+    "Cédi : ≈ 10,69 → 11,90 GH¢ pour 1 $ en 2026"
+   ],
+   "sources": [
+    {
+     "label": "GhanaWeb (13/12/2026)",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Businesses-prepare-selective-price-increases-from-second-week-of-December-2065785"
     }
    ]
   },
@@ -394,7 +439,7 @@
  ],
  "gold": {
   "asOf": "2026-12-14",
-  "spot": 3705.0,
+  "spot": 3717.0,
   "prevClose": 3727.1,
   "weekAgo": 3794.99,
   "monthAgo": 3877.47,
@@ -484,11 +529,11 @@
   {
    "icon": "💵",
    "title": "Un dollar proche de son plus haut depuis 21 mois",
-   "text": "Le dollar reste ferme, près de son plus haut depuis 21 mois. Lundi matin en Asie, l'once est retombée vers 3 705 $, après un rebond vendredi. Un dollar fort renchérit l'or pour les acheteurs hors des États-Unis.",
+   "text": "Le dollar reste ferme, avec un indice au-dessus de 105. Lundi matin, l'once évoluait autour de 3 717 $, après une baisse d'environ 2 % la semaine dernière ; des achats à bon compte près de 3 700 $ la soutiennent. Un dollar fort renchérit l'or pour les acheteurs hors des États-Unis.",
    "src": [
     [
-     "TMGM",
-     "https://www.tmgm.com/en/analysis/market-news/article/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
+     "Mitrade",
+     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-holds-3700-strong-dollar-headwind"
     ],
     [
      "TMGM",
@@ -583,8 +628,8 @@
  ],
  "goldSources": [
   [
-   "TMGM – or lundi 14/12 (Asie)",
-   "https://www.tmgm.com/en/analysis/market-news/article/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
+   "Mitrade – or du 14/12",
+   "https://www.mitrade.com/insights/commodity-analysis/gold/gold-holds-3700-strong-dollar-headwind"
   ],
   [
    "TMGM – analyse du 14/12",
