@@ -1,28 +1,28 @@
 {
- "updatedAt": "2026-12-14T08:40:00",
+ "updatedAt": "2026-12-14T19:05:00",
  "news": [
   {
-   "id": "fr-budget-2027-49-3-recettes",
+   "id": "fr-budget-2027-censures-rejetees",
    "zone": "france",
    "cat": "Budget",
-   "date": "2026-12-11",
-   "title": "Budget 2027 : Lecornu dégaine un nouveau 49.3 sur les recettes après l'échec de la CMP",
-   "summary": "Après le rejet de deux motions de censure de la gauche, le Premier ministre a engagé la responsabilité du gouvernement sur la partie recettes du projet de loi de finances.",
-   "details": "Députés et sénateurs ne sont pas parvenus à s'entendre en commission mixte paritaire le 9 décembre, au bout d'environ une heure de réunion. Le 11 décembre, deux motions de censure visant le 49.3 sur le budget de la Sécurité sociale ont été repoussées, le RN refusant de les voter. Sébastien Lecornu a ensuite recouru au 49.3 sur la partie recettes du budget de l'État, et la gauche a annoncé de nouvelles motions. Pour compenser l'abandon de la désindexation de la plupart des pensions, le gouvernement prévoit d'abaisser fortement le plafond de l'abattement de 10 % des retraités.",
+   "date": "2026-12-14",
+   "title": "Budget 2027 : quatre motions de censure rejetées, le 49.3 passe sur les dépenses",
+   "summary": "Lundi, l'Assemblée a repoussé quatre motions de censure de la gauche. Les recettes des budgets de l'État et de la Sécu 2027 sont adoptées ; le gouvernement a engagé le 49.3 sur les dépenses.",
+   "details": "Les motions, déposées par les socialistes d'un côté et par LFI, les écologistes et les communistes de l'autre, ont toutes manqué d'environ une centaine de voix, le RN ne les votant pas. De nouvelles motions doivent être examinées mercredi matin, avant un dernier 49.3 le même jour à l'Assemblée. Le gouvernement vise une adoption définitive le 18 décembre, après un passage au Sénat. L'objectif reste un déficit public de 5 % du PIB en 2027.",
    "figures": [
-    "Motion LFI-écolos-communistes : 125 voix sur 288 requises",
-    "Motion socialiste : 172 voix",
-    "Déficit visé en 2027 : 5 % du PIB",
-    "Plafond abattement retraités : 4 439 € → 1 000 € (projet)"
+    "Motions rejetées lundi : 4",
+    "Déficit public visé en 2027 : 5 % du PIB",
+    "Économies demandées à l'État : 11 Md€",
+    "Adoption définitive visée : 18 décembre"
    ],
    "sources": [
     {
-     "label": "Toute l'Europe (11/12/2026)",
-     "url": "https://www.touteleurope.eu/economie-et-social/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/"
+     "label": "Boursorama / AFP (14/12/2026)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6"
     },
     {
-     "label": "Public Sénat (09/12/2026)",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+     "label": "Bulletin des Communes (13/12/2026)",
+     "url": "https://bulletindescommunes.net/semaine-du-14-decembre-2026/"
     }
    ]
   },
@@ -68,6 +68,31 @@
     {
      "label": "Euronext / Reuters (11/12/2026)",
      "url": "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+    }
+   ]
+  },
+  {
+   "id": "fr-prime-noel-15-decembre",
+   "zone": "france",
+   "cat": "Aides",
+   "date": "2026-12-14",
+   "title": "Prime de Noël : versement à partir du mardi 15 décembre, 152,45 € pour une personne seule",
+   "summary": "Les foyers qui touchaient le RSA, l'ASS ou l'AER en novembre recevront automatiquement la prime de Noël à partir du 15 décembre. Les montants n'ont pas changé.",
+   "details": "Plus de 2 millions de foyers sont concernés, pour un coût d'environ 450 M€ pour l'État. Le montant dépend de la composition du foyer : 152,45 € pour une personne seule, 228,68 € pour un couple sans enfant et 320,15 € pour un couple avec deux enfants. Le virement peut mettre quelques jours à apparaître selon les banques. Si les droits ont démarré en décembre, la prime arrive en janvier 2027.",
+   "figures": [
+    "Personne seule : 152,45 €",
+    "Couple avec 2 enfants : 320,15 €",
+    "Bénéficiaires : plus de 2 millions",
+    "Coût pour l'État : 450 M€"
+   ],
+   "sources": [
+    {
+     "label": "Bulletin des Communes (13/12/2026)",
+     "url": "https://bulletindescommunes.net/semaine-du-14-decembre-2026/"
+    },
+    {
+     "label": "MoneyVox (09/11/2026)",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111154/prime-de-noel-2026-c-est-officiel-le-virement-aura-lieu-le-15-decembre"
     }
    ]
   },
@@ -121,46 +146,47 @@
    ]
   },
   {
-   "id": "gh-bog-pas-intervention-fx",
+   "id": "gh-obligations-reouverture",
    "zone": "ghana",
-   "cat": "Banque centrale",
-   "date": "2026-12-09",
-   "title": "La Banque du Ghana ne prévoit pas de vendre des devises en décembre, sauf forte volatilité",
-   "summary": "La banque centrale n'a programmé aucune intervention sur le marché des changes ce mois-ci, mais se dit prête à agir si le cédi devenait trop instable.",
-   "details": "Cette décision découle de son nouveau cadre d'opérations de change, qui cherche à concilier accumulation de réserves et stabilité du cédi. La monnaie subit une demande accrue de dollars de la part des entreprises en fin d'année. Selon la presse locale, le cédi a perdu un peu plus de 12 % face au dollar depuis janvier, et le marché interbancaire a traité en moyenne 12 M$ par jour en novembre.",
+   "cat": "Dette",
+   "date": "2026-12-14",
+   "title": "Ghana : l'État rouvre deux obligations en cédis après quatre adjudications de bons ratées",
+   "summary": "Le Trésor rouvre des obligations à 4 et 7 ans du 14 au 17 décembre, alors que les dernières adjudications de bons du Trésor n'ont pas atteint leurs objectifs.",
+   "details": "Les obligations concernées arrivent à échéance en septembre 2030 et en mars 2033 ; aucun montant cible n'a été annoncé et le règlement est prévu le 21 décembre. Lors de la dernière adjudication, l'État n'a levé que 4,75 Md GH¢ sur 9,63 Md visés, quatrième semaine de suite sous l'objectif. Le taux à 91 jours est remonté à 4,73 %. La dette de l'administration centrale atteignait 47,53 % du PIB en octobre.",
    "figures": [
-    "Dépréciation depuis janvier : 12,18 %",
-    "Fin novembre : 11,90 GH¢ pour 1 $",
-    "Volume interbancaire novembre : 242 M$"
+    "Levée de bons : 4,75 Md GH¢ sur 9,63 Md visés",
+    "Bon à 91 jours : 4,73 % (contre 4,54 %)",
+    "Dette publique : 47,53 % du PIB (octobre)",
+    "Mise minimale : 50 000 GH¢"
    ],
    "sources": [
     {
-     "label": "Adom Online (09/12/2026)",
-     "url": "https://www.adomonline.com/bog-rules-out-planned-fx-intermediation-in-december-but-stands-ready-to-curb-volatility/"
+     "label": "MyJoyOnline / B&FT (14/12/2026)",
+     "url": "https://www.myjoyonline.com/bond-reopening-to-test-investor-appetite-amid-domestic-financing-pressures/"
     }
    ]
   },
   {
-   "id": "gh-cedi-bog-11-96",
+   "id": "gh-cedi-bog-14-12",
    "zone": "ghana",
    "cat": "Change",
-   "date": "2026-12-11",
-   "title": "Cédi : 11,96 GH¢ pour 1 $ à l'interbancaire, 12,55 GH¢ dans les bureaux de change",
-   "summary": "Le 11 décembre, la Banque du Ghana affichait 11,96 GH¢ pour 1 $ et 12,92 GH¢ pour 1 €. L'écart avec les bureaux de change reste d'environ 0,6 GH¢ par dollar.",
-   "details": "Dans les bureaux de change, le dollar se négociait entre 12,30 et 12,55 GH¢ et l'euro entre 12,89 et 13,66 GH¢. Début décembre, le cédi s'est légèrement affaibli face au dollar mais s'est raffermi face à l'euro et à la livre. Lors de son comité de novembre, la Banque du Ghana a abaissé son taux directeur de 14 % à 11 %.",
+   "date": "2026-12-14",
+   "title": "Cédi : 11,84 GH¢ pour 1 $ à la Banque du Ghana, les banques vendent autour de 12,30 GH¢",
+   "summary": "Lundi, le taux moyen de la Banque du Ghana était de 11,8359 GH¢ pour 1 $ et de 12,7657 GH¢ pour 1 €. Dans les banques commerciales, le dollar se vend entre 12,30 et 12,35 GH¢.",
+   "details": "Au guichet, Absa vend le dollar à 12,30 GH¢ et CalBank à 12,35 GH¢ ; l'euro s'y vend entre 13,25 et 13,59 GH¢. Les taux des agences et des bureaux de change peuvent différer des taux affichés. La livre sterling vaut 15,29 GH¢ au taux moyen de la Banque du Ghana. En novembre, la Banque du Ghana a abaissé son taux directeur de 14 % à 11 %.",
    "figures": [
-    "BoG : 1 $ = 11,96 GH¢ · 1 € = 12,92 GH¢ (11/12)",
-    "Bureaux : 12,30 / 12,55 GH¢ pour 1 $",
+    "BoG : 1 $ = 11,8359 GH¢ · 1 € = 12,7657 GH¢ (14/12)",
+    "Banques : 1 $ vendu 12,30–12,35 GH¢",
     "Taux directeur BoG : 11 % (contre 14 %)"
    ],
    "sources": [
     {
-     "label": "Modern Ghana (11/12/2026)",
-     "url": "https://www.modernghana.com/news/1552678/december-11-cedi-trades-at-gh1255-on-forex-mark.amp"
+     "label": "Pulse Ghana (14/12/2026)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-14-2026121407021368740"
     },
     {
-     "label": "MyJoyOnline (08/12/2026)",
-     "url": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/"
+     "label": "3News (14/12/2026)",
+     "url": "https://3news.com/business/finance/dollar-rate-today-14-december-2026"
     },
     {
      "label": "Banque du Ghana – CPM de novembre",
@@ -332,22 +358,22 @@
    "zone": "monde",
    "cat": "G20",
    "date": "2026-12-14",
-   "title": "G20 à Miami lundi et mardi : commerce et IA au menu, nouvelle rencontre Trump–Xi",
-   "summary": "Donald Trump accueille les dirigeants du G20 dans son complexe de Doral. Washington veut recentrer le sommet sur l'économie, et une prolongation de la trêve commerciale avec Pékin est possible.",
-   "details": "Xi Jinping doit y rencontrer Donald Trump pour la quatrième fois cette année. Vladimir Poutine a décliné l'invitation et sera représenté par Sergueï Lavrov ; l'Afrique du Sud, pourtant membre du G20, a été écartée. Quinze pays non membres, dont le Qatar et les Émirats, ont été invités. L'Ukraine et l'Iran pourraient être évoqués en marge, sans avancée attendue.",
+   "title": "G20 de Miami : la croissance et la dérégulation ouvrent le sommet, énergie et IA mardi",
+   "summary": "Le sommet s'est ouvert lundi au complexe Trump National Doral. Les discussions sur le climat et les questions sociales ont été écartées à l'initiative de Donald Trump.",
+   "details": "La première séance porte sur la croissance, la dérégulation, l'investissement et la compétitivité. Mardi sont prévues une séance sur la sécurité énergétique et les voies maritimes, puis une autre sur l'IA (normes, propriété intellectuelle, chaînes d'approvisionnement). La signature d'un accord commercial entre les États-Unis et le Vietnam est attendue, et un accord de principe avec l'Inde pourrait être annoncé. Xi Jinping est présent ; Vladimir Poutine doit intervenir par vidéo.",
    "figures": [
     "Dates : lundi 14 et mardi 15 décembre",
-    "Pays invités hors G20 : 15",
-    "4e rencontre Trump–Xi en 2026"
+    "Accord commercial États-Unis–Vietnam attendu",
+    "Climat et questions sociales retirés de l'ordre du jour"
    ],
    "sources": [
     {
-     "label": "La Libre / AFP (11/12/2026)",
-     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/"
+     "label": "Ukrinform (14/12/2026)",
+     "url": "https://www.ukrinform.net/rubric-polytics/4195172-g20-summit-opens-in-miami-with-leaders-to-discuss-economy-energy-and-ai.html"
     },
     {
-     "label": "Euronext / Reuters (11/12/2026)",
-     "url": "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+     "label": "Al Jazeera (14/12/2026)",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
     }
    ]
   },
@@ -439,12 +465,12 @@
  ],
  "gold": {
   "asOf": "2026-12-14",
-  "spot": 3717.0,
-  "prevClose": 3727.1,
-  "weekAgo": 3794.99,
-  "monthAgo": 3877.47,
+  "spot": 3656.99,
+  "prevClose": 3721.05,
+  "weekAgo": 3767.99,
+  "monthAgo": 3875.68,
   "yearAgo": 4274.36,
-  "low52": 3538.61,
+  "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
   "monthly": [
@@ -504,11 +530,11 @@
    ]
   ],
   "fx": {
-   "EUR": 0.925926,
-   "GHS": 11.96,
-   "XOF": 607.3676
+   "EUR": 0.927164,
+   "GHS": 11.8359,
+   "XOF": 608.1798
   },
-  "fxNote": "EUR/USD fin de semaine du 11/12 : ≈ 1,08 (FXStreet) · Banque du Ghana, 11/12 : 1 $ = 11,96 GH¢, 1 € = 12,92 GH¢ · 1 € = 655,957 F CFA",
+  "fxNote": "Banque du Ghana, 14/12 : 1 $ = 11,8359 GH¢, 1 € = 12,7657 GH¢ (soit 1 € ≈ 1,0786 $) · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -816,49 +842,53 @@
   {
    "icon": "🏦",
    "title": "Une Fed qui promet encore des hausses",
-   "text": "Après sa hausse à 4,00–4,25 % le 9 décembre, la Fed prévoit un taux de 4,6 % fin 2027. Les marchés donnent plus de 80 % de chances à une nouvelle hausse en janvier, ce qui pèse sur l'or, qui ne rapporte pas d'intérêts.",
+   "text": "Après sa hausse à 4,00–4,25 % le 9 décembre, la Fed prévoit un taux de 4,6 % fin 2027. Les marchés donnent environ 84 % de chances à une nouvelle hausse en janvier, et le rendement à 10 ans américain avoisine 4,9 %. Cela pèse sur l'or, qui ne rapporte pas d'intérêts.",
    "src": [
     [
      "Stock Analysis",
      "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
     ],
     [
-     "TMGM",
-     "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-slides-back-to-3-700-as-fed-hike-bets-and-bullish-usd-continue-to-cap-upside-202612140454"
+     "ROIC.ai",
+     "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
+    ],
+    [
+     "Invezz",
+     "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
     ]
    ]
   },
   {
    "icon": "💵",
-   "title": "Un dollar proche de son plus haut depuis 21 mois",
-   "text": "Le dollar reste ferme, avec un indice au-dessus de 105. Lundi matin, l'once évoluait autour de 3 717 $, après une baisse d'environ 2 % la semaine dernière ; des achats à bon compte près de 3 700 $ la soutiennent. Un dollar fort renchérit l'or pour les acheteurs hors des États-Unis.",
+   "title": "Un dollar au plus haut depuis 21 mois",
+   "text": "L'indice du dollar évolue autour de 105,7–105,8, près de son plus haut depuis 21 mois. Lundi, l'once est passée sous 3 700 $ et touchait environ 3 657 $ vers 17 h GMT, en baisse de près de 2 % sur la journée. Un dollar fort renchérit l'or pour les acheteurs hors des États-Unis.",
    "src": [
     [
-     "Mitrade",
-     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-holds-3700-strong-dollar-headwind"
+     "ROIC.ai",
+     "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
     ],
     [
-     "TMGM",
-     "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-slides-back-to-3-700-as-fed-hike-bets-and-bullish-usd-continue-to-cap-upside-202612140454"
+     "Invezz",
+     "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
+    ],
+    [
+     "The Company Chronicle",
+     "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
     ]
    ]
   },
   {
    "icon": "🛢️",
-   "title": "Le pétrole en baisse calme les craintes d'inflation",
-   "text": "Jeudi, l'or avait chuté de 3,9 % à 3 683 $. Vendredi, la chute du pétrole à son plus bas depuis août et le repli des rendements américains l'ont fait remonter vers 3 727 $, malgré une baisse sur la semaine.",
+   "title": "Le pétrole repart et ravive les craintes d'inflation",
+   "text": "Après sa chute de vendredi, le Brent remontait lundi vers 85–87 $ le baril. Un pétrole plus cher peut entretenir l'inflation et donc les attentes de nouvelles hausses de taux, ce qui pèse sur l'or.",
    "src": [
     [
-     "Kitco",
-     "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+     "ROIC.ai",
+     "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
     ],
     [
-     "Kitco / Reuters",
-     "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
-    ],
-    [
-     "MetalCharts",
-     "https://metalcharts.org/market-report/2026-12-10"
+     "The Company Chronicle",
+     "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
     ]
    ]
   },
@@ -930,32 +960,32 @@
  ],
  "goldSources": [
   [
-   "Mitrade – or du 14/12",
-   "https://www.mitrade.com/insights/commodity-analysis/gold/gold-holds-3700-strong-dollar-headwind"
+   "MetalCharts – clôtures 2026",
+   "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   [
-   "TMGM – analyse du 14/12",
-   "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-slides-back-to-3-700-as-fed-hike-bets-and-bullish-usd-continue-to-cap-upside-202612140454"
+   "ROIC.ai – or du 14/12 (17 h GMT)",
+   "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
   ],
   [
-   "Kitco – clôture du 11/12",
-   "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+   "Yahoo Finance – or du 14/12",
+   "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html"
   ],
   [
-   "Kitco / Reuters – 11/12",
-   "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+   "Invezz – or du 14/12",
+   "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
   ],
   [
-   "MetalCharts – séance du 10/12",
-   "https://metalcharts.org/market-report/2026-12-10"
+   "The Company Chronicle – dollar et or",
+   "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
   ],
   [
-   "FXStreet – EUR/USD du 11/12",
-   "https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501"
+   "Pulse Ghana – taux BoG du 14/12",
+   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-14-2026121407021368740"
   ],
   [
-   "Modern Ghana – taux BoG du 11/12",
-   "https://www.modernghana.com/news/1552678/december-11-cedi-trades-at-gh1255-on-forex-mark.amp"
+   "3News – taux du 14/12",
+   "https://3news.com/business/finance/dollar-rate-today-14-december-2026"
   ],
   [
    "Banque du Ghana – CPM de novembre",
