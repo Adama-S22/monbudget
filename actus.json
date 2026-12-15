@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T19:05:00",
+ "updatedAt": "2026-12-15T07:05:00",
  "news": [
   {
    "id": "fr-budget-2027-censures-rejetees",
@@ -167,22 +167,27 @@
    ]
   },
   {
-   "id": "gh-cedi-bog-14-12",
+   "id": "gh-cedi-bog-15-12",
    "zone": "ghana",
    "cat": "Change",
-   "date": "2026-12-14",
-   "title": "Cédi : 11,84 GH¢ pour 1 $ à la Banque du Ghana, les banques vendent autour de 12,30 GH¢",
-   "summary": "Lundi, le taux moyen de la Banque du Ghana était de 11,8359 GH¢ pour 1 $ et de 12,7657 GH¢ pour 1 €. Dans les banques commerciales, le dollar se vend entre 12,30 et 12,35 GH¢.",
-   "details": "Au guichet, Absa vend le dollar à 12,30 GH¢ et CalBank à 12,35 GH¢ ; l'euro s'y vend entre 13,25 et 13,59 GH¢. Les taux des agences et des bureaux de change peuvent différer des taux affichés. La livre sterling vaut 15,29 GH¢ au taux moyen de la Banque du Ghana. En novembre, la Banque du Ghana a abaissé son taux directeur de 14 % à 11 %.",
+   "date": "2026-12-15",
+   "title": "Cédi : le dollar grimpe à 11,97 GH¢ à la Banque du Ghana, +1,1 % en une séance",
+   "summary": "Selon les taux publiés mardi (clôture de lundi), 1 $ vaut en moyenne 11,97 GH¢ et 1 € 12,86 GH¢ à la Banque du Ghana. Les banques commerciales vendaient le dollar autour de 12,30–12,35 GH¢ lundi.",
+   "details": "Le taux moyen du dollar est passé de 11,84 GH¢ vendredi à 11,97 GH¢ lundi, soit environ 1,1 % de plus en une séance ; l'euro a progressé d'environ 0,75 % et la livre d'environ 0,7 %. Lundi matin, Absa vendait le dollar à 12,30 GH¢ et CalBank à 12,35 GH¢, l'euro se vendant entre 13,25 et 13,59 GH¢ au guichet. Les taux des banques et des bureaux de change peuvent différer de ceux de la Banque du Ghana. En novembre, la Banque du Ghana a abaissé son taux directeur de 14 % à 11 %.",
    "figures": [
-    "BoG : 1 $ = 11,8359 GH¢ · 1 € = 12,7657 GH¢ (14/12)",
-    "Banques : 1 $ vendu 12,30–12,35 GH¢",
+    "BoG (14/12) : 1 $ = 11,9700 GH¢ · 1 € = 12,8620 GH¢",
+    "Dollar : ≈ +1,13 % par rapport au 11/12",
+    "Banques (14/12) : 1 $ vendu 12,30–12,35 GH¢",
     "Taux directeur BoG : 11 % (contre 14 %)"
    ],
    "sources": [
     {
-     "label": "Pulse Ghana (14/12/2026)",
-     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-14-2026121407021368740"
+     "label": "Banque du Ghana – taux interbancaires (14/12/2026)",
+     "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
+    },
+    {
+     "label": "Pulse Ghana (15/12/2026)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-exchange-rates-december-15-2026121506374223285"
     },
     {
      "label": "3News (14/12/2026)",
@@ -378,26 +383,27 @@
    ]
   },
   {
-   "id": "mo-petrole-wti-chute",
+   "id": "mo-petrole-houthis-rebond",
    "zone": "monde",
    "cat": "Pétrole",
-   "date": "2026-12-11",
-   "title": "Pétrole : le WTI chute d'environ 6 % à 77,20 $, au plus bas depuis août",
-   "summary": "Le brut américain a fortement reculé vendredi, ce qui a apaisé les craintes d'inflation et fait baisser les rendements obligataires américains.",
-   "details": "Le baril de WTI a clôturé à 77,20 $, en baisse d'environ 6 % sur la séance, son plus bas niveau depuis août. Le rendement à 10 ans américain a reculé de 4 points de base, à un plus bas de deux semaines. Pour plusieurs analystes, ce repli réduit la pression inflationniste et a aidé l'or à rebondir en fin de semaine.",
+   "date": "2026-12-14",
+   "title": "Pétrole : le Brent rebondit vers 85,7 $ après des attaques houthies contre des sites saoudiens",
+   "summary": "Après une chute d'environ 6 % vendredi, le pétrole est reparti en hausse lundi, les Houthis revendiquant des frappes contre le port de Djeddah et un oléoduc saoudien.",
+   "details": "Lundi matin, le Brent gagnait environ 1,1 % à 85,68 $ le baril et le WTI environ 0,9 % à 77,91 $. Vendredi, les deux références étaient tombées à leur plus bas depuis août, avec une perte hebdomadaire de plus de 7 %. Samedi, les Houthis ont dit avoir mené cinq opérations contre des cibles saoudiennes, dont le port de Djeddah et une station de pompage de l'oléoduc Est-Ouest. Vendredi, l'Agence internationale de l'énergie a réduit de plus d'un tiers sa prévision d'excédent pétrolier pour 2027.",
    "figures": [
-    "WTI : 77,20 $ (≈ -6 % vendredi)",
-    "Plus bas depuis août",
-    "Taux US à 10 ans : -4 points de base"
+    "Brent : 85,68 $ (≈ +1,1 %) lundi matin",
+    "WTI : 77,91 $ (≈ +0,9 %)",
+    "Vendredi : ≈ -6 %, plus bas depuis août",
+    "AIE : excédent 2027 réduit de plus d'un tiers"
    ],
    "sources": [
     {
-     "label": "Kitco (11/12/2026)",
-     "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+     "label": "BOE Report / Reuters (14/12/2026)",
+     "url": "https://boereport.com/2026/12/14/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks/"
     },
     {
-     "label": "Kitco / Reuters (11/12/2026)",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+     "label": "Mitrade (15/12/2026)",
+     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
     }
    ]
   },
@@ -464,10 +470,10 @@
   }
  ],
  "gold": {
-  "asOf": "2026-12-14",
-  "spot": 3656.99,
-  "prevClose": 3721.05,
-  "weekAgo": 3767.99,
+  "asOf": "2026-12-15",
+  "spot": 3674.0,
+  "prevClose": 3663.79,
+  "weekAgo": 3762.77,
   "monthAgo": 3875.68,
   "yearAgo": 4274.36,
   "low52": 3520.57,
@@ -530,11 +536,11 @@
    ]
   ],
   "fx": {
-   "EUR": 0.927164,
-   "GHS": 11.8359,
-   "XOF": 608.1798
+   "EUR": 0.930648,
+   "GHS": 11.97,
+   "XOF": 610.4653
   },
-  "fxNote": "Banque du Ghana, 14/12 : 1 $ = 11,8359 GH¢, 1 € = 12,7657 GH¢ (soit 1 € ≈ 1,0786 $) · 1 € = 655,957 F CFA",
+  "fxNote": "Banque du Ghana, clôture du 14/12 : 1 $ = 11,9700 GH¢, 1 € = 12,8620 GH¢ (soit 1 € ≈ 1,0745 $) · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -831,6 +837,10 @@
    [
     "2026-12-11",
     3721.05
+   ],
+   [
+    "2026-12-14",
+    3663.79
    ]
   ],
   "dailySource": [
@@ -860,35 +870,35 @@
   },
   {
    "icon": "💵",
-   "title": "Un dollar au plus haut depuis 21 mois",
-   "text": "L'indice du dollar évolue autour de 105,7–105,8, près de son plus haut depuis 21 mois. Lundi, l'once est passée sous 3 700 $ et touchait environ 3 657 $ vers 17 h GMT, en baisse de près de 2 % sur la journée. Un dollar fort renchérit l'or pour les acheteurs hors des États-Unis.",
+   "title": "Un dollar fort et des taux qui montent",
+   "text": "Lundi, l'or a clôturé vers 3 664 $ l'once, en baisse d'environ 2 % sur la séance. Mardi matin, il remontait vers 3 674 $ après un plus bas d'environ 3 654 $ dans la nuit. Les marchés donnent environ 85 % de chances à une nouvelle hausse de la Fed en janvier, ce qui soutient le dollar et pèse sur l'or.",
    "src": [
     [
-     "ROIC.ai",
-     "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
+     "MetalCharts",
+     "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "Invezz",
-     "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
+     "Yahoo Finance",
+     "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html"
     ],
     [
-     "The Company Chronicle",
-     "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
+     "Mitrade",
+     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
     ]
    ]
   },
   {
    "icon": "🛢️",
-   "title": "Le pétrole repart et ravive les craintes d'inflation",
-   "text": "Après sa chute de vendredi, le Brent remontait lundi vers 85–87 $ le baril. Un pétrole plus cher peut entretenir l'inflation et donc les attentes de nouvelles hausses de taux, ce qui pèse sur l'or.",
+   "title": "Le pétrole repart avec les tensions dans le Golfe",
+   "text": "Après sa chute de vendredi, le Brent est remonté lundi vers 85,7 $ le baril, après des attaques revendiquées par les Houthis contre des sites saoudiens. Un pétrole plus cher peut entretenir l'inflation, donc les attentes de hausses de taux, ce qui pèse sur l'or.",
    "src": [
     [
-     "ROIC.ai",
-     "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
+     "BOE Report / Reuters",
+     "https://boereport.com/2026/12/14/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks/"
     ],
     [
-     "The Company Chronicle",
-     "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
+     "Mitrade",
+     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
     ]
    ]
   },
@@ -904,6 +914,17 @@
     [
      "Euronext / Reuters",
      "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+    ]
+   ]
+  },
+  {
+   "icon": "🇰🇷",
+   "title": "Les banques centrales continuent d'acheter",
+   "text": "Selon le Conseil mondial de l'or, la Banque de Corée a acheté de l'or physique pour la première fois en 13 ans, environ 0,35 tonne, portant ses réserves à 104,75 tonnes. Les achats des banques centrales restent un soutien de long terme, même si les ETF or ont perdu environ 1,6 Md$ en novembre.",
+   "src": [
+    [
+     "USAGOLD (14/12/2026)",
+     "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
     ]
    ]
   }
@@ -972,20 +993,8 @@
    "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html"
   ],
   [
-   "Invezz – or du 14/12",
-   "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
-  ],
-  [
    "The Company Chronicle – dollar et or",
    "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
-  ],
-  [
-   "Pulse Ghana – taux BoG du 14/12",
-   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-14-2026121407021368740"
-  ],
-  [
-   "3News – taux du 14/12",
-   "https://3news.com/business/finance/dollar-rate-today-14-december-2026"
   ],
   [
    "Banque du Ghana – CPM de novembre",
@@ -1006,6 +1015,18 @@
   [
    "Stock Analysis – décision de la Fed",
    "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+  ],
+  [
+   "Mitrade – or du 15/12",
+   "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
+  ],
+  [
+   "USAGOLD – marché du 14/12",
+   "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
+  ],
+  [
+   "Banque du Ghana – taux du 14/12",
+   "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
   ]
  ]
 }
