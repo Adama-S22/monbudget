@@ -1028,5 +1028,160 @@
    "Banque du Ghana – taux du 14/12",
    "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
   ]
- ]
+ ],
+ "coinPremiums": {
+  "asOf": "2026-12-14",
+  "items": {
+   "nap20": {
+    "buy": [
+     0.2,
+     3.1
+    ],
+    "sell": [
+     -6.0,
+     0.2
+    ]
+   },
+   "vreneli": {
+    "buy": [
+     1.6,
+     6.0
+    ],
+    "sell": [
+     -6.0,
+     1.6
+    ]
+   },
+   "pesos50": {
+    "buy": [
+     -0.3,
+     4.0
+    ],
+    "sell": [
+     -3.0,
+     -0.3
+    ]
+   },
+   "usd20": {
+    "buy": [
+     4.6,
+     6.0
+    ],
+    "sell": [
+     -3.7,
+     4.6
+    ]
+   },
+   "souv": {
+    "buy": [
+     -0.2,
+     6.0
+    ],
+    "sell": [
+     -3.9,
+     -0.2
+    ]
+   },
+   "kru1": {
+    "buy": [
+     3.0,
+     4.0
+    ],
+    "sell": [
+     -3.0,
+     3.0
+    ]
+   },
+   "nap10": {
+    "buy": [
+     13.4,
+     18.1
+    ],
+    "sell": [
+     -6.7,
+     13.4
+    ]
+   },
+   "unionlatine": {
+    "buy": [
+     -0.6,
+     8.0
+    ],
+    "sell": [
+     -6.0,
+     -0.6
+    ]
+   },
+   "usd5": {
+    "buy": [
+     9.7,
+     10.0
+    ],
+    "sell": [
+     -3.4,
+     9.7
+    ]
+   },
+   "usd10": {
+    "buy": [
+     8.0,
+     8.0
+    ],
+    "sell": [
+     -3.7,
+     -3.7
+    ]
+   },
+   "florins10": {
+    "buy": [
+     4.2,
+     6.0
+    ],
+    "sell": [
+     -3.7,
+     4.2
+    ]
+   },
+   "tunisie20": {
+    "buy": [
+     7.0,
+     7.0
+    ],
+    "sell": [
+     -6.7,
+     -6.7
+    ]
+   },
+   "mark20": {
+    "buy": [
+     0.6,
+     5.0
+    ],
+    "sell": [
+     -4.1,
+     0.6
+    ]
+   },
+   "demisouv": {
+    "buy": [
+     3.0,
+     7.1
+    ],
+    "sell": [
+     -3.9,
+     3.0
+    ]
+   }
+  },
+  "sources": [
+   [
+    "Godot & Fils (achat-or-et-argent.fr) : prix d'achat et de rachat",
+    "https://www.achat-or-et-argent.fr/cotations.php"
+   ],
+   [
+    "Comptoir National de l'Or (gold.fr) : cotation et prime",
+    "https://www.gold.fr/vente-piece-or/"
+   ]
+  ]
+ }
 }
