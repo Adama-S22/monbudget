@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T07:05:00",
+ "updatedAt": "2026-12-15T18:47:54",
  "news": [
   {
    "id": "fr-budget-2027-censures-rejetees",
@@ -23,6 +23,31 @@
     {
      "label": "Bulletin des Communes (13/12/2026)",
      "url": "https://bulletindescommunes.net/semaine-du-14-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "fr-prime-noel-15-decembre",
+   "zone": "france",
+   "cat": "Aides",
+   "date": "2026-12-14",
+   "title": "Prime de Noël : versement à partir du mardi 15 décembre, 152,45 € pour une personne seule",
+   "summary": "Les foyers qui touchaient le RSA, l'ASS ou l'AER en novembre recevront automatiquement la prime de Noël à partir du 15 décembre. Les montants n'ont pas changé.",
+   "details": "Plus de 2 millions de foyers sont concernés, pour un coût d'environ 450 M€ pour l'État. Le montant dépend de la composition du foyer : 152,45 € pour une personne seule, 228,68 € pour un couple sans enfant et 320,15 € pour un couple avec deux enfants. Le virement peut mettre quelques jours à apparaître selon les banques. Si les droits ont démarré en décembre, la prime arrive en janvier 2027.",
+   "figures": [
+    "Personne seule : 152,45 €",
+    "Couple avec 2 enfants : 320,15 €",
+    "Bénéficiaires : plus de 2 millions",
+    "Coût pour l'État : 450 M€"
+   ],
+   "sources": [
+    {
+     "label": "Bulletin des Communes (13/12/2026)",
+     "url": "https://bulletindescommunes.net/semaine-du-14-decembre-2026/"
+    },
+    {
+     "label": "MoneyVox (09/11/2026)",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111154/prime-de-noel-2026-c-est-officiel-le-virement-aura-lieu-le-15-decembre"
     }
    ]
   },
@@ -72,101 +97,6 @@
    ]
   },
   {
-   "id": "fr-prime-noel-15-decembre",
-   "zone": "france",
-   "cat": "Aides",
-   "date": "2026-12-14",
-   "title": "Prime de Noël : versement à partir du mardi 15 décembre, 152,45 € pour une personne seule",
-   "summary": "Les foyers qui touchaient le RSA, l'ASS ou l'AER en novembre recevront automatiquement la prime de Noël à partir du 15 décembre. Les montants n'ont pas changé.",
-   "details": "Plus de 2 millions de foyers sont concernés, pour un coût d'environ 450 M€ pour l'État. Le montant dépend de la composition du foyer : 152,45 € pour une personne seule, 228,68 € pour un couple sans enfant et 320,15 € pour un couple avec deux enfants. Le virement peut mettre quelques jours à apparaître selon les banques. Si les droits ont démarré en décembre, la prime arrive en janvier 2027.",
-   "figures": [
-    "Personne seule : 152,45 €",
-    "Couple avec 2 enfants : 320,15 €",
-    "Bénéficiaires : plus de 2 millions",
-    "Coût pour l'État : 450 M€"
-   ],
-   "sources": [
-    {
-     "label": "Bulletin des Communes (13/12/2026)",
-     "url": "https://bulletindescommunes.net/semaine-du-14-decembre-2026/"
-    },
-    {
-     "label": "MoneyVox (09/11/2026)",
-     "url": "https://www.moneyvox.fr/votre-argent/actualites/111154/prime-de-noel-2026-c-est-officiel-le-virement-aura-lieu-le-15-decembre"
-    }
-   ]
-  },
-  {
-   "id": "gh-inflation-novembre-5-4",
-   "zone": "ghana",
-   "cat": "Inflation",
-   "date": "2026-12-02",
-   "title": "Inflation à 5,4 % en novembre au Ghana, mais les produits non alimentaires restent chers",
-   "summary": "L'inflation a légèrement ralenti à 5,4 % sur un an en novembre, contre 5,5 % en octobre. Les prix non alimentaires progressent encore de 7,8 %.",
-   "details": "Selon les chiffres du service statistique ghanéen, l'inflation alimentaire n'est plus que de 2,6 %, tandis que les produits non alimentaires restent nettement plus dynamiques. Sur un mois, les prix ont augmenté de 0,8 %. Les écarts régionaux sont importants : l'Ashanti affiche la plus forte hausse sur un an, la région Ouest une légère baisse des prix. L'inflation reste sous la cible de 8 % ± 2 points de la Banque du Ghana.",
-   "figures": [
-    "Inflation novembre : 5,4 % (octobre : 5,5 %)",
-    "Alimentaire : 2,6 % · non alimentaire : 7,8 %",
-    "Sur un mois : +0,8 %",
-    "Ashanti : 10,0 % · Ouest : -1,4 %"
-   ],
-   "sources": [
-    {
-     "label": "Graphic Online (02/12/2026)",
-     "url": "https://www.graphic.com.gh/business/business-news/ghanas-inflation-rate-eases-to-5-4-in-november-2026.html"
-    },
-    {
-     "label": "Banque du Ghana – CPM de novembre",
-     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/MPC-Decision-Statement-November-2026-101226.pdf"
-    }
-   ]
-  },
-  {
-   "id": "gh-goldbod-ventes-dollars",
-   "zone": "ghana",
-   "cat": "Cédi / or",
-   "date": "2026-12-10",
-   "title": "GoldBod : 370 M$ vendus aux banques en décembre pour soutenir le cédi",
-   "summary": "La GoldBod a ajouté une vente de 120 M$ le 9 décembre aux 250 M$ déjà cédés ce mois-ci. En novembre, elle n'aurait vendu que 555 M$ aux banques sur 800 M$ prévus.",
-   "details": "Les ventes se font aux banques commerciales les mardis et jeudis via la plateforme GoFX, à laquelle la Banque du Ghana a accès en temps réel. Pour novembre, la GoldBod avait projeté 1,2 Md$ de devises, dont 800 M$ destinés aux banques ; 555 M$ auraient été effectivement vendus, selon des chiffres rapportés par la presse et non confirmés officiellement. Databank Research estime que l'offre de dollars de la GoldBod devrait rester faible à court terme, la baisse des cours de l'or réduisant ses recettes.",
-   "figures": [
-    "Décembre : 370 M$ (250 + 120)",
-    "Novembre : 555 M$ vendus sur 800 M$ visés (non officiel)",
-    "Prévision Databank : 11,48–11,90 GH¢ pour 1 $"
-   ],
-   "sources": [
-    {
-     "label": "NewsGhana (10/12/2026)",
-     "url": "https://newsghana.com.gh/goldbod-120-million-dollar-sale-cedi-december/"
-    },
-    {
-     "label": "MyJoyOnline (08/12/2026)",
-     "url": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/"
-    }
-   ]
-  },
-  {
-   "id": "gh-obligations-reouverture",
-   "zone": "ghana",
-   "cat": "Dette",
-   "date": "2026-12-14",
-   "title": "Ghana : l'État rouvre deux obligations en cédis après quatre adjudications de bons ratées",
-   "summary": "Le Trésor rouvre des obligations à 4 et 7 ans du 14 au 17 décembre, alors que les dernières adjudications de bons du Trésor n'ont pas atteint leurs objectifs.",
-   "details": "Les obligations concernées arrivent à échéance en septembre 2030 et en mars 2033 ; aucun montant cible n'a été annoncé et le règlement est prévu le 21 décembre. Lors de la dernière adjudication, l'État n'a levé que 4,75 Md GH¢ sur 9,63 Md visés, quatrième semaine de suite sous l'objectif. Le taux à 91 jours est remonté à 4,73 %. La dette de l'administration centrale atteignait 47,53 % du PIB en octobre.",
-   "figures": [
-    "Levée de bons : 4,75 Md GH¢ sur 9,63 Md visés",
-    "Bon à 91 jours : 4,73 % (contre 4,54 %)",
-    "Dette publique : 47,53 % du PIB (octobre)",
-    "Mise minimale : 50 000 GH¢"
-   ],
-   "sources": [
-    {
-     "label": "MyJoyOnline / B&FT (14/12/2026)",
-     "url": "https://www.myjoyonline.com/bond-reopening-to-test-investor-appetite-amid-domestic-financing-pressures/"
-    }
-   ]
-  },
-  {
    "id": "gh-cedi-bog-15-12",
    "zone": "ghana",
    "cat": "Change",
@@ -200,6 +130,76 @@
    ]
   },
   {
+   "id": "gh-npa-planchers-16-12",
+   "zone": "ghana",
+   "cat": "Carburants",
+   "date": "2026-12-15",
+   "title": "Carburants : le prix plancher du diesel baisse de 1,15 GH¢, l'essence et le GPL montent dès le 16 décembre",
+   "summary": "L'autorité pétrolière (NPA) a fixé les nouveaux prix planchers de la seconde quinzaine de décembre : nette baisse pour le diesel, légère hausse pour l'essence et le gaz.",
+   "details": "À partir du mercredi 16 décembre, le prix minimum du diesel passe de 17,12 à 15,97 GH¢ le litre. Celui de l'essence monte de 18 pesewas, à 12,44 GH¢, et celui du GPL passe de 12,89 à 13,07 GH¢ le kilo. Aucune explication officielle n'a été donnée ; la baisse des cours mondiaux du brut et la pression sur le cédi sont évoquées. Ces planchers n'incluent pas les marges des distributeurs : les prix à la pompe peuvent donc différer d'une station à l'autre.",
+   "figures": [
+    "Diesel : 15,97 GH¢/l (−1,15 GH¢)",
+    "Essence : 12,44 GH¢/l (+0,18 GH¢)",
+    "GPL : 13,07 GH¢/kg (contre 12,89)",
+    "En vigueur du 16 au 31 décembre"
+   ],
+   "sources": [
+    {
+     "label": "Adom Online (15/12/2026)",
+     "url": "https://www.adomonline.com/npa-raises-petrol-lpg-price-floors-but-cuts-diesel-minimum-price-for-december-16-window/"
+    },
+    {
+     "label": "News Ghana (12/12/2026)",
+     "url": "https://newsghana.com.gh/ghanas-week-in-numbers-growth-wine-duty-and-cocoa-shares/"
+    }
+   ]
+  },
+  {
+   "id": "gh-obligations-reouverture",
+   "zone": "ghana",
+   "cat": "Dette",
+   "date": "2026-12-14",
+   "title": "Ghana : l'État rouvre deux obligations en cédis après quatre adjudications de bons ratées",
+   "summary": "Le Trésor rouvre des obligations à 4 et 7 ans du 14 au 17 décembre, alors que les dernières adjudications de bons du Trésor n'ont pas atteint leurs objectifs.",
+   "details": "Les obligations concernées arrivent à échéance en septembre 2030 et en mars 2033 ; aucun montant cible n'a été annoncé et le règlement est prévu le 21 décembre. Lors de la dernière adjudication, l'État n'a levé que 4,75 Md GH¢ sur 9,63 Md visés, quatrième semaine de suite sous l'objectif. Le taux à 91 jours est remonté à 4,73 %. La dette de l'administration centrale atteignait 47,53 % du PIB en octobre.",
+   "figures": [
+    "Levée de bons : 4,75 Md GH¢ sur 9,63 Md visés",
+    "Bon à 91 jours : 4,73 % (contre 4,54 %)",
+    "Dette publique : 47,53 % du PIB (octobre)",
+    "Mise minimale : 50 000 GH¢"
+   ],
+   "sources": [
+    {
+     "label": "MyJoyOnline / B&FT (14/12/2026)",
+     "url": "https://www.myjoyonline.com/bond-reopening-to-test-investor-appetite-amid-domestic-financing-pressures/"
+    }
+   ]
+  },
+  {
+   "id": "gh-goldbod-ventes-dollars",
+   "zone": "ghana",
+   "cat": "Cédi / or",
+   "date": "2026-12-10",
+   "title": "GoldBod : 370 M$ vendus aux banques en décembre pour soutenir le cédi",
+   "summary": "La GoldBod a ajouté une vente de 120 M$ le 9 décembre aux 250 M$ déjà cédés ce mois-ci. En novembre, elle n'aurait vendu que 555 M$ aux banques sur 800 M$ prévus.",
+   "details": "Les ventes se font aux banques commerciales les mardis et jeudis via la plateforme GoFX, à laquelle la Banque du Ghana a accès en temps réel. Pour novembre, la GoldBod avait projeté 1,2 Md$ de devises, dont 800 M$ destinés aux banques ; 555 M$ auraient été effectivement vendus, selon des chiffres rapportés par la presse et non confirmés officiellement. Databank Research estime que l'offre de dollars de la GoldBod devrait rester faible à court terme, la baisse des cours de l'or réduisant ses recettes.",
+   "figures": [
+    "Décembre : 370 M$ (250 + 120)",
+    "Novembre : 555 M$ vendus sur 800 M$ visés (non officiel)",
+    "Prévision Databank : 11,48–11,90 GH¢ pour 1 $"
+   ],
+   "sources": [
+    {
+     "label": "NewsGhana (10/12/2026)",
+     "url": "https://newsghana.com.gh/goldbod-120-million-dollar-sale-cedi-december/"
+    },
+    {
+     "label": "MyJoyOnline (08/12/2026)",
+     "url": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/"
+    }
+   ]
+  },
+  {
    "id": "gh-pib-t3-6-9",
    "zone": "ghana",
    "cat": "Croissance",
@@ -225,22 +225,72 @@
    ]
   },
   {
-   "id": "gh-hausses-prix-selectives",
+   "id": "gh-inflation-novembre-5-4",
    "zone": "ghana",
-   "cat": "Prix",
-   "date": "2026-12-13",
-   "title": "Ghana : des entreprises préparent des hausses de prix ciblées jusqu'au début 2027",
-   "summary": "Face à la remontée des coûts et à la baisse du cédi, des entreprises prévoient d'augmenter certains prix à partir de mi-décembre et au 1er trimestre 2027.",
-   "details": "Selon Business Post, relayé par GhanaWeb, les hausses resteraient ciblées sur certains biens et services. L'indice PMI de novembre montre une huitième hausse mensuelle d'affilée des prix de vente, au plus haut depuis 19 mois. L'inflation des prix à la production est remontée à 5,2 % en octobre. Le cédi est passé d'environ 10,69 à 11,90 GH¢ pour 1 $ en 2026, ce qui renchérit les importations. L'association des commerçants GUTA juge toutefois peu probable une flambée des prix pour les fêtes, les stocks de Noël étant déjà importés.",
+   "cat": "Inflation",
+   "date": "2026-12-02",
+   "title": "Inflation à 5,4 % en novembre au Ghana, mais les produits non alimentaires restent chers",
+   "summary": "L'inflation a légèrement ralenti à 5,4 % sur un an en novembre, contre 5,5 % en octobre. Les prix non alimentaires progressent encore de 7,8 %.",
+   "details": "Selon les chiffres du service statistique ghanéen, l'inflation alimentaire n'est plus que de 2,6 %, tandis que les produits non alimentaires restent nettement plus dynamiques. Sur un mois, les prix ont augmenté de 0,8 %. Les écarts régionaux sont importants : l'Ashanti affiche la plus forte hausse sur un an, la région Ouest une légère baisse des prix. L'inflation reste sous la cible de 8 % ± 2 points de la Banque du Ghana.",
    "figures": [
-    "Inflation à la production : 5,2 % en octobre (1,4 % un an plus tôt)",
-    "Prix de vente (PMI) : 8e mois de hausse, au plus haut depuis 19 mois",
-    "Cédi : ≈ 10,69 → 11,90 GH¢ pour 1 $ en 2026"
+    "Inflation novembre : 5,4 % (octobre : 5,5 %)",
+    "Alimentaire : 2,6 % · non alimentaire : 7,8 %",
+    "Sur un mois : +0,8 %",
+    "Ashanti : 10,0 % · Ouest : -1,4 %"
    ],
    "sources": [
     {
-     "label": "GhanaWeb (13/12/2026)",
-     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Businesses-prepare-selective-price-increases-from-second-week-of-December-2065785"
+     "label": "Graphic Online (02/12/2026)",
+     "url": "https://www.graphic.com.gh/business/business-news/ghanas-inflation-rate-eases-to-5-4-in-november-2026.html"
+    },
+    {
+     "label": "Banque du Ghana – CPM de novembre",
+     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/MPC-Decision-Statement-November-2026-101226.pdf"
+    }
+   ]
+  },
+  {
+   "id": "af-uemoa-excedent-t3",
+   "zone": "afrique",
+   "cat": "Commerce",
+   "date": "2026-12-15",
+   "title": "UEMOA : l'excédent commercial grimpe d'environ 10 % sur un an au 3e trimestre 2026",
+   "summary": "Selon le bulletin trimestriel de la BCEAO, les huit pays de l'Union ont dégagé un excédent commercial de 721 milliards de F CFA entre juillet et septembre.",
+   "details": "L'excédent du troisième trimestre atteint 721 milliards de F CFA (environ 1,18 milliard de dollars), en hausse de près de 10 % sur un an, porté par des exportations en progression de 23,2 %. Les prix des produits alimentaires importés ont toutefois augmenté de 17 % sur un an. En 2025, la balance commerciale de l'Union était déjà passée d'un léger déficit à un excédent de 7 834 milliards de F CFA. Début décembre, la BCEAO a maintenu son taux directeur à 3 %.",
+   "figures": [
+    "Excédent T3 2026 : 721 Md F CFA (+9,98 %)",
+    "Exportations : +23,2 % sur un an",
+    "Prix des aliments importés : +17 %",
+    "Taux directeur BCEAO : 3 % (inchangé)"
+   ],
+   "sources": [
+    {
+     "label": "Agence Ecofin (15/12/2026)",
+     "url": "https://www.agenceecofin.com/actualites/1512-144440-uemoa-l-excedent-commercial-progresse-de-9-9-sur-un-an-au-troisieme-trimestre-2026"
+    },
+    {
+     "label": "Africtelegraph (02/12/2026)",
+     "url": "https://africtelegraph.com/blog/zone-uemoa-la-politique-monetaire-figee-a-3-pour-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "af-cedeao-70e-sommet-abuja",
+   "zone": "afrique",
+   "cat": "CEDEAO",
+   "date": "2026-12-13",
+   "title": "CEDEAO : 70e sommet à Abuja, une nouvelle équipe à la tête de la Commission",
+   "summary": "Les chefs d'État étaient convoqués le 13 décembre à Abuja. En amont, le vice-président et cinq commissaires de la nouvelle Commission dirigée par le Sénégalais Birame Diop ont prêté serment.",
+   "details": "La prestation de serment a eu lieu le 9 décembre, à l'ouverture du Conseil des ministres. Anthony Ogunjimi devient vice-président, et Amin Sulemani prend en charge les infrastructures, l'énergie et le numérique. Les ministres ont examiné le rapport annuel sur l'état de la Communauté et les états financiers. Les mandats à la Commission durent quatre ans.",
+   "figures": [
+    "Sommet : 70e session ordinaire, 13/12 à Abuja",
+    "Commission : mandat 2026–2030",
+    "5 commissaires et 1 vice-président investis"
+   ],
+   "sources": [
+    {
+     "label": "Senego (10/12/2026)",
+     "url": "https://senego.com/les-nouveaux-responsables-de-la-cedeao-pretent-serment-avant-le-sommet-dabuja_2033392.html"
     }
    ]
   },
@@ -289,47 +339,42 @@
    ]
   },
   {
-   "id": "af-cedeao-70e-sommet-abuja",
-   "zone": "afrique",
-   "cat": "CEDEAO",
-   "date": "2026-12-13",
-   "title": "CEDEAO : 70e sommet à Abuja, une nouvelle équipe à la tête de la Commission",
-   "summary": "Les chefs d'État étaient convoqués le 13 décembre à Abuja. En amont, le vice-président et cinq commissaires de la nouvelle Commission dirigée par le Sénégalais Birame Diop ont prêté serment.",
-   "details": "La prestation de serment a eu lieu le 9 décembre, à l'ouverture du Conseil des ministres. Anthony Ogunjimi devient vice-président, et Amin Sulemani prend en charge les infrastructures, l'énergie et le numérique. Les ministres ont examiné le rapport annuel sur l'état de la Communauté et les états financiers. Les mandats à la Commission durent quatre ans.",
+   "id": "mo-g20-jour2-energie-ia",
+   "zone": "monde",
+   "cat": "G20",
+   "date": "2026-12-15",
+   "title": "G20 de Miami : dernier jour consacré à l'énergie et à l'IA, avant un dîner Trump–Xi",
+   "summary": "Donald Trump a pressé les dirigeants d'augmenter la production d'énergie et d'accélérer l'IA. Une prolongation de la trêve commerciale sino-américaine est attendue.",
+   "details": "La seconde et dernière journée du sommet, au Trump National Doral, porte sur la sécurité énergétique et l'intelligence artificielle. Elle doit se conclure par une conférence de presse puis un dîner avec Xi Jinping ; la Maison-Blanche ne prévoit pas d'annonce majeure. Les États-Unis et la Chine devraient prolonger leur trêve commerciale, qui expire en janvier. Lundi, Donald Trump a annoncé un cessez-le-feu temporaire en Ukraine pour les prochains jours.",
    "figures": [
-    "Sommet : 70e session ordinaire, 13/12 à Abuja",
-    "Commission : mandat 2026–2030",
-    "5 commissaires et 1 vice-président investis"
+    "Sommet : 14–15 décembre, Doral (Floride)",
+    "Trêve commerciale États-Unis–Chine : expire en janvier",
+    "Cessez-le-feu temporaire annoncé en Ukraine"
    ],
    "sources": [
     {
-     "label": "Senego (10/12/2026)",
-     "url": "https://senego.com/les-nouveaux-responsables-de-la-cedeao-pretent-serment-avant-le-sommet-dabuja_2033392.html"
+     "label": "The National (15/12/2026)",
+     "url": "https://www.thenationalnews.com/news/us/2026/12/15/trump-xi-g20-miami/"
     }
    ]
   },
   {
-   "id": "mo-fed-hausse-4-25",
+   "id": "mo-petrole-brent-83-8",
    "zone": "monde",
-   "cat": "Fed",
-   "date": "2026-12-09",
-   "title": "La Fed relève ses taux à 4,00–4,25 % et prévoit deux hausses de plus en 2027",
-   "summary": "La Réserve fédérale présidée par Kevin Warsh a voté à l'unanimité une hausse d'un quart de point le 9 décembre. Les marchés jugent probable une nouvelle hausse dès janvier.",
-   "details": "Le vote a été acquis à 12 voix contre 0. La projection médiane des responsables situe le taux directeur à 4,6 % fin 2027, contre 4,1 % en septembre, soit deux hausses supplémentaires. Ils anticipent une inflation PCE de 3,7 % en 2026, ramenée à 2,4 % en 2027. Selon l'outil FedWatch du CME, la probabilité d'une hausse en janvier dépasse 80 %.",
+   "cat": "Pétrole",
+   "date": "2026-12-15",
+   "title": "Pétrole : le Brent retombe vers 83,8 $, au plus bas depuis début août",
+   "summary": "Après un bref rebond lundi, le pétrole a de nouveau reculé mardi, les marchés anticipant toujours un surplus d'offre en 2027.",
+   "details": "Mardi en fin de matinée (heure de Londres), le Brent cédait environ 1,2 % à 83,80 $ le baril et le WTI 0,7 % à 76,96 $. L'Agence internationale de l'énergie prévoit pour 2027 une offre supérieure à la demande d'environ 2,5 millions de barils par jour. Les espoirs de paix avec l'Iran pèsent aussi sur les cours, et les incidents visant des pétroliers près d'Ormuz ne suffisent plus à les soutenir.",
    "figures": [
-    "Fed funds : 4,00–4,25 % (+0,25 pt)",
-    "Vote : 12–0",
-    "Médiane fin 2027 : 4,6 %",
-    "Inflation PCE : 3,7 % (2026) → 2,4 % (2027)"
+    "Brent : 83,80 $ (≈ −1,2 %)",
+    "WTI : 76,96 $ (≈ −0,7 %)",
+    "AIE : surplus 2027 ≈ 2,5 Mb/j"
    ],
    "sources": [
     {
-     "label": "Stock Analysis (09/12/2026)",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
-    },
-    {
-     "label": "TMGM (14/12/2026)",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
+     "label": "Invezz (15/12/2026)",
+     "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
     }
    ]
   },
@@ -359,51 +404,48 @@
    ]
   },
   {
-   "id": "mo-g20-miami-trump-xi",
+   "id": "mo-fed-hausse-4-25",
    "zone": "monde",
-   "cat": "G20",
-   "date": "2026-12-14",
-   "title": "G20 de Miami : la croissance et la dérégulation ouvrent le sommet, énergie et IA mardi",
-   "summary": "Le sommet s'est ouvert lundi au complexe Trump National Doral. Les discussions sur le climat et les questions sociales ont été écartées à l'initiative de Donald Trump.",
-   "details": "La première séance porte sur la croissance, la dérégulation, l'investissement et la compétitivité. Mardi sont prévues une séance sur la sécurité énergétique et les voies maritimes, puis une autre sur l'IA (normes, propriété intellectuelle, chaînes d'approvisionnement). La signature d'un accord commercial entre les États-Unis et le Vietnam est attendue, et un accord de principe avec l'Inde pourrait être annoncé. Xi Jinping est présent ; Vladimir Poutine doit intervenir par vidéo.",
+   "cat": "Fed",
+   "date": "2026-12-09",
+   "title": "La Fed relève ses taux à 4,00–4,25 % et prévoit deux hausses de plus en 2027",
+   "summary": "La Réserve fédérale présidée par Kevin Warsh a voté à l'unanimité une hausse d'un quart de point le 9 décembre. Les marchés jugent probable une nouvelle hausse dès janvier.",
+   "details": "Le vote a été acquis à 12 voix contre 0. La projection médiane des responsables situe le taux directeur à 4,6 % fin 2027, contre 4,1 % en septembre, soit deux hausses supplémentaires. Ils anticipent une inflation PCE de 3,7 % en 2026, ramenée à 2,4 % en 2027. Selon l'outil FedWatch du CME, la probabilité d'une hausse en janvier dépasse 80 %.",
    "figures": [
-    "Dates : lundi 14 et mardi 15 décembre",
-    "Accord commercial États-Unis–Vietnam attendu",
-    "Climat et questions sociales retirés de l'ordre du jour"
+    "Fed funds : 4,00–4,25 % (+0,25 pt)",
+    "Vote : 12–0",
+    "Médiane fin 2027 : 4,6 %",
+    "Inflation PCE : 3,7 % (2026) → 2,4 % (2027)"
    ],
    "sources": [
     {
-     "label": "Ukrinform (14/12/2026)",
-     "url": "https://www.ukrinform.net/rubric-polytics/4195172-g20-summit-opens-in-miami-with-leaders-to-discuss-economy-energy-and-ai.html"
+     "label": "Stock Analysis (09/12/2026)",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
     },
     {
-     "label": "Al Jazeera (14/12/2026)",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+     "label": "TMGM (14/12/2026)",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
     }
    ]
   },
   {
-   "id": "mo-petrole-houthis-rebond",
-   "zone": "monde",
-   "cat": "Pétrole",
-   "date": "2026-12-14",
-   "title": "Pétrole : le Brent rebondit vers 85,7 $ après des attaques houthies contre des sites saoudiens",
-   "summary": "Après une chute d'environ 6 % vendredi, le pétrole est reparti en hausse lundi, les Houthis revendiquant des frappes contre le port de Djeddah et un oléoduc saoudien.",
-   "details": "Lundi matin, le Brent gagnait environ 1,1 % à 85,68 $ le baril et le WTI environ 0,9 % à 77,91 $. Vendredi, les deux références étaient tombées à leur plus bas depuis août, avec une perte hebdomadaire de plus de 7 %. Samedi, les Houthis ont dit avoir mené cinq opérations contre des cibles saoudiennes, dont le port de Djeddah et une station de pompage de l'oléoduc Est-Ouest. Vendredi, l'Agence internationale de l'énergie a réduit de plus d'un tiers sa prévision d'excédent pétrolier pour 2027.",
+   "id": "co-circana-fetes-prudence",
+   "zone": "conso",
+   "cat": "Fêtes",
+   "date": "2026-12-15",
+   "title": "États-Unis : Black Friday et Cyber Monday en recul, les consommateurs gardent leurs achats pour la fin",
+   "summary": "Selon Circana, les ventes de biens d'équipement ont baissé sur les semaines du Black Friday et du Cyber Monday ; beaucoup d'acheteurs attendent les dernières semaines avant Noël.",
+   "details": "Sur les quatre semaines achevées le 28 novembre, les ventes au détail américaines suivies par Circana progressent de 1,7 % en valeur mais reculent de 0,8 % en volume. Les biens d'équipement (hors alimentation) baissent de 1,3 % en valeur sur les deux semaines du Black Friday et du Cyber Monday. Le commerce en ligne a représenté 43 % des dépenses la semaine du Black Friday et 54 % celle du Cyber Monday. Selon une enquête de septembre, 74 % des consommateurs comptaient changer leurs habitudes pour économiser.",
    "figures": [
-    "Brent : 85,68 $ (≈ +1,1 %) lundi matin",
-    "WTI : 77,91 $ (≈ +0,9 %)",
-    "Vendredi : ≈ -6 %, plus bas depuis août",
-    "AIE : excédent 2027 réduit de plus d'un tiers"
+    "Ventes au détail : +1,7 % en valeur, −0,8 % en volume",
+    "Black Friday + Cyber Monday : −1,3 %",
+    "Part du e-commerce : 43 % puis 54 %",
+    "Budget fêtes moyen prévu : 779 $ (−2 %)"
    ],
    "sources": [
     {
-     "label": "BOE Report / Reuters (14/12/2026)",
-     "url": "https://boereport.com/2026/12/14/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks/"
-    },
-    {
-     "label": "Mitrade (15/12/2026)",
-     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
+     "label": "Circana / GlobeNewswire (15/12/2026)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421443/0/en/holiday-opportunity-remains-as-selective-consumers-reserve-spending-for-season-s-final-weeks-reports-circana.html"
     }
    ]
   },
@@ -427,51 +469,11 @@
      "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
     }
    ]
-  },
-  {
-   "id": "co-noel-europe-mastercard",
-   "zone": "conso",
-   "cat": "Fêtes",
-   "date": "2026-11-27",
-   "title": "Noël 2026 : ventes au détail attendues en hausse de 3,4 % en Europe",
-   "summary": "Le Mastercard Economics Institute prévoit une progression de 3,4 % des ventes au détail entre le 1er novembre et le 26 décembre dans neuf pays européens.",
-   "details": "Cette estimation exclut l'automobile et le carburant et n'est pas corrigée de l'inflation. Les économistes de Mastercard citent la hausse des prix du gaz naturel comme principal risque pour les dépenses des ménages. En France, les bars et restaurants ont représenté 22 % des dépenses par carte des consommateurs au 4e trimestre 2025.",
-   "figures": [
-    "Ventes Europe : +3,4 % (1/11–26/12)",
-    "Inflation zone euro octobre : 4 %",
-    "France : restaurants 22 % des dépenses carte (T4 2025)"
-   ],
-   "sources": [
-    {
-     "label": "Économie Matin (27/11/2026)",
-     "url": "https://www.economiematin.fr/noel-2026-europe-depenses-achats-mastercard"
-    }
-   ]
-  },
-  {
-   "id": "co-nrf-fetes-1013-mds",
-   "zone": "conso",
-   "cat": "Fêtes",
-   "date": "2026-11-11",
-   "title": "États-Unis : la NRF attend 1 013 Md$ de ventes pour les fêtes, en hausse de 4,2 %",
-   "summary": "La fédération américaine du commerce prévoit pour la première fois plus de 1 000 Md$ de ventes en novembre et décembre, avec 325 000 à 375 000 embauches saisonnières.",
-   "details": "La prévision couvre la période du 1er novembre au 31 décembre et exclut concessionnaires automobiles, stations-service et restaurants. En 2025, la saison avait atteint 972 Md$, en hausse de 3,1 %, un résultat inférieur à la prévision de la NRF. Les distributeurs avaient alors recruté 356 000 saisonniers.",
-   "figures": [
-    "Prévision 2026 : 1 013 Md$ (+4,2 %)",
-    "2025 : 972 Md$ (+3,1 %)",
-    "Embauches : 325 000 à 375 000"
-   ],
-   "sources": [
-    {
-     "label": "Quartz (11/11/2026)",
-     "url": "https://fr.qz.com/prvisions-des-ventes-pour-les-vacances-2026-nrf-fdration-nationale-du-commerce"
-    }
-   ]
   }
  ],
  "gold": {
   "asOf": "2026-12-15",
-  "spot": 3674.0,
+  "spot": 3701.15,
   "prevClose": 3663.79,
   "weekAgo": 3762.77,
   "monthAgo": 3875.68,
@@ -870,35 +872,27 @@
   },
   {
    "icon": "💵",
-   "title": "Un dollar fort et des taux qui montent",
-   "text": "Lundi, l'or a clôturé vers 3 664 $ l'once, en baisse d'environ 2 % sur la séance. Mardi matin, il remontait vers 3 674 $ après un plus bas d'environ 3 654 $ dans la nuit. Les marchés donnent environ 85 % de chances à une nouvelle hausse de la Fed en janvier, ce qui soutient le dollar et pèse sur l'or.",
+   "title": "L'or repasse vers 3 700 $ malgré une Fed ferme",
+   "text": "Lundi, l'or a clôturé vers 3 664 $ l'once, en baisse d'environ 2 %. Mardi, il remontait d'environ 1 %, à 3 701 $ vers 13 h 30 (UTC), après avoir réduit ses gains à la publication des prix à la production américains de novembre. Les paris sur une nouvelle hausse de la Fed en janvier continuent de soutenir le dollar et de limiter le rebond.",
    "src": [
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "Yahoo Finance",
-     "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html"
-    ],
-    [
-     "Mitrade",
-     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
+     "ROIC.ai (15/12/2026)",
+     "https://www.roic.ai/news/gold-pares-gains-after-us-ppi-data-last-up-1-at-370115oz-12-15-2026"
     ]
    ]
   },
   {
    "icon": "🛢️",
-   "title": "Le pétrole repart avec les tensions dans le Golfe",
-   "text": "Après sa chute de vendredi, le Brent est remonté lundi vers 85,7 $ le baril, après des attaques revendiquées par les Houthis contre des sites saoudiens. Un pétrole plus cher peut entretenir l'inflation, donc les attentes de hausses de taux, ce qui pèse sur l'or.",
+   "title": "Le pétrole retombe, moins de pression inflationniste",
+   "text": "Après un rebond lundi, le Brent est retombé mardi vers 83,8 $ le baril, au plus bas depuis début août, l'AIE prévoyant un surplus d'offre en 2027. Un pétrole moins cher atténue les craintes d'inflation, ce qui peut réduire la pression à la hausse sur les taux, un facteur défavorable à l'or.",
    "src": [
     [
-     "BOE Report / Reuters",
-     "https://boereport.com/2026/12/14/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks/"
-    ],
-    [
-     "Mitrade",
-     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
+     "Invezz (15/12/2026)",
+     "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
     ]
    ]
   },
@@ -1017,16 +1011,16 @@
    "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
   ],
   [
-   "Mitrade – or du 15/12",
-   "https://www.mitrade.com/insights/commodity-analysis/gold/gold-slides-below-3700-ahead-ppi"
-  ],
-  [
    "USAGOLD – marché du 14/12",
    "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
   ],
   [
    "Banque du Ghana – taux du 14/12",
    "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
+  ],
+  [
+   "ROIC.ai (15/12/2026)",
+   "https://www.roic.ai/news/gold-pares-gains-after-us-ppi-data-last-up-1-at-370115oz-12-15-2026"
   ]
  ],
  "coinPremiums": {
