@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T18:47:54",
+ "updatedAt": "2026-12-16T06:48:00",
  "news": [
   {
    "id": "fr-budget-2027-censures-rejetees",
@@ -225,27 +225,26 @@
    ]
   },
   {
-   "id": "gh-inflation-novembre-5-4",
+   "id": "gh-hausses-prix-ciblees",
    "zone": "ghana",
-   "cat": "Inflation",
-   "date": "2026-12-02",
-   "title": "Inflation à 5,4 % en novembre au Ghana, mais les produits non alimentaires restent chers",
-   "summary": "L'inflation a légèrement ralenti à 5,4 % sur un an en novembre, contre 5,5 % en octobre. Les prix non alimentaires progressent encore de 7,8 %.",
-   "details": "Selon les chiffres du service statistique ghanéen, l'inflation alimentaire n'est plus que de 2,6 %, tandis que les produits non alimentaires restent nettement plus dynamiques. Sur un mois, les prix ont augmenté de 0,8 %. Les écarts régionaux sont importants : l'Ashanti affiche la plus forte hausse sur un an, la région Ouest une légère baisse des prix. L'inflation reste sous la cible de 8 % ± 2 points de la Banque du Ghana.",
+   "cat": "Prix",
+   "date": "2026-12-13",
+   "title": "Ghana : des hausses de prix ciblées attendues de mi-décembre jusqu'au 1er trimestre 2027",
+   "summary": "Des entreprises prévoient de relever certains prix, sans hausse générale, sous l'effet de la dépréciation du cédi et de coûts de production en hausse.",
+   "details": "Selon BusinessPost, repris par GhanaWeb, les augmentations doivent toucher certains biens et services à partir de la deuxième semaine de décembre et jusqu'au premier trimestre 2027. L'indice PMI de novembre montre une hausse des prix de vente pour le huitième mois de suite, au rythme le plus élevé depuis 19 mois. L'inflation des prix à la production est passée à 5,2 % en octobre, contre 1,4 % un an plus tôt. Le dollar est passé d'environ 10,69 GH¢ plus tôt dans l'année à près de 11,90 GH¢ fin novembre. L'association des commerçants GUTA juge toutefois peu probables des hausses pour les fêtes, la plupart des stocks de Noël ayant déjà été achetés.",
    "figures": [
-    "Inflation novembre : 5,4 % (octobre : 5,5 %)",
-    "Alimentaire : 2,6 % · non alimentaire : 7,8 %",
-    "Sur un mois : +0,8 %",
-    "Ashanti : 10,0 % · Ouest : -1,4 %"
+    "Inflation à la production : 5,2 % en octobre 2026 (1,4 % un an plus tôt)",
+    "Prix de vente en hausse 8 mois de suite (PMI de novembre)",
+    "Dollar : env. 10,69 → 11,90 GH¢ en 2026"
    ],
    "sources": [
     {
-     "label": "Graphic Online (02/12/2026)",
-     "url": "https://www.graphic.com.gh/business/business-news/ghanas-inflation-rate-eases-to-5-4-in-november-2026.html"
+     "label": "GhanaWeb / BusinessPost (13/12/2026)",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Businesses-prepare-selective-price-increases-from-second-week-of-December-2065785"
     },
     {
-     "label": "Banque du Ghana – CPM de novembre",
-     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/MPC-Decision-Statement-November-2026-101226.pdf"
+     "label": "GhanaWeb (09/12/2026)",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/business/BoG-rules-out-December-FX-intervention-2065119"
     }
    ]
   },
@@ -295,26 +294,27 @@
    ]
   },
   {
-   "id": "af-senegal-fmi-budget-2027",
+   "id": "af-senegal-budget-2027-decret",
    "zone": "afrique",
    "cat": "Sénégal",
-   "date": "2026-12-11",
-   "title": "Sénégal : le FMI conditionne son programme de 2,2 Md$ à l'adoption du budget 2027",
-   "summary": "Le FMI a rappelé que l'entrée en vigueur du budget 2027 est un préalable à l'approbation de son prêt sur trois ans, alors que l'Assemblée a rejeté la première partie du texte.",
-   "details": "Le 18 novembre, les députés ont rejeté la première partie du projet de loi de finances 2027 par 128 voix contre 18. Le délai constitutionnel de 60 jours pour voter le budget expirait le 11 décembre ; le président peut désormais le mettre en vigueur par décret, comme il l'a fait en novembre pour la loi de finances rectificative 2026. Le programme doit notamment aider à apurer des arriérés dus aux entreprises privées, dans un contexte de restructuration d'une partie de la dette.",
+   "date": "2026-12-15",
+   "title": "Sénégal : le budget 2027 mis en vigueur par décret pour débloquer le programme du FMI",
+   "summary": "Le président Bassirou Diomaye Faye a signé le 14 décembre un décret qui applique la loi de finances 2027, condition posée par le FMI pour son prêt de 2,2 Md$.",
+   "details": "Le décret n° 2026-2809 s'appuie sur l'article 68 de la Constitution, qui permet d'appliquer le budget par décret si les députés ne l'ont pas voté définitivement en 60 jours. L'Assemblée avait rejeté la partie recettes le 18 novembre, et des opposants contestent la légalité du décret. Le texte prévoit 6 012,1 milliards de F CFA de recettes et un déficit ramené à 1 351,7 milliards, contre 1 735,2 milliards en 2026. Le besoin de financement atteint 6 608,7 milliards, dont 4 552 milliards pour rembourser la dette. Le conseil d'administration du FMI pourrait examiner le programme vers les 21 ou 22 décembre, date non confirmée par le Fonds.",
    "figures": [
-    "Programme FMI : 2,2 Md$ sur 3 ans",
-    "Vote du 18/11 : 128 contre, 18 pour, 3 abstentions",
-    "Délai de vote : expiré le 11 décembre"
+    "Recettes prévues : 6 012,1 Md F CFA",
+    "Déficit : 1 351,7 Md F CFA (1 735,2 Md en 2026)",
+    "Amortissement de la dette : 4 552 Md F CFA",
+    "Programme FMI visé : 2,2 Md$ sur 3 ans"
    ],
    "sources": [
     {
-     "label": "Financial Afrik (11/12/2026)",
-     "url": "https://www.financialafrik.com/2026/12/11/senegal-le-fmi-conditionne-son-pret-de-22-milliards-de-dollars-a-ladoption-du-budget-2027/"
+     "label": "Œil d'Afrique (15/12/2026)",
+     "url": "https://oeildafrique.com/2026/12/15/senegal-budget-2027-decret-diomaye/"
     },
     {
-     "label": "Afrik.com (11/12/2026)",
-     "url": "https://www.afrik.com/senegal-sans-budget-2027-le-programme-du-fmi-suspendu-au-bras-de-fer-faye-sonko"
+     "label": "Impact.sn (15/12/2026)",
+     "url": "https://www.impact.sn/Les-actualites-du-15-decembre-2026-en-region-ouest-africaine_a60267.html"
     }
    ]
   },
@@ -359,22 +359,22 @@
    ]
   },
   {
-   "id": "mo-petrole-brent-83-8",
+   "id": "mo-petrole-brent-rebond-83-9",
    "zone": "monde",
    "cat": "Pétrole",
-   "date": "2026-12-15",
-   "title": "Pétrole : le Brent retombe vers 83,8 $, au plus bas depuis début août",
-   "summary": "Après un bref rebond lundi, le pétrole a de nouveau reculé mardi, les marchés anticipant toujours un surplus d'offre en 2027.",
-   "details": "Mardi en fin de matinée (heure de Londres), le Brent cédait environ 1,2 % à 83,80 $ le baril et le WTI 0,7 % à 76,96 $. L'Agence internationale de l'énergie prévoit pour 2027 une offre supérieure à la demande d'environ 2,5 millions de barils par jour. Les espoirs de paix avec l'Iran pèsent aussi sur les cours, et les incidents visant des pétroliers près d'Ormuz ne suffisent plus à les soutenir.",
+   "date": "2026-12-16",
+   "title": "Pétrole : léger rebond du Brent à 83,9 $ après un plus bas de quatre mois",
+   "summary": "Mercredi matin, le Brent regagnait 0,9 % et le WTI 0,7 %, aidés par une baisse surprise des stocks de brut américains, après une chute de près de 2 % mardi.",
+   "details": "Mardi, les deux références avaient reculé de près de 2 % pour toucher leur plus bas niveau depuis quatre mois. Mercredi matin, le Brent remontait à 83,9 $ le baril et le WTI à 76,6 $. Selon l'API, les stocks de brut américains ont baissé de 1,43 million de barils la semaine close le 11 décembre, alors qu'une hausse était attendue. La reprise reste limitée par les prévisions d'un excédent d'offre en 2027 et une demande chinoise jugée faible, malgré les risques sur le transport maritime au Moyen-Orient.",
    "figures": [
-    "Brent : 83,80 $ (≈ −1,2 %)",
-    "WTI : 76,96 $ (≈ −0,7 %)",
-    "AIE : surplus 2027 ≈ 2,5 Mb/j"
+    "Brent : 83,9 $ (+0,9 %) mercredi matin",
+    "WTI : 76,6 $ (+0,7 %)",
+    "Stocks de brut US : −1,43 million de barils (API)"
    ],
    "sources": [
     {
-     "label": "Invezz (15/12/2026)",
-     "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+     "label": "HDFC Sky (16/12/2026)",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-16-2026-brent-rises-0-9percent-to-83-9-supply-glut-fears-cap-recovery"
     }
    ]
   },
@@ -472,12 +472,12 @@
   }
  ],
  "gold": {
-  "asOf": "2026-12-15",
-  "spot": 3701.15,
-  "prevClose": 3663.79,
-  "weekAgo": 3762.77,
-  "monthAgo": 3875.68,
-  "yearAgo": 4274.36,
+  "asOf": "2026-12-16",
+  "spot": 3682.05,
+  "prevClose": 3715.01,
+  "weekAgo": 3788.77,
+  "monthAgo": 3864.44,
+  "yearAgo": 4310.06,
   "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
@@ -542,7 +542,7 @@
    "GHS": 11.97,
    "XOF": 610.4653
   },
-  "fxNote": "Banque du Ghana, clôture du 14/12 : 1 $ = 11,9700 GH¢, 1 € = 12,8620 GH¢ (soit 1 € ≈ 1,0745 $) · 1 € = 655,957 F CFA",
+  "fxNote": "Banque du Ghana, taux publiés le 15/12 : 1 $ = 11,9700 GH¢, 1 € = 12,8620 GH¢ (soit 1 € ≈ 1,0745 $) · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -843,6 +843,10 @@
    [
     "2026-12-14",
     3663.79
+   ],
+   [
+    "2026-12-15",
+    3715.01
    ]
   ],
   "dailySource": [
@@ -872,27 +876,27 @@
   },
   {
    "icon": "💵",
-   "title": "L'or repasse vers 3 700 $ malgré une Fed ferme",
-   "text": "Lundi, l'or a clôturé vers 3 664 $ l'once, en baisse d'environ 2 %. Mardi, il remontait d'environ 1 %, à 3 701 $ vers 13 h 30 (UTC), après avoir réduit ses gains à la publication des prix à la production américains de novembre. Les paris sur une nouvelle hausse de la Fed en janvier continuent de soutenir le dollar et de limiter le rebond.",
+   "title": "L'or rebondit mardi, puis rechute en Asie",
+   "text": "Mardi, l'or a clôturé vers 3 715 $ l'once, en hausse d'environ 1,4 %. Mercredi vers 3 h 37 GMT, il reculait de 0,6 % à 3 682 $ : le dollar reste proche d'un plus haut de 21 mois et les marchés donnent 83 % de chances à une hausse de la Fed en janvier. John Williams (Fed de New York) a jugé probable un besoin de taux plus élevés l'an prochain.",
    "src": [
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "ROIC.ai (15/12/2026)",
-     "https://www.roic.ai/news/gold-pares-gains-after-us-ppi-data-last-up-1-at-370115oz-12-15-2026"
+     "MarketScreener / Reuters (16/12/2026)",
+     "https://www.marketscreener.com/news/gold-slips-on-fed-rate-hike-bets-ce7850dfdc8dff25"
     ]
    ]
   },
   {
    "icon": "🛢️",
-   "title": "Le pétrole retombe, moins de pression inflationniste",
-   "text": "Après un rebond lundi, le Brent est retombé mardi vers 83,8 $ le baril, au plus bas depuis début août, l'AIE prévoyant un surplus d'offre en 2027. Un pétrole moins cher atténue les craintes d'inflation, ce qui peut réduire la pression à la hausse sur les taux, un facteur défavorable à l'or.",
+   "title": "Le pétrole proche de ses plus bas de quatre mois",
+   "text": "Le Brent est tombé mardi à son plus bas depuis quatre mois avant de remonter mercredi matin à 83,9 $, les prévisions tablant sur un surplus d'offre en 2027. Un pétrole moins cher atténue les craintes d'inflation, ce qui peut réduire la pression à la hausse sur les taux, un facteur défavorable à l'or.",
    "src": [
     [
-     "Invezz (15/12/2026)",
-     "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+     "HDFC Sky (16/12/2026)",
+     "https://hdfcsky.com/news/brent-crude-oil-price-today-december-16-2026-brent-rises-0-9percent-to-83-9-supply-glut-fears-cap-recovery"
     ]
    ]
   },
@@ -983,14 +987,6 @@
    "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
   ],
   [
-   "Yahoo Finance – or du 14/12",
-   "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html"
-  ],
-  [
-   "The Company Chronicle – dollar et or",
-   "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
-  ],
-  [
    "Banque du Ghana – CPM de novembre",
    "https://www.bog.gov.gh/wp-content/uploads/2026/12/MPC-Decision-Statement-November-2026-101226.pdf"
   ],
@@ -1015,12 +1011,20 @@
    "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
   ],
   [
-   "Banque du Ghana – taux du 14/12",
-   "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
-  ],
-  [
    "ROIC.ai (15/12/2026)",
    "https://www.roic.ai/news/gold-pares-gains-after-us-ppi-data-last-up-1-at-370115oz-12-15-2026"
+  ],
+  [
+   "MarketScreener / Reuters – or du 16/12",
+   "https://www.marketscreener.com/news/gold-slips-on-fed-rate-hike-bets-ce7850dfdc8dff25"
+  ],
+  [
+   "News Minimalist – taux BoG du 15/12",
+   "https://www.newsminimalist.com/articles/ghana-cedi-weakens-against-dollar-pound-and-euro-on-december-15-882ff637"
+  ],
+  [
+   "USAGOLD – historique des cours",
+   "https://usagold.com/daily-gold-price-history"
   ]
  ],
  "coinPremiums": {
