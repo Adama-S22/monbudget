@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T06:48:00",
+ "updatedAt": "2026-12-16T19:05:00",
  "news": [
   {
    "id": "fr-budget-2027-censures-rejetees",
@@ -72,60 +72,51 @@
    ]
   },
   {
-   "id": "fr-croissance-2026-0-2",
+   "id": "fr-budget-2027-senat-colere",
    "zone": "france",
-   "cat": "Conjoncture",
-   "date": "2026-12-09",
-   "title": "Bercy abaisse sa prévision de croissance 2026 à 0,2 % et cherche 3 à 4 Md€ d'économies",
-   "summary": "Le ministre de l'Économie Roland Lescure a ramené la croissance attendue à 0,2 % en 2026 et à 0,5 % en 2027, tout en maintenant l'objectif de déficit de 5 % du PIB l'an prochain.",
-   "details": "La prévision pour 2026 passe de 0,5 % à 0,2 %, celle de 2027 de 1 % à 0,5 %. Le ministre juge l'objectif de déficit de 5,4 % du PIB en 2026 atteint, mais estime qu'il faudra trouver 3 à 4 milliards d'euros d'économies supplémentaires pour tenir les 5 % en 2027. Selon une note de Reuters relayée par Euronext, l'activité en France se contracte presque sans interruption, à rebours de l'industrie allemande et américaine.",
+   "cat": "Budget",
+   "date": "2026-12-16",
+   "title": "Budget 2027 : la majorité sénatoriale quitte l'hémicycle pour protester contre les choix du gouvernement",
+   "summary": "Mercredi, des dizaines de sénateurs LR et centristes ont quitté la séance des questions au gouvernement. Ils reprochent à l'exécutif d'avoir écarté leur version du budget, qui prévoyait un déficit de 5,1 % du PIB.",
+   "details": "La veille, l'Assemblée avait adopté le budget en nouvelle lecture grâce au 49.3, les motions de censure ayant été rejetées. Le gouvernement a rétabli un effort d'environ 5,4 Md€ demandé aux collectivités locales et prévoit de relever de 700 M€ la contribution exceptionnelle sur les bénéfices des grandes entreprises. Le chef des sénateurs LR, Mathieu Darnaud, a parlé de « mascarade budgétaire » ; Sébastien Lecornu a répondu que la majorité voulait gagner sur tous les tableaux. L'objectif du gouvernement reste un déficit de 5 % du PIB en 2027, avec une adoption définitive espérée vendredi 18 décembre.",
    "figures": [
-    "Croissance 2026 : 0,2 % (contre 0,5 %)",
-    "Croissance 2027 : 0,5 % (contre 1 %)",
-    "Déficit : 5,4 % du PIB en 2026, 5 % visé en 2027",
-    "Économies à trouver : 3 à 4 Md€"
+    "Effort demandé aux collectivités : ≈ 5,4 Md€",
+    "Version du Sénat : déficit de 5,1 % du PIB",
+    "Objectif du gouvernement : 5 % du PIB en 2027",
+    "Surtaxe des grandes entreprises : +700 M€"
    ],
    "sources": [
     {
-     "label": "La Gazette France / AFP (09/12/2026)",
-     "url": "https://www.lagazettefrance.fr/article/le-gouvernement-abaisse-sa-prevision-de-croissance-a-0-2-en-2026-et-0-5-en-2027-lescure"
+     "label": "Ouest-France (16/12/2026)",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-furieux-des-arbitrages-de-sebastien-lecornu-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-lhemicycle-cb71e752-f95f-11f1-8d3c-6c4c1e8f88a2"
     },
     {
-     "label": "Euronext / Reuters (11/12/2026)",
-     "url": "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+     "label": "Le JDD (16/12/2026)",
+     "url": "https://www.lejdd.fr/politique/une-mascarade-budgetaire-en-colere-contre-sebastien-lecornu-la-majorite-senatoriale-quitte-lhemicycle-191560"
     }
    ]
   },
   {
-   "id": "gh-cedi-bog-15-12",
+   "id": "gh-cedi-bog-16-12",
    "zone": "ghana",
    "cat": "Change",
-   "date": "2026-12-15",
-   "title": "Cédi : le dollar grimpe à 11,97 GH¢ à la Banque du Ghana, +1,1 % en une séance",
-   "summary": "Selon les taux publiés mardi (clôture de lundi), 1 $ vaut en moyenne 11,97 GH¢ et 1 € 12,86 GH¢ à la Banque du Ghana. Les banques commerciales vendaient le dollar autour de 12,30–12,35 GH¢ lundi.",
-   "details": "Le taux moyen du dollar est passé de 11,84 GH¢ vendredi à 11,97 GH¢ lundi, soit environ 1,1 % de plus en une séance ; l'euro a progressé d'environ 0,75 % et la livre d'environ 0,7 %. Lundi matin, Absa vendait le dollar à 12,30 GH¢ et CalBank à 12,35 GH¢, l'euro se vendant entre 13,25 et 13,59 GH¢ au guichet. Les taux des banques et des bureaux de change peuvent différer de ceux de la Banque du Ghana. En novembre, la Banque du Ghana a abaissé son taux directeur de 14 % à 11 %.",
+   "date": "2026-12-16",
+   "title": "Cédi : léger répit, le dollar revient à 11,90 GH¢ à la Banque du Ghana",
+   "summary": "Selon les taux publiés mercredi par la Banque du Ghana, 1 $ vaut en moyenne 11,90 GH¢ et 1 € 12,79 GH¢, contre 11,97 GH¢ et 12,86 GH¢ la veille. Le cédi se raffermit face au dollar, à l'euro et à la livre.",
+   "details": "Après une forte hausse du dollar lundi (+1,1 % en une séance), le cédi a regagné un peu de terrain : le dollar recule d'environ 0,07 GH¢, l'euro aussi, et la livre d'environ 0,11 GH¢. Le taux d'achat du dollar est de 11,8941 GH¢ et le taux de vente de 11,9060 GH¢. Les taux pratiqués par les banques et bureaux de change restent plus élevés que ceux de la Banque du Ghana. En décembre, la GoldBod vend des dollars aux banques pour soutenir la monnaie.",
    "figures": [
-    "BoG (14/12) : 1 $ = 11,9700 GH¢ · 1 € = 12,8620 GH¢",
-    "Dollar : ≈ +1,13 % par rapport au 11/12",
-    "Banques (14/12) : 1 $ vendu 12,30–12,35 GH¢",
-    "Taux directeur BoG : 11 % (contre 14 %)"
+    "BoG (16/12) : 1 $ ≈ 11,90 GH¢ (11,97 la veille)",
+    "1 € ≈ 12,79 GH¢ (12,86 la veille)",
+    "1 £ ≈ 15,28 GH¢ (−0,11 GH¢)"
    ],
    "sources": [
     {
-     "label": "Banque du Ghana – taux interbancaires (14/12/2026)",
+     "label": "Pulse Ghana (16/12/2026)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-16-2026121609212488852"
+    },
+    {
+     "label": "Banque du Ghana – taux interbancaires",
      "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
-    },
-    {
-     "label": "Pulse Ghana (15/12/2026)",
-     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-exchange-rates-december-15-2026121506374223285"
-    },
-    {
-     "label": "3News (14/12/2026)",
-     "url": "https://3news.com/business/finance/dollar-rate-today-14-december-2026"
-    },
-    {
-     "label": "Banque du Ghana – CPM de novembre",
-     "url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/MPC-Decision-Statement-November-2026-101226.pdf"
     }
    ]
   },
@@ -319,42 +310,51 @@
    ]
   },
   {
-   "id": "af-nigeria-naira-ecart",
+   "id": "af-nigeria-inflation-13-92",
    "zone": "afrique",
-   "cat": "Nigeria",
-   "date": "2026-12-11",
-   "title": "Nigeria : l'écart entre naira officiel et parallèle grimpe à 95,50 ₦",
-   "summary": "Le 10 décembre, le dollar valait 1 395,50 ₦ sur le marché officiel et 1 491 ₦ au marché parallèle, un écart qui s'est creusé en un jour.",
-   "details": "La veille, l'écart n'était que de 85 ₦. Le gouverneur de la banque centrale, Olayemi Cardoso, attribue une partie de la pression à des facteurs saisonniers, comme les ajustements de portefeuilles de fin d'année. La CBN a instauré un classement en trois catégories des opérateurs de change, avec des capitaux minimums de 20 et 10 Md ₦ pour les non-banques.",
+   "cat": "Inflation",
+   "date": "2026-12-15",
+   "title": "Nigeria : l'inflation descend à 13,92 % en novembre, mais les prix mensuels accélèrent",
+   "summary": "Selon le bureau national des statistiques (NBS), l'inflation sur un an a reculé à 13,92 % en novembre, contre 14,06 % en octobre. Sur un mois, les prix ont toutefois augmenté de 1,10 %, contre 0,43 % le mois précédent.",
+   "details": "La hausse des prix alimentaires ralentit à 17,94 % sur un an, contre 19,13 % en octobre, mais repart légèrement sur un mois (+0,12 %). L'inflation sous-jacente remonte en revanche à 11,49 % sur un an, contre 10,78 %, avec une forte hausse mensuelle de 1,93 %. En novembre 2025, l'inflation était encore de 17,33 %.",
    "figures": [
-    "Officiel : 1 395,50 ₦/$ (10/12)",
-    "Parallèle : 1 491 ₦/$",
-    "Écart : 95,50 ₦ (contre 85 ₦ la veille)"
+    "Inflation : 13,92 % (14,06 % en octobre)",
+    "Sur un mois : +1,10 % (+0,43 % en octobre)",
+    "Alimentation : 17,94 % sur un an",
+    "Sous-jacente : 11,49 % (10,78 % en octobre)"
    ],
    "sources": [
     {
-     "label": "Nairametrics (11/12/2026)",
-     "url": "https://nairametrics.com/2026/12/11/naira-fx-gap-widens-to-n95-50-as-parallel-market-dollar-rate-climbs-to-n1491/"
+     "label": "allAfrica (15/12/2026)",
+     "url": "https://allafrica.com/stories/202612160143.html"
+    },
+    {
+     "label": "PRNigeria (15/12/2026)",
+     "url": "https://prnigeria.com/2026/12/15/nigeria-inflation-rate-drops/"
     }
    ]
   },
   {
-   "id": "mo-g20-jour2-energie-ia",
+   "id": "mo-uk-inflation-3-6-novembre",
    "zone": "monde",
-   "cat": "G20",
-   "date": "2026-12-15",
-   "title": "G20 de Miami : dernier jour consacré à l'énergie et à l'IA, avant un dîner Trump–Xi",
-   "summary": "Donald Trump a pressé les dirigeants d'augmenter la production d'énergie et d'accélérer l'IA. Une prolongation de la trêve commerciale sino-américaine est attendue.",
-   "details": "La seconde et dernière journée du sommet, au Trump National Doral, porte sur la sécurité énergétique et l'intelligence artificielle. Elle doit se conclure par une conférence de presse puis un dîner avec Xi Jinping ; la Maison-Blanche ne prévoit pas d'annonce majeure. Les États-Unis et la Chine devraient prolonger leur trêve commerciale, qui expire en janvier. Lundi, Donald Trump a annoncé un cessez-le-feu temporaire en Ukraine pour les prochains jours.",
+   "cat": "Inflation",
+   "date": "2026-12-16",
+   "title": "Royaume-Uni : l'inflation reste à 3,6 % en novembre, veille d'une décision serrée de la Banque d'Angleterre",
+   "summary": "L'inflation britannique est restée stable à 3,6 % en novembre, alors que les économistes attendaient 3,7 %. La baisse des prix à la pompe a compensé la hausse de l'alimentation.",
+   "details": "Ce niveau est le plus élevé depuis octobre 2025. La Banque d'Angleterre a relevé son taux à 4 % le mois dernier, sa première hausse en trois ans. Les marchés anticipent une nouvelle hausse à 4,25 % jeudi, mais certains économistes jugent la décision très incertaine et envisagent un statu quo.",
    "figures": [
-    "Sommet : 14–15 décembre, Doral (Floride)",
-    "Trêve commerciale États-Unis–Chine : expire en janvier",
-    "Cessez-le-feu temporaire annoncé en Ukraine"
+    "Inflation RU : 3,6 % (attendu : 3,7 %)",
+    "Taux de la BoE : 4 %",
+    "Hausse anticipée jeudi : 4,25 %"
    ],
    "sources": [
     {
-     "label": "The National (15/12/2026)",
-     "url": "https://www.thenationalnews.com/news/us/2026/12/15/trump-xi-g20-miami/"
+     "label": "AP (16/12/2026)",
+     "url": "https://www.clickondetroit.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/"
+    },
+    {
+     "label": "IndexBox (16/12/2026)",
+     "url": "https://www.indexbox.io/blog/uk-inflation-holds-at-36-in-november-complicating-rate-decision/"
     }
    ]
   },
@@ -450,30 +450,29 @@
    ]
   },
   {
-   "id": "co-cyber-monday-record-ia",
+   "id": "co-us-ventes-detail-novembre",
    "zone": "conso",
-   "cat": "E-commerce",
-   "date": "2026-12-01",
-   "title": "Cyber Monday record à 15,6 Md$ aux États-Unis, porté par le mobile et les assistants IA",
-   "summary": "Les achats en ligne du Cyber Monday ont atteint 15,6 Md$, en hausse de 9,5 %. Le trafic venu d'outils d'IA vers les sites marchands a presque doublé sur un an.",
-   "details": "Selon Adobe, le montant dépasse sa propre prévision de 15,1 Md$. Sur l'ensemble de la Cyber Week, de Thanksgiving au Cyber Monday, les ventes en ligne ont atteint 48,6 Md$. Les smartphones ont généré 59 % des achats du Cyber Monday, soit 9,2 Md$.",
+   "cat": "Consommation",
+   "date": "2026-12-16",
+   "title": "États-Unis : ventes au détail stables en novembre, en début de saison des fêtes",
+   "summary": "Les ventes au détail américaines n'ont pas progressé en novembre, comme prévu, après une hausse révisée à 0,3 % en octobre. Hors automobiles, elles sont aussi stables, un peu mieux qu'attendu.",
+   "details": "Sur un an, les ventes progressent de 6,2 %. Les économistes tablaient sur un léger recul hors automobiles (−0,1 %), finalement évité. Ce chiffre, publié mercredi, a été suivi d'une baisse marquée de l'or, les marchés continuant de parier sur de nouvelles hausses de taux de la Fed.",
    "figures": [
-    "Cyber Monday : 15,6 Md$ (+9,5 %)",
-    "Cyber Week : 48,6 Md$ (+9,9 %)",
-    "Trafic IA : +91 % sur un an",
-    "Mobile : 59 % des ventes"
+    "Novembre : 0,0 % sur un mois",
+    "Octobre (révisé) : +0,3 %",
+    "Sur un an : +6,2 %"
    ],
    "sources": [
     {
-     "label": "Adobe (01/12/2026)",
-     "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+     "label": "Kitco (16/12/2026)",
+     "url": "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
     }
    ]
   }
  ],
  "gold": {
   "asOf": "2026-12-16",
-  "spot": 3682.05,
+  "spot": 3631.0,
   "prevClose": 3715.01,
   "weekAgo": 3788.77,
   "monthAgo": 3864.44,
@@ -538,11 +537,11 @@
    ]
   ],
   "fx": {
-   "EUR": 0.930648,
-   "GHS": 11.97,
-   "XOF": 610.4653
+   "EUR": 0.930273,
+   "GHS": 11.9001,
+   "XOF": 610.219
   },
-  "fxNote": "Banque du Ghana, taux publiés le 15/12 : 1 $ = 11,9700 GH¢, 1 € = 12,8620 GH¢ (soit 1 € ≈ 1,0745 $) · 1 € = 655,957 F CFA",
+  "fxNote": "Banque du Ghana, taux du 16/12 (Pulse Ghana) : 1 $ = 11,9001 GH¢, 1 € = 12,7920 GH¢ (soit 1 € ≈ 1,0750 $) · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -876,16 +875,20 @@
   },
   {
    "icon": "💵",
-   "title": "L'or rebondit mardi, puis rechute en Asie",
-   "text": "Mardi, l'or a clôturé vers 3 715 $ l'once, en hausse d'environ 1,4 %. Mercredi vers 3 h 37 GMT, il reculait de 0,6 % à 3 682 $ : le dollar reste proche d'un plus haut de 21 mois et les marchés donnent 83 % de chances à une hausse de la Fed en janvier. John Williams (Fed de New York) a jugé probable un besoin de taux plus élevés l'an prochain.",
+   "title": "L'or rechute de plus de 2 % mercredi, au plus bas depuis deux semaines",
+   "text": "Après une clôture vers 3 715 $ mardi, l'once est descendue vers 3 631 $ mercredi en milieu de journée (13 h 30 GMT), soit près de 2 % de baisse. Le dollar proche d'un plus haut de 21 mois, des rendements américains en hausse et 83 % de chances de hausse de la Fed en janvier pèsent sur le métal. L'argent, le platine et le palladium reculaient aussi d'environ 2 %.",
    "src": [
+    [
+     "Kitco (16/12/2026)",
+     "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+    ],
+    [
+     "IUX (16/12/2026)",
+     "https://www.iux24.com/news/gold-falls-to-two-week-low-as-dollar-rises-and-fed-hike-concerns-grow-20261216/"
+    ],
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
-    ],
-    [
-     "MarketScreener / Reuters (16/12/2026)",
-     "https://www.marketscreener.com/news/gold-slips-on-fed-rate-hike-bets-ce7850dfdc8dff25"
     ]
    ]
   },
@@ -903,11 +906,15 @@
   {
    "icon": "📅",
    "title": "Une semaine chargée en banques centrales",
-   "text": "Prix à la production mardi, ventes au détail mercredi, puis décisions de la BCE et de la Banque d'Angleterre jeudi et de la Banque du Japon vendredi : autant de rendez-vous susceptibles de faire bouger le dollar et l'or.",
+   "text": "Les ventes au détail américaines de novembre sont restées stables mercredi. Jeudi, la BCE et la Banque d'Angleterre se prononcent (l'inflation britannique est restée à 3,6 % en novembre), puis la Banque du Japon vendredi : autant de rendez-vous susceptibles de faire bouger le dollar et l'or.",
    "src": [
     [
-     "TMGM",
-     "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-slides-back-to-3-700-as-fed-hike-bets-and-bullish-usd-continue-to-cap-upside-202612140454"
+     "Kitco (16/12/2026)",
+     "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+    ],
+    [
+     "AP (16/12/2026)",
+     "https://www.clickondetroit.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/"
     ],
     [
      "Euronext / Reuters",
@@ -983,6 +990,10 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   [
+   "Kitco – or du 16/12",
+   "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+  ],
+  [
    "ROIC.ai – or du 14/12 (17 h GMT)",
    "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
   ],
@@ -1011,20 +1022,16 @@
    "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
   ],
   [
-   "ROIC.ai (15/12/2026)",
-   "https://www.roic.ai/news/gold-pares-gains-after-us-ppi-data-last-up-1-at-370115oz-12-15-2026"
-  ],
-  [
    "MarketScreener / Reuters – or du 16/12",
    "https://www.marketscreener.com/news/gold-slips-on-fed-rate-hike-bets-ce7850dfdc8dff25"
   ],
   [
-   "News Minimalist – taux BoG du 15/12",
-   "https://www.newsminimalist.com/articles/ghana-cedi-weakens-against-dollar-pound-and-euro-on-december-15-882ff637"
-  ],
-  [
    "USAGOLD – historique des cours",
    "https://usagold.com/daily-gold-price-history"
+  ],
+  [
+   "Pulse Ghana – taux BoG du 16/12",
+   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-16-2026121609212488852"
   ]
  ],
  "coinPremiums": {
