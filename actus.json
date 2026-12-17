@@ -1,6 +1,73 @@
 {
- "updatedAt": "2026-12-16T19:05:00",
+ "updatedAt": "2026-12-17T06:53:02",
  "news": [
+  {
+   "id": "fr-insee-croissance-0-2-2026",
+   "zone": "france",
+   "cat": "Conjoncture",
+   "date": "2026-12-16",
+   "title": "Insee : croissance abaissée à 0,2 % en 2026, petit rebond attendu au 4e trimestre",
+   "summary": "L'Insee prévoit +0,3 % au 4e trimestre après un recul au 3e, mais seulement +0,2 % sur l'année 2026 et +0,1 % par trimestre début 2027.",
+   "details": "Dans sa note de conjoncture publiée le 16 décembre, l'Insee table sur une hausse du PIB de 0,3 % au 4e trimestre, après une baisse de 0,2 % au 3e. Sur l'ensemble de 2026, la croissance ne dépasserait pas 0,2 %, contre 0,4 % prévu en septembre et 0,9 % en 2025. Le rythme retomberait à 0,1 % par trimestre au premier semestre 2027. L'inflation, montée à 3,4 % en octobre puis 2,8 % en novembre, resterait proche de 3 % jusqu'en février avant de revenir vers 2,5 % en juin 2027. Le chômage passerait de 8,2 % à 8,5 % d'ici mi-2027.",
+   "figures": [
+    "PIB 2026 : +0,2 % (0,4 % prévu en septembre)",
+    "PIB T4 2026 : +0,3 %",
+    "Inflation : ~3 % jusqu'en février, 2,5 % en juin 2027",
+    "Chômage : 8,5 % attendu en juin 2027"
+   ],
+   "sources": [
+    {
+     "label": "Boursorama / Reuters (16/12/2026)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/france-l-insee-abaisse-a-0-2-sa-prevision-de-croissance-pour-2026-7d4d3bb042b24948343eae7daee31863"
+    }
+   ]
+  },
+  {
+   "id": "fr-credit-immo-taux-pres-4",
+   "zone": "france",
+   "cat": "Crédit",
+   "date": "2026-12-16",
+   "title": "Crédit immobilier : le taux moyen sur 25 ans approche 3,9 % à la veille de la BCE",
+   "summary": "Selon les relevés de courtiers, les taux moyens hors assurance atteignent 3,78 % sur 20 ans et 3,88 % sur 25 ans, et les banques ont encore relevé leurs barèmes en décembre.",
+   "details": "Les taux immobiliers continuent de monter : environ 3,05 % sur 10 ans, 3,59 % sur 15 ans, 3,78 % sur 20 ans et 3,88 % sur 25 ans en moyenne, hors assurance. Les banques ont relevé leurs grilles d'environ 0,20 point en décembre, après une hausse de 0,13 à 0,19 point entre octobre et novembre. En cause : un taux de l'OAT à 10 ans proche de 4,7–5 % et une BCE qui devrait porter son taux de dépôt à 2,75 % jeudi. Exemple cité : pour 250 000 € sur 25 ans, passer de 3,5 % à 4 % ajoute environ 68 € par mois.",
+   "figures": [
+    "25 ans : 3,88 % en moyenne (hors assurance)",
+    "20 ans : 3,78 %",
+    "Barèmes bancaires : +0,20 point en décembre",
+    "250 000 € sur 25 ans : +68 €/mois entre 3,5 % et 4 %"
+   ],
+   "sources": [
+    {
+     "label": "Le Média de l'Investisseur (16/12/2026)",
+     "url": "https://lemediadelinvestisseur.fr/actualite/credit-immobilier-taux-4-pourcent-bce-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "fr-budget-2027-senat-colere",
+   "zone": "france",
+   "cat": "Budget",
+   "date": "2026-12-16",
+   "title": "Budget 2027 : la majorité sénatoriale quitte l'hémicycle pour protester contre les choix du gouvernement",
+   "summary": "Mercredi, des dizaines de sénateurs LR et centristes ont quitté la séance des questions au gouvernement. Ils reprochent à l'exécutif d'avoir écarté leur version du budget, qui prévoyait un déficit de 5,1 % du PIB.",
+   "details": "La veille, l'Assemblée avait adopté le budget en nouvelle lecture grâce au 49.3, les motions de censure ayant été rejetées. Le gouvernement a rétabli un effort d'environ 5,4 Md€ demandé aux collectivités locales et prévoit de relever de 700 M€ la contribution exceptionnelle sur les bénéfices des grandes entreprises. Le chef des sénateurs LR, Mathieu Darnaud, a parlé de « mascarade budgétaire » ; Sébastien Lecornu a répondu que la majorité voulait gagner sur tous les tableaux. L'objectif du gouvernement reste un déficit de 5 % du PIB en 2027, avec une adoption définitive espérée vendredi 18 décembre.",
+   "figures": [
+    "Effort demandé aux collectivités : ≈ 5,4 Md€",
+    "Version du Sénat : déficit de 5,1 % du PIB",
+    "Objectif du gouvernement : 5 % du PIB en 2027",
+    "Surtaxe des grandes entreprises : +700 M€"
+   ],
+   "sources": [
+    {
+     "label": "Ouest-France (16/12/2026)",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-furieux-des-arbitrages-de-sebastien-lecornu-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-lhemicycle-cb71e752-f95f-11f1-8d3c-6c4c1e8f88a2"
+    },
+    {
+     "label": "Le JDD (16/12/2026)",
+     "url": "https://www.lejdd.fr/politique/une-mascarade-budgetaire-en-colere-contre-sebastien-lecornu-la-majorite-senatoriale-quitte-lhemicycle-191560"
+    }
+   ]
+  },
   {
    "id": "fr-budget-2027-censures-rejetees",
    "zone": "france",
@@ -27,72 +94,21 @@
    ]
   },
   {
-   "id": "fr-prime-noel-15-decembre",
-   "zone": "france",
-   "cat": "Aides",
-   "date": "2026-12-14",
-   "title": "Prime de Noël : versement à partir du mardi 15 décembre, 152,45 € pour une personne seule",
-   "summary": "Les foyers qui touchaient le RSA, l'ASS ou l'AER en novembre recevront automatiquement la prime de Noël à partir du 15 décembre. Les montants n'ont pas changé.",
-   "details": "Plus de 2 millions de foyers sont concernés, pour un coût d'environ 450 M€ pour l'État. Le montant dépend de la composition du foyer : 152,45 € pour une personne seule, 228,68 € pour un couple sans enfant et 320,15 € pour un couple avec deux enfants. Le virement peut mettre quelques jours à apparaître selon les banques. Si les droits ont démarré en décembre, la prime arrive en janvier 2027.",
-   "figures": [
-    "Personne seule : 152,45 €",
-    "Couple avec 2 enfants : 320,15 €",
-    "Bénéficiaires : plus de 2 millions",
-    "Coût pour l'État : 450 M€"
-   ],
-   "sources": [
-    {
-     "label": "Bulletin des Communes (13/12/2026)",
-     "url": "https://bulletindescommunes.net/semaine-du-14-decembre-2026/"
-    },
-    {
-     "label": "MoneyVox (09/11/2026)",
-     "url": "https://www.moneyvox.fr/votre-argent/actualites/111154/prime-de-noel-2026-c-est-officiel-le-virement-aura-lieu-le-15-decembre"
-    }
-   ]
-  },
-  {
-   "id": "fr-inflation-novembre-livret-a",
-   "zone": "france",
-   "cat": "Épargne",
-   "date": "2026-12-11",
-   "title": "Inflation confirmée à 2,8 % en novembre : le Livret A pourrait remonter à 2,5–2,6 % en février",
-   "summary": "L'Insee a révisé l'inflation de novembre à 2,8 % sur un an. Selon la formule officielle, le Livret A, aujourd'hui à 1,7 %, pourrait passer à 2,5 ou 2,6 % au 1er février 2027.",
-   "details": "L'estimation provisoire publiée fin novembre donnait 2,9 % ; le chiffre définitif du 11 décembre est de 2,8 %, après 3,4 % en octobre. Les taux réglementés actuels (Livret A et LDDS à 1,7 %, LEP à 2,5 %) s'appliquent jusqu'au 31 janvier 2027. La projection reste provisoire : elle dépend encore de l'inflation de décembre, et le nouveau taux sera fixé en janvier.",
-   "figures": [
-    "Inflation novembre : 2,8 % (provisoire : 2,9 % ; octobre : 3,4 %)",
-    "Livret A : 1,7 % → projeté 2,5–2,6 %",
-    "LEP : 2,5 % → projeté 3,0–3,1 %"
-   ],
-   "sources": [
-    {
-     "label": "Selectra (11/12/2026)",
-     "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
-    }
-   ]
-  },
-  {
-   "id": "fr-budget-2027-senat-colere",
-   "zone": "france",
-   "cat": "Budget",
+   "id": "gh-achats-publics-made-in-ghana",
+   "zone": "ghana",
+   "cat": "Commerce",
    "date": "2026-12-16",
-   "title": "Budget 2027 : la majorité sénatoriale quitte l'hémicycle pour protester contre les choix du gouvernement",
-   "summary": "Mercredi, des dizaines de sénateurs LR et centristes ont quitté la séance des questions au gouvernement. Ils reprochent à l'exécutif d'avoir écarté leur version du budget, qui prévoyait un déficit de 5,1 % du PIB.",
-   "details": "La veille, l'Assemblée avait adopté le budget en nouvelle lecture grâce au 49.3, les motions de censure ayant été rejetées. Le gouvernement a rétabli un effort d'environ 5,4 Md€ demandé aux collectivités locales et prévoit de relever de 700 M€ la contribution exceptionnelle sur les bénéfices des grandes entreprises. Le chef des sénateurs LR, Mathieu Darnaud, a parlé de « mascarade budgétaire » ; Sébastien Lecornu a répondu que la majorité voulait gagner sur tous les tableaux. L'objectif du gouvernement reste un déficit de 5 % du PIB en 2027, avec une adoption définitive espérée vendredi 18 décembre.",
+   "title": "Achats publics : l'État veut imposer la priorité aux produits fabriqués au Ghana",
+   "summary": "Le gouvernement prévoit de modifier la loi sur les marchés publics pour obliger les institutions publiques à privilégier les biens produits localement.",
+   "details": "Annoncée dans la déclaration budgétaire 2027, la réforme de la loi sur les marchés publics obligerait les administrations et organismes publics à donner la priorité aux produits fabriqués au Ghana lorsqu'ils dépensent l'argent de l'État. L'information a été présentée par Theo Acheampong, conseiller technique au ministère des Finances. Aucun calendrier ni montant n'a encore été précisé.",
    "figures": [
-    "Effort demandé aux collectivités : ≈ 5,4 Md€",
-    "Version du Sénat : déficit de 5,1 % du PIB",
-    "Objectif du gouvernement : 5 % du PIB en 2027",
-    "Surtaxe des grandes entreprises : +700 M€"
+    "Mesure inscrite au budget 2027",
+    "Cible : achats des institutions publiques"
    ],
    "sources": [
     {
-     "label": "Ouest-France (16/12/2026)",
-     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-furieux-des-arbitrages-de-sebastien-lecornu-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-lhemicycle-cb71e752-f95f-11f1-8d3c-6c4c1e8f88a2"
-    },
-    {
-     "label": "Le JDD (16/12/2026)",
-     "url": "https://www.lejdd.fr/politique/une-mascarade-budgetaire-en-colere-contre-sebastien-lecornu-la-majorite-senatoriale-quitte-lhemicycle-191560"
+     "label": "GBC Ghana (16/12/2026)",
+     "url": "https://www.gbcghanaonline.com/general-news/government-to-amend-procurement-act/2026/"
     }
    ]
   },
@@ -167,55 +183,6 @@
    ]
   },
   {
-   "id": "gh-goldbod-ventes-dollars",
-   "zone": "ghana",
-   "cat": "Cédi / or",
-   "date": "2026-12-10",
-   "title": "GoldBod : 370 M$ vendus aux banques en décembre pour soutenir le cédi",
-   "summary": "La GoldBod a ajouté une vente de 120 M$ le 9 décembre aux 250 M$ déjà cédés ce mois-ci. En novembre, elle n'aurait vendu que 555 M$ aux banques sur 800 M$ prévus.",
-   "details": "Les ventes se font aux banques commerciales les mardis et jeudis via la plateforme GoFX, à laquelle la Banque du Ghana a accès en temps réel. Pour novembre, la GoldBod avait projeté 1,2 Md$ de devises, dont 800 M$ destinés aux banques ; 555 M$ auraient été effectivement vendus, selon des chiffres rapportés par la presse et non confirmés officiellement. Databank Research estime que l'offre de dollars de la GoldBod devrait rester faible à court terme, la baisse des cours de l'or réduisant ses recettes.",
-   "figures": [
-    "Décembre : 370 M$ (250 + 120)",
-    "Novembre : 555 M$ vendus sur 800 M$ visés (non officiel)",
-    "Prévision Databank : 11,48–11,90 GH¢ pour 1 $"
-   ],
-   "sources": [
-    {
-     "label": "NewsGhana (10/12/2026)",
-     "url": "https://newsghana.com.gh/goldbod-120-million-dollar-sale-cedi-december/"
-    },
-    {
-     "label": "MyJoyOnline (08/12/2026)",
-     "url": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/"
-    }
-   ]
-  },
-  {
-   "id": "gh-pib-t3-6-9",
-   "zone": "ghana",
-   "cat": "Croissance",
-   "date": "2026-12-09",
-   "title": "PIB du Ghana : +6,9 % au 3e trimestre, rythme le plus rapide depuis deux ans",
-   "summary": "Le Service statistique du Ghana a publié le 9 décembre une croissance de 6,9 % sur un an au 3e trimestre 2026, portée par les services et l'industrie.",
-   "details": "Entre juillet et septembre 2026, l'économie ghanéenne a progressé de 6,9 % sur un an, contre 5,3 % un an plus tôt et 6 % au 2e trimestre. Les services, qui pèsent près de 43 % du PIB, ont fourni plus de la moitié de la croissance. L'industrie rebondit nettement (+5,7 % contre +0,8 %), tandis que l'agriculture ralentit (+3,8 % contre +8,6 %), plombée par une chute de 17,5 % de la pêche. Hors pétrole, la croissance atteint 6,3 %. Ces chiffres restent provisoires.",
-   "figures": [
-    "PIB T3 2026 : +6,9 % sur un an (5,3 % au T3 2025)",
-    "Hors pétrole : +6,3 %",
-    "Industrie : +5,7 % · agriculture : +3,8 %",
-    "PIB nominal du trimestre : 392,4 Md GH¢ (+13,8 %)"
-   ],
-   "sources": [
-    {
-     "label": "World Today News (10/12/2026)",
-     "url": "https://www.world-today-news.com/ghana-economy-grows-6-9-in-q3-2026-fastest-pace-in-two-years/"
-    },
-    {
-     "label": "Rio Times (10/12/2026)",
-     "url": "https://www.riotimesonline.com/ghana-economy-grows-third-quarter-2026"
-    }
-   ]
-  },
-  {
    "id": "gh-hausses-prix-ciblees",
    "zone": "ghana",
    "cat": "Prix",
@@ -236,6 +203,30 @@
     {
      "label": "GhanaWeb (09/12/2026)",
      "url": "https://www.ghanaweb.com/GhanaHomePage/business/BoG-rules-out-December-FX-intervention-2065119"
+    }
+   ]
+  },
+  {
+   "id": "gh-goldbod-ventes-dollars",
+   "zone": "ghana",
+   "cat": "Cédi / or",
+   "date": "2026-12-10",
+   "title": "GoldBod : 370 M$ vendus aux banques en décembre pour soutenir le cédi",
+   "summary": "La GoldBod a ajouté une vente de 120 M$ le 9 décembre aux 250 M$ déjà cédés ce mois-ci. En novembre, elle n'aurait vendu que 555 M$ aux banques sur 800 M$ prévus.",
+   "details": "Les ventes se font aux banques commerciales les mardis et jeudis via la plateforme GoFX, à laquelle la Banque du Ghana a accès en temps réel. Pour novembre, la GoldBod avait projeté 1,2 Md$ de devises, dont 800 M$ destinés aux banques ; 555 M$ auraient été effectivement vendus, selon des chiffres rapportés par la presse et non confirmés officiellement. Databank Research estime que l'offre de dollars de la GoldBod devrait rester faible à court terme, la baisse des cours de l'or réduisant ses recettes.",
+   "figures": [
+    "Décembre : 370 M$ (250 + 120)",
+    "Novembre : 555 M$ vendus sur 800 M$ visés (non officiel)",
+    "Prévision Databank : 11,48–11,90 GH¢ pour 1 $"
+   ],
+   "sources": [
+    {
+     "label": "NewsGhana (10/12/2026)",
+     "url": "https://newsghana.com.gh/goldbod-120-million-dollar-sale-cedi-december/"
+    },
+    {
+     "label": "MyJoyOnline (08/12/2026)",
+     "url": "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/"
     }
    ]
   },
@@ -261,26 +252,6 @@
     {
      "label": "Africtelegraph (02/12/2026)",
      "url": "https://africtelegraph.com/blog/zone-uemoa-la-politique-monetaire-figee-a-3-pour-decembre-2026/"
-    }
-   ]
-  },
-  {
-   "id": "af-cedeao-70e-sommet-abuja",
-   "zone": "afrique",
-   "cat": "CEDEAO",
-   "date": "2026-12-13",
-   "title": "CEDEAO : 70e sommet à Abuja, une nouvelle équipe à la tête de la Commission",
-   "summary": "Les chefs d'État étaient convoqués le 13 décembre à Abuja. En amont, le vice-président et cinq commissaires de la nouvelle Commission dirigée par le Sénégalais Birame Diop ont prêté serment.",
-   "details": "La prestation de serment a eu lieu le 9 décembre, à l'ouverture du Conseil des ministres. Anthony Ogunjimi devient vice-président, et Amin Sulemani prend en charge les infrastructures, l'énergie et le numérique. Les ministres ont examiné le rapport annuel sur l'état de la Communauté et les états financiers. Les mandats à la Commission durent quatre ans.",
-   "figures": [
-    "Sommet : 70e session ordinaire, 13/12 à Abuja",
-    "Commission : mandat 2026–2030",
-    "5 commissaires et 1 vice-président investis"
-   ],
-   "sources": [
-    {
-     "label": "Senego (10/12/2026)",
-     "url": "https://senego.com/les-nouveaux-responsables-de-la-cedeao-pretent-serment-avant-le-sommet-dabuja_2033392.html"
     }
    ]
   },
@@ -335,6 +306,51 @@
    ]
   },
   {
+   "id": "af-cedeao-70e-sommet-abuja",
+   "zone": "afrique",
+   "cat": "CEDEAO",
+   "date": "2026-12-13",
+   "title": "CEDEAO : 70e sommet à Abuja, une nouvelle équipe à la tête de la Commission",
+   "summary": "Les chefs d'État étaient convoqués le 13 décembre à Abuja. En amont, le vice-président et cinq commissaires de la nouvelle Commission dirigée par le Sénégalais Birame Diop ont prêté serment.",
+   "details": "La prestation de serment a eu lieu le 9 décembre, à l'ouverture du Conseil des ministres. Anthony Ogunjimi devient vice-président, et Amin Sulemani prend en charge les infrastructures, l'énergie et le numérique. Les ministres ont examiné le rapport annuel sur l'état de la Communauté et les états financiers. Les mandats à la Commission durent quatre ans.",
+   "figures": [
+    "Sommet : 70e session ordinaire, 13/12 à Abuja",
+    "Commission : mandat 2026–2030",
+    "5 commissaires et 1 vice-président investis"
+   ],
+   "sources": [
+    {
+     "label": "Senego (10/12/2026)",
+     "url": "https://senego.com/les-nouveaux-responsables-de-la-cedeao-pretent-serment-avant-le-sommet-dabuja_2033392.html"
+    }
+   ]
+  },
+  {
+   "id": "mo-bce-hausse-attendue-2-75",
+   "zone": "monde",
+   "cat": "Taux",
+   "date": "2026-12-17",
+   "title": "BCE : une hausse du taux de dépôt à 2,75 % attendue ce jeudi, l'euro au plus bas de 21 mois",
+   "summary": "Les marchés jugent quasi certaine une 3e hausse des taux de la BCE cette année. L'euro est tombé vers 1,066–1,068 $, au plus bas depuis 21 mois.",
+   "details": "La Banque centrale européenne se prononce ce jeudi 17 décembre : une hausse de 25 points de base du taux de dépôt, à 2,75 %, est intégrée à environ 97 % par les marchés selon LSEG. Les investisseurs sont partagés sur une nouvelle hausse début 2027. La Banque d'Angleterre décide aussi jeudi et la Banque du Japon vendredi. Face à un dollar au plus haut de son cycle (indice au-dessus de 106), l'euro a reculé mercredi vers 1,0660 $ et s'échangeait autour de 1,0680 $ jeudi matin.",
+   "figures": [
+    "Taux de dépôt BCE attendu : 2,75 % (+0,25 pt)",
+    "Probabilité de hausse : ~97 % (LSEG)",
+    "EUR/USD : ~1,0680 jeudi matin",
+    "Indice dollar : au-dessus de 106"
+   ],
+   "sources": [
+    {
+     "label": "FXStreet (17/12/2026)",
+     "url": "https://www.fxstreet.com/news/eur-usd-price-forecast-holds-gains-above-10650-but-maintaining-bearish-technical-bias-202612170537"
+    },
+    {
+     "label": "FXStreet (16/12/2026)",
+     "url": "https://fxstreet.com/news/forex-today-the-ecb-will-hike-rates-will-the-boe-202612161825"
+    }
+   ]
+  },
+  {
    "id": "mo-uk-inflation-3-6-novembre",
    "zone": "monde",
    "cat": "Inflation",
@@ -379,31 +395,6 @@
    ]
   },
   {
-   "id": "mo-semaine-bce-boe-boj",
-   "zone": "monde",
-   "cat": "Banques centrales",
-   "date": "2026-12-11",
-   "title": "BCE, Banque d'Angleterre, Banque du Japon : trois hausses de taux attendues cette semaine",
-   "summary": "La BCE devrait relever ses taux de 0,25 point jeudi 17 décembre, pour la troisième fois de l'année. La Banque d'Angleterre jeudi et la Banque du Japon vendredi sont aussi attendues en hausse.",
-   "details": "Pour la BCE, le marché anticipe une hausse unanime qui porterait son principal taux à 2,75 %, avec une autre hausse envisagée d'ici mi-2027 ; la chute du pétrole fait toutefois douter d'une poursuite au-delà. La Banque d'Angleterre a relevé ses taux en novembre pour la première fois depuis plus de trois ans. Au Japon, le yen évolue autour de 161 pour 1 $, près des niveaux ayant déclenché des interventions de Tokyo. L'euro a fini la semaine vers 1,08 $, après un plus bas annuel à 1,0754 $.",
-   "figures": [
-    "BCE : +0,25 pt attendu → 2,75 % (jeudi 17/12)",
-    "BoJ : +0,25 pt attendu vendredi",
-    "Yen : ≈ 161 pour 1 $",
-    "EUR/USD : ≈ 1,08 (plus bas 2026 : 1,0754)"
-   ],
-   "sources": [
-    {
-     "label": "Euronext / Reuters (11/12/2026)",
-     "url": "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
-    },
-    {
-     "label": "FXStreet (11/12/2026)",
-     "url": "https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501"
-    }
-   ]
-  },
-  {
    "id": "mo-fed-hausse-4-25",
    "zone": "monde",
    "cat": "Fed",
@@ -429,6 +420,26 @@
    ]
   },
   {
+   "id": "co-us-ventes-detail-novembre",
+   "zone": "conso",
+   "cat": "Consommation",
+   "date": "2026-12-16",
+   "title": "États-Unis : ventes au détail stables en novembre, en début de saison des fêtes",
+   "summary": "Les ventes au détail américaines n'ont pas progressé en novembre, comme prévu, après une hausse révisée à 0,3 % en octobre. Hors automobiles, elles sont aussi stables, un peu mieux qu'attendu.",
+   "details": "Sur un an, les ventes progressent de 6,2 %. Les économistes tablaient sur un léger recul hors automobiles (−0,1 %), finalement évité. Ce chiffre, publié mercredi, a été suivi d'une baisse marquée de l'or, les marchés continuant de parier sur de nouvelles hausses de taux de la Fed.",
+   "figures": [
+    "Novembre : 0,0 % sur un mois",
+    "Octobre (révisé) : +0,3 %",
+    "Sur un an : +6,2 %"
+   ],
+   "sources": [
+    {
+     "label": "Kitco (16/12/2026)",
+     "url": "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+    }
+   ]
+  },
+  {
    "id": "co-circana-fetes-prudence",
    "zone": "conso",
    "cat": "Fêtes",
@@ -448,35 +459,15 @@
      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421443/0/en/holiday-opportunity-remains-as-selective-consumers-reserve-spending-for-season-s-final-weeks-reports-circana.html"
     }
    ]
-  },
-  {
-   "id": "co-us-ventes-detail-novembre",
-   "zone": "conso",
-   "cat": "Consommation",
-   "date": "2026-12-16",
-   "title": "États-Unis : ventes au détail stables en novembre, en début de saison des fêtes",
-   "summary": "Les ventes au détail américaines n'ont pas progressé en novembre, comme prévu, après une hausse révisée à 0,3 % en octobre. Hors automobiles, elles sont aussi stables, un peu mieux qu'attendu.",
-   "details": "Sur un an, les ventes progressent de 6,2 %. Les économistes tablaient sur un léger recul hors automobiles (−0,1 %), finalement évité. Ce chiffre, publié mercredi, a été suivi d'une baisse marquée de l'or, les marchés continuant de parier sur de nouvelles hausses de taux de la Fed.",
-   "figures": [
-    "Novembre : 0,0 % sur un mois",
-    "Octobre (révisé) : +0,3 %",
-    "Sur un an : +6,2 %"
-   ],
-   "sources": [
-    {
-     "label": "Kitco (16/12/2026)",
-     "url": "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
-    }
-   ]
   }
  ],
  "gold": {
-  "asOf": "2026-12-16",
-  "spot": 3631.0,
-  "prevClose": 3715.01,
-  "weekAgo": 3788.77,
-  "monthAgo": 3864.44,
-  "yearAgo": 4310.06,
+  "asOf": "2026-12-17",
+  "spot": 3676.06,
+  "prevClose": 3645.39,
+  "weekAgo": 3698.1,
+  "monthAgo": 3846.8,
+  "yearAgo": 4336.82,
   "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
@@ -537,11 +528,11 @@
    ]
   ],
   "fx": {
-   "EUR": 0.930273,
+   "EUR": 0.93633,
    "GHS": 11.9001,
-   "XOF": 610.219
+   "XOF": 614.192
   },
-  "fxNote": "Banque du Ghana, taux du 16/12 (Pulse Ghana) : 1 $ = 11,9001 GH¢, 1 € = 12,7920 GH¢ (soit 1 € ≈ 1,0750 $) · 1 € = 655,957 F CFA",
+  "fxNote": "EUR/USD ≈ 1,0680 le 17/12 au matin (FXStreet) · Banque du Ghana, taux du 16/12 (Pulse Ghana) : 1 $ = 11,9001 GH¢ · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -875,16 +866,16 @@
   },
   {
    "icon": "💵",
-   "title": "L'or rechute de plus de 2 % mercredi, au plus bas depuis deux semaines",
-   "text": "Après une clôture vers 3 715 $ mardi, l'once est descendue vers 3 631 $ mercredi en milieu de journée (13 h 30 GMT), soit près de 2 % de baisse. Le dollar proche d'un plus haut de 21 mois, des rendements américains en hausse et 83 % de chances de hausse de la Fed en janvier pèsent sur le métal. L'argent, le platine et le palladium reculaient aussi d'environ 2 %.",
+   "title": "Après sa chute de mercredi, l'or rebondit un peu jeudi matin",
+   "text": "Mercredi, l'once a perdu plus de 2 % et touché 3 620,99 $, son plus bas depuis le 2 décembre, face à un dollar et des rendements américains en hausse. Jeudi vers 3 h GMT, elle remontait de 0,5 % à 3 676,06 $, des acheteurs profitant de la baisse. L'indice du dollar reste proche d'un plus haut de 21 mois et les marchés voient environ 80 % de chances d'une hausse de la Fed en janvier.",
    "src": [
     [
-     "Kitco (16/12/2026)",
-     "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+     "IUX (17/12/2026)",
+     "https://www.iux24.com/news/gold-rebounds-from-a-two-week-low-as-bargain-hunting-buyers-return-20261217/"
     ],
     [
-     "IUX (16/12/2026)",
-     "https://www.iux24.com/news/gold-falls-to-two-week-low-as-dollar-rises-and-fed-hike-concerns-grow-20261216/"
+     "FX Leaders (17/12/2026)",
+     "https://www.fxleaders.com/news/2026/12/17/gold-price-forecast-xau-usd-holds-3610-as-global-rate-hikes-test-the-dollar/"
     ],
     [
      "MetalCharts",
@@ -905,31 +896,31 @@
   },
   {
    "icon": "📅",
-   "title": "Une semaine chargée en banques centrales",
-   "text": "Les ventes au détail américaines de novembre sont restées stables mercredi. Jeudi, la BCE et la Banque d'Angleterre se prononcent (l'inflation britannique est restée à 3,6 % en novembre), puis la Banque du Japon vendredi : autant de rendez-vous susceptibles de faire bouger le dollar et l'or.",
+   "title": "BCE et Banque d'Angleterre ce jeudi, Banque du Japon vendredi",
+   "text": "La BCE devrait relever son taux de dépôt à 2,75 % jeudi, la Banque d'Angleterre se prononce le même jour et la Banque du Japon vendredi. Des hausses hors des États-Unis réduiraient l'avance de taux de la Fed et pourraient affaiblir le dollar, ce qui soutient en général l'or.",
    "src": [
     [
-     "Kitco (16/12/2026)",
-     "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+     "FX Leaders (17/12/2026)",
+     "https://www.fxleaders.com/news/2026/12/17/gold-price-forecast-xau-usd-holds-3610-as-global-rate-hikes-test-the-dollar/"
     ],
     [
-     "AP (16/12/2026)",
-     "https://www.clickondetroit.com/business/2026/12/16/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/"
-    ],
-    [
-     "Euronext / Reuters",
-     "https://live.euronext.com/en/financial-news/take-five-2026s-last-act"
+     "FXStreet (17/12/2026)",
+     "https://www.fxstreet.com/news/eur-usd-price-forecast-holds-gains-above-10650-but-maintaining-bearish-technical-bias-202612170537"
     ]
    ]
   },
   {
    "icon": "🇰🇷",
-   "title": "Les banques centrales continuent d'acheter",
-   "text": "Selon le Conseil mondial de l'or, la Banque de Corée a acheté de l'or physique pour la première fois en 13 ans, environ 0,35 tonne, portant ses réserves à 104,75 tonnes. Les achats des banques centrales restent un soutien de long terme, même si les ETF or ont perdu environ 1,6 Md$ en novembre.",
+   "title": "Banques centrales : achats en Corée, ventes en Australie",
+   "text": "Selon le Conseil mondial de l'or, la Banque de Corée a acheté environ 0,35 tonne d'or, une première en 13 ans. À l'inverse, la Banque de réserve d'Australie a vendu environ 36 tonnes, un mouvement présenté comme un rééquilibrage de portefeuille. Les ETF or ont perdu environ 1,6 Md$ en novembre.",
    "src": [
     [
      "USAGOLD (14/12/2026)",
      "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
+    ],
+    [
+     "FX Leaders (17/12/2026)",
+     "https://www.fxleaders.com/news/2026/12/17/gold-price-forecast-xau-usd-holds-3610-as-global-rate-hikes-test-the-dollar/"
     ]
    ]
   }
@@ -990,12 +981,20 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   [
-   "Kitco – or du 16/12",
-   "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+   "MetalCharts – clôtures récentes",
+   "https://metalcharts.org/xauusd-historical-data"
   ],
   [
-   "ROIC.ai – or du 14/12 (17 h GMT)",
-   "https://www.roic.ai/news/gold-tumbles-nearly-2-as-fed-tightening-and-dollar-strength-weigh-12-14-2026"
+   "IUX – or du 17/12",
+   "https://www.iux24.com/news/gold-rebounds-from-a-two-week-low-as-bargain-hunting-buyers-return-20261217/"
+  ],
+  [
+   "FX Leaders – or du 17/12",
+   "https://www.fxleaders.com/news/2026/12/17/gold-price-forecast-xau-usd-holds-3610-as-global-rate-hikes-test-the-dollar/"
+  ],
+  [
+   "MetalCharts – clôtures 2025",
+   "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
    "Banque du Ghana – CPM de novembre",
@@ -1006,10 +1005,6 @@
    "https://newsghana.com.gh/goldbod-120-million-dollar-sale-cedi-december/"
   ],
   [
-   "Adom Online – BoG et devises",
-   "https://www.adomonline.com/bog-rules-out-planned-fx-intermediation-in-december-but-stands-ready-to-curb-volatility/"
-  ],
-  [
    "MyJoyOnline – cédi et GoldBod",
    "https://www.myjoyonline.com/goldbods-weak-grip-softens-cedi-performance-against-dollar-ahead-of-christmas/"
   ],
@@ -1018,16 +1013,12 @@
    "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
   ],
   [
-   "USAGOLD – marché du 14/12",
-   "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
-  ],
-  [
-   "MarketScreener / Reuters – or du 16/12",
-   "https://www.marketscreener.com/news/gold-slips-on-fed-rate-hike-bets-ce7850dfdc8dff25"
-  ],
-  [
    "USAGOLD – historique des cours",
    "https://usagold.com/daily-gold-price-history"
+  ],
+  [
+   "FXStreet – EUR/USD du 17/12",
+   "https://www.fxstreet.com/news/eur-usd-price-forecast-holds-gains-above-10650-but-maintaining-bearish-technical-bias-202612170537"
   ],
   [
    "Pulse Ghana – taux BoG du 16/12",
