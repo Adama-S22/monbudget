@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T06:49:15",
+ "updatedAt": "2026-12-18T18:47:16",
  "news": [
   {
    "id": "fr-bce-hausse-credit-immo",
@@ -47,23 +47,22 @@
    ]
   },
   {
-   "id": "fr-credit-immo-taux-pres-4",
+   "id": "fr-dette-119-6-t3",
    "zone": "france",
-   "cat": "Crédit",
-   "date": "2026-12-16",
-   "title": "Crédit immobilier : le taux moyen sur 25 ans approche 3,9 % à la veille de la BCE",
-   "summary": "Selon les relevés de courtiers, les taux moyens hors assurance atteignent 3,78 % sur 20 ans et 3,88 % sur 25 ans, et les banques ont encore relevé leurs barèmes en décembre.",
-   "details": "Les taux immobiliers continuent de monter : environ 3,05 % sur 10 ans, 3,59 % sur 15 ans, 3,78 % sur 20 ans et 3,88 % sur 25 ans en moyenne, hors assurance. Les banques ont relevé leurs grilles d'environ 0,20 point en décembre, après une hausse de 0,13 à 0,19 point entre octobre et novembre. En cause : un taux de l'OAT à 10 ans proche de 4,7–5 % et une BCE qui devrait porter son taux de dépôt à 2,75 % jeudi. Exemple cité : pour 250 000 € sur 25 ans, passer de 3,5 % à 4 % ajoute environ 68 € par mois.",
+   "cat": "Dette publique",
+   "date": "2026-12-18",
+   "title": "Dette publique : nouveau record à 119,6 % du PIB au 3e trimestre",
+   "summary": "Selon l'Insee, la dette de la France a augmenté de 37,4 milliards d'euros en un trimestre, pour atteindre 3 631,2 milliards fin septembre.",
+   "details": "Le ratio passe de 119 % du PIB fin juin à 119,6 % fin septembre, un niveau jamais vu depuis l'après-guerre. Il était redescendu à 110 % fin 2024 avant de remonter. Les nouveaux emprunts de l'État se font à un taux moyen de 4,4 %, contre 0,2 % en 2022, ce qui alourdit la charge des intérêts. Un document budgétaire de l'automne prévoit 121,7 % du PIB en 2027, alors que la croissance attendue pour 2026 n'est que de 0,2 %.",
    "figures": [
-    "25 ans : 3,88 % en moyenne (hors assurance)",
-    "20 ans : 3,78 %",
-    "Barèmes bancaires : +0,20 point en décembre",
-    "250 000 € sur 25 ans : +68 €/mois entre 3,5 % et 4 %"
+    "Dette : 3 631,2 Md€ fin septembre 2026",
+    "119,6 % du PIB (119 % fin juin)",
+    "Taux moyen des nouveaux emprunts : 4,4 %"
    ],
    "sources": [
     {
-     "label": "Le Média de l'Investisseur (16/12/2026)",
-     "url": "https://lemediadelinvestisseur.fr/actualite/credit-immobilier-taux-4-pourcent-bce-decembre-2026/"
+     "label": "Ouest-France (18/12/2026)",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/la-dette-de-la-france-a-atteint-119-6-pourcent-du-pib-au-3e-trimestre-un-nouveau-record-annonce-linsee-fa479dbc-f7af-11f1-a42a-9e0dd52ecb90"
     }
    ]
   },
@@ -93,26 +92,26 @@
    ]
   },
   {
-   "id": "gh-cedi-bog-17-12",
+   "id": "gh-cedi-bog-18-12",
    "zone": "ghana",
    "cat": "Cédi",
-   "date": "2026-12-17",
-   "title": "Cédi : le dollar remonte à 11,97 GH¢ à la Banque du Ghana",
-   "summary": "Le cédi a de nouveau un peu faibli : 1 $ vaut 11,97 GH¢ au taux moyen de la Banque du Ghana, contre 12,35 à 12,60 GH¢ dans les bureaux de change.",
-   "details": "Selon les taux publiés jeudi 17 décembre (clôture du 16), la Banque du Ghana cote le dollar à 11,964 GH¢ à l'achat et 11,976 GH¢ à la vente, soit 11,97 GH¢ en moyenne, et l'euro à environ 12,78 GH¢. Sur le marché des bureaux de change, le dollar s'échangeait jeudi entre 12,35 et 12,60 GH¢ et l'euro entre 12,85 et 13,65 GH¢. Le cédi recule légèrement face au dollar par rapport à la veille.",
+   "date": "2026-12-18",
+   "title": "Cédi : le dollar redescend à 11,93 GH¢ à la Banque du Ghana",
+   "summary": "Le cédi s'est un peu repris vendredi : la Banque du Ghana cote le dollar à 11,93 GH¢ en moyenne, contre 11,97 GH¢ la veille.",
+   "details": "Selon les taux interbancaires de la Banque du Ghana publiés le 18 décembre, le dollar s'achète à 11,924 GH¢ et se vend à 11,936 GH¢, soit 11,93 GH¢ en moyenne (−0,04 GH¢). L'euro recule à 12,74 GH¢ et la livre sterling à 15,24 GH¢. Sur l'année, la Banque du Ghana indiquait dans son rapport de politique monétaire une dépréciation du cédi d'environ 10 % face au dollar à fin octobre, après une forte appréciation en 2025, mais avec une volatilité plus faible que les quatre années précédentes.",
    "figures": [
-    "BoG : 1 $ = 11,97 GH¢ (moyenne, clôture du 16/12)",
-    "BoG : 1 € ≈ 12,78 GH¢",
-    "Bureaux de change : 1 $ = 12,35–12,60 GH¢"
+    "BoG : 1 $ = 11,93 GH¢ (moyenne, 18/12)",
+    "BoG : 1 € = 12,74 GH¢",
+    "Dépréciation face au $ fin octobre 2026 : ≈ 10,1 %"
    ],
    "sources": [
     {
-     "label": "Pulse Ghana (17/12/2026)",
-     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-17-2026121707520831885"
+     "label": "Pulse Ghana (18/12/2026)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-18-2026-2026121809182804847"
     },
     {
-     "label": "Modern Ghana (17/12/2026)",
-     "url": "https://www.modernghana.com/news/1554396/december-17-cedi-trades-at-gh1260-on-forex-mark.html"
+     "label": "GNA (15/12/2026)",
+     "url": "https://gna.org.gh/2026/12/cedi-maintains-relative-stability-in-2026-despite-reversal-of-last-years-gains/"
     }
    ]
   },
@@ -199,23 +198,22 @@
    ]
   },
   {
-   "id": "gh-obligations-reouverture",
+   "id": "gh-marches-noel-accra",
    "zone": "ghana",
-   "cat": "Dette",
-   "date": "2026-12-14",
-   "title": "Ghana : l'État rouvre deux obligations en cédis après quatre adjudications de bons ratées",
-   "summary": "Le Trésor rouvre des obligations à 4 et 7 ans du 14 au 17 décembre, alors que les dernières adjudications de bons du Trésor n'ont pas atteint leurs objectifs.",
-   "details": "Les obligations concernées arrivent à échéance en septembre 2030 et en mars 2033 ; aucun montant cible n'a été annoncé et le règlement est prévu le 21 décembre. Lors de la dernière adjudication, l'État n'a levé que 4,75 Md GH¢ sur 9,63 Md visés, quatrième semaine de suite sous l'objectif. Le taux à 91 jours est remonté à 4,73 %. La dette de l'administration centrale atteignait 47,53 % du PIB en octobre.",
+   "cat": "Prix",
+   "date": "2026-12-18",
+   "title": "Accra : des marchés calmes avant Noël malgré des produits alimentaires moins chers",
+   "summary": "Sur les marchés de Makola, Mallam et Nima, les commerçants se plaignent de ventes lentes, alors que l'igname et le riz coûtent moins cher qu'il y a un an.",
+   "details": "Le Ghanaian Times a interrogé des commerçants de trois marchés d'Accra à une semaine de Noël. La fréquentation est faible et les clients achètent en petites quantités. Une igname qui valait 30 à 45 GH¢ l'an dernier se vend 20 à 25 GH¢, et un sac de riz de 4,5 kg est passé de 70–80 GH¢ à 60 GH¢. Le gombo et les oignons ont aussi baissé. Le poisson fumé reste cher : un carton acheté au port de Tema coûte 1 350 GH¢.",
    "figures": [
-    "Levée de bons : 4,75 Md GH¢ sur 9,63 Md visés",
-    "Bon à 91 jours : 4,73 % (contre 4,54 %)",
-    "Dette publique : 47,53 % du PIB (octobre)",
-    "Mise minimale : 50 000 GH¢"
+    "Igname : 20–25 GH¢ (30–45 GH¢ l'an dernier)",
+    "Riz 4,5 kg : 60 GH¢ (70–80 GH¢ l'an dernier)",
+    "Panier de tomates : ≈ 200 GH¢"
    ],
    "sources": [
     {
-     "label": "MyJoyOnline / B&FT (14/12/2026)",
-     "url": "https://www.myjoyonline.com/bond-reopening-to-test-investor-appetite-amid-domestic-financing-pressures/"
+     "label": "Ghanaian Times (18/12/2026)",
+     "url": "https://ghanaiantimes.com.gh/accra-traders-lament-slow-christmas-sales-despite-drop-in-food-prices/"
     }
    ]
   },
@@ -295,6 +293,26 @@
    ]
   },
   {
+   "id": "af-cedeao-eco-2027-2030",
+   "zone": "afrique",
+   "cat": "CEDEAO/ECO",
+   "date": "2026-12-13",
+   "title": "CEDEAO : la monnaie unique ECO confirmée pour un lancement progressif entre 2027 et 2030",
+   "summary": "Au sommet d'Abuja, les chefs d'État ont maintenu le calendrier de l'ECO, avec un passage d'abord pour les huit pays de l'UEMOA.",
+   "details": "Réunis le 13 décembre à Abuja, les dirigeants de la CEDEAO ont reconfirmé un lancement graduel de l'ECO sur 2027–2030, conditionné à la convergence des économies. Les huit pays de l'UEMOA, qui partagent le franc CFA, devraient basculer en premier, les autres rejoignant au fur et à mesure. Restent à trancher le siège et la gouvernance de la future Banque centrale ouest-africaine et le système de paiement commun. La carte d'identité biométrique vaudra document de voyage dès le 1er janvier 2027.",
+   "figures": [
+    "Lancement de l'ECO : progressif, 2027–2030",
+    "Premiers concernés : 8 pays de l'UEMOA",
+    "Carte d'identité biométrique = document de voyage dès le 01/01/2027"
+   ],
+   "sources": [
+    {
+     "label": "Sika Finance (14/12/2026)",
+     "url": "https://www.sikafinance.com/marches/eco-la-cedeao-reaffirme-le-cap-dun-lancement-progressif-de-sa-monnaie-unique-entre-2027-et-2030_66328"
+    }
+   ]
+  },
+  {
    "id": "mo-boj-hausse-boe-pause",
    "zone": "monde",
    "cat": "Banques centrales",
@@ -347,26 +365,26 @@
    ]
   },
   {
-   "id": "mo-petrole-brent-88",
+   "id": "mo-petrole-brent-18-12",
    "zone": "monde",
    "cat": "Pétrole",
-   "date": "2026-12-17",
-   "title": "Pétrole : le Brent remonte vers 88 $ après des attaques de pétroliers",
-   "summary": "Le Brent a gagné environ 1,7 % jeudi, vers 88 $ le baril, après des attaques contre des pétroliers au Moyen-Orient et une baisse des stocks américains.",
-   "details": "Selon HDFC Sky, le Brent montait jeudi à 87,7 $ et le WTI à 79,7 $, après un gain d'environ 3 % la veille, effaçant les plus bas de quatre mois du début de semaine. Plusieurs pétroliers ont été touchés dans le détroit d'Ormuz et près du port irakien de Bassorah. Les stocks de brut américains ont reculé de 2,1 millions de barils, alors qu'une hausse était attendue. L'AIE prévoit toutefois un surplus d'offre de 2,5 millions de barils par jour en 2027, ce qui pourrait limiter la hausse.",
+   "date": "2026-12-18",
+   "title": "Pétrole : le Brent recule vers 88,5 $ mais reste en forte hausse sur la semaine",
+   "summary": "Après un bond de près de 8 % en deux séances, dû à des attaques de pétroliers, le Brent cédait environ 1,3 % vendredi matin, à 88,47 $.",
+   "details": "Le Brent a clôturé jeudi à 89,66 $ et le WTI à 81,51 $, contre 83,17 $ et 76,08 $ le 15 décembre. Au moins huit pétroliers ont été touchés le 17 décembre, un record depuis le début du conflit en février. Vendredi vers 9 h 30 GMT, le Brent revenait à 88,47 $ et le WTI à 80,36 $. Les deux contrats restaient en route pour une hausse hebdomadaire de plus de 5 %, mais le Brent recule encore de plus de 7 % sur le mois.",
    "figures": [
-    "Brent : ≈ 87,7–88,05 $ le baril (+1,7 %)",
-    "WTI : 79,7 $",
-    "Stocks US : −2,1 M de barils"
+    "Brent : 88,47 $ (−1,3 %) vendredi matin",
+    "Clôture du 17/12 : 89,66 $ (Brent), 81,51 $ (WTI)",
+    "+7,8 % pour le Brent sur les séances du 16 et 17/12"
    ],
    "sources": [
     {
-     "label": "HDFC Sky (17/12/2026)",
-     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-17-2026-brent-crude-jumps-1-7percent-to-87-7-on-supply-fears"
+     "label": "Admiral Markets (18/12/2026)",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
     },
     {
-     "label": "Capital Street FX (17/12/2026)",
-     "url": "https://www.capitalstreetfx.com/market-analysis/daily-commoidty-report-17-dec-2026/"
+     "label": "Gulf News (18/12/2026)",
+     "url": "https://gulfnews.com/business/retail/gold-slips-as-japans-rate-hike-fuels-global-tightening-1.500788628"
     }
    ]
   },
@@ -392,30 +410,6 @@
     {
      "label": "TMGM (14/12/2026)",
      "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
-    }
-   ]
-  },
-  {
-   "id": "co-noel-budget-2026",
-   "zone": "conso",
-   "cat": "Fêtes",
-   "date": "2026-12-11",
-   "title": "Noël 2026 : un budget en hausse et des achats de dernière minute",
-   "summary": "Les études placent le budget moyen de Noël des Français entre 478 € et 581 €, et 40 % comptent acheter leurs cadeaux la dernière semaine.",
-   "details": "Selon le baromètre Cofidis, le budget moyen atteint 581 € (491 € en 2025), dont 340 € pour les cadeaux et 132 € pour le repas ; 62 % mettent de l'argent de côté toute l'année. Une étude YouGov-Havas indique que 14 % envisagent un crédit pour leurs achats des fêtes, contre 7 % en 2025. Une étude YouGov pour Ankorstore donne un budget de 478 € et 40 % d'acheteurs de dernière semaine (38 % en 2025), surtout chez les 18-34 ans.",
-   "figures": [
-    "Budget moyen (Cofidis) : 581 €, contre 491 € en 2025",
-    "Crédit pour les fêtes envisagé : 14 % (7 % en 2025)",
-    "Achats la dernière semaine : 40 %"
-   ],
-   "sources": [
-    {
-     "label": "La finance pour tous (10/12/2026)",
-     "url": "https://www.lafinancepourtous.com/2026/12/10/depenses-de-noel-2026-un-budget-en-legere-hausse/"
-    },
-    {
-     "label": "Le monde de l'épicerie fine (11/12/2026)",
-     "url": "https://monde-epicerie-fine.fr/cadeaux-de-noel-2026-quatre-francais-sur-dix-attendront-la-derniere-semaine/"
     }
    ]
   },
@@ -463,7 +457,7 @@
  ],
  "gold": {
   "asOf": "2026-12-18",
-  "spot": 3686.95,
+  "spot": 3648.55,
   "prevClose": 3713.48,
   "weekAgo": 3721.05,
   "monthAgo": 3723.73,
@@ -528,11 +522,11 @@
    ]
   ],
   "fx": {
-   "EUR": 0.93406,
-   "GHS": 11.97,
-   "XOF": 612.7
+   "EUR": 0.93023,
+   "GHS": 11.93,
+   "XOF": 610.19
   },
-  "fxNote": "EUR/USD ≈ 1,0706 le 17/12 (FinScans), ≈ 1,07 le 18/12 au matin (Trader Factor) · Banque du Ghana, taux moyen publié le 17/12 : 1 $ = 11,97 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA",
+  "fxNote": "EUR/USD ≈ 1,075 le 18/12 (FXStreet) · Banque du Ghana, taux moyen du 18/12 : 1 $ = 11,93 GH¢, 1 € = 12,74 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -874,20 +868,20 @@
   },
   {
    "icon": "💵",
-   "title": "Rebond jeudi, léger repli vendredi matin",
-   "text": "Après un plus bas de deux semaines à 3 613 $ mercredi, l'once a rebondi jeudi grâce à un dollar en recul et à des rachats de vendeurs à découvert, clôturant vers 3 713 $. Vendredi vers 1 h GMT, elle reculait de 0,2 % à 3 686,95 $ et se dirigeait vers une deuxième baisse hebdomadaire.",
+   "title": "Nouveau repli vendredi après la hausse de la Banque du Japon",
+   "text": "Après un rebond jeudi (clôture vers 3 713 $), l'once est retombée vendredi : −1,65 % à 3 651 $ vers 11 h GMT, puis environ 3 649 $ en fin d'après-midi. La Banque du Japon a relevé son taux à 1,5 %, après la BCE la veille, et le dollar reste proche de ses plus hauts de près de deux ans. L'or file vers une deuxième baisse hebdomadaire et reste environ 15 % sous son niveau de janvier.",
    "src": [
     [
-     "Kitco/Reuters (17/12/2026)",
-     "https://www.kitco.com/news/off-the-wire/2026-12-17/gold-rises-two-week-low-dollar-eases-fed-outlook-caps-gains"
+     "Gulf News (18/12/2026)",
+     "https://gulfnews.com/business/retail/gold-slips-as-japans-rate-hike-fuels-global-tightening-1.500788628"
     ],
     [
-     "IUX (18/12/2026)",
-     "https://www.iux24.com/news/gold-heads-for-second-weekly-decline-as-fed-rate-hike-concerns-weigh-on-prices-20261218/"
+     "FinanceFeeds (18/12/2026)",
+     "https://financefeeds.com/gold-price-today-spot-gold-falls-1-65-to-3651-as-boj-lifts-rates-to-1-5/"
     ],
     [
-     "MetalCharts",
-     "https://metalcharts.org/xauusd-historical-data/2026"
+     "FXEmpire (18/12/2026)",
+     "https://fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
     ]
    ]
   },
@@ -1008,14 +1002,6 @@
    "https://www.kitco.com/news/off-the-wire/2026-12-17/gold-rises-two-week-low-dollar-eases-fed-outlook-caps-gains"
   ],
   [
-   "IUX – or du 18/12",
-   "https://www.iux24.com/news/gold-heads-for-second-weekly-decline-as-fed-rate-hike-concerns-weigh-on-prices-20261218/"
-  ],
-  [
-   "Nation Thailand – or du 17/12",
-   "https://www.nationthailand.com/business/trading-investment/40074765"
-  ],
-  [
    "USAGOLD – historique des cours",
    "https://usagold.com/daily-gold-price-history"
   ],
@@ -1036,12 +1022,20 @@
    "https://www.ghanaweb.com/GhanaHomePage/business/Ghana-s-international-reserves-can-cover-4-5-months-of-imports-BoG-2066436"
   ],
   [
-   "Pulse Ghana – taux BoG du 17/12",
-   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-17-2026121707520831885"
+   "Gulf News – or du 18/12",
+   "https://gulfnews.com/business/retail/gold-slips-as-japans-rate-hike-fuels-global-tightening-1.500788628"
   ],
   [
-   "FinScans – EUR/USD du 17/12",
-   "https://finscans.com/fr/news/2026/12/17/eurusd-senvole-a-10706-alors-que-le-dollar-americain-recule"
+   "FXEmpire – or du 18/12",
+   "https://fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
+  ],
+  [
+   "Pulse Ghana – taux BoG du 18/12",
+   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-18-2026-2026121809182804847"
+  ],
+  [
+   "FXStreet – EUR/USD du 18/12",
+   "https://www.fxstreet.com/news/forex-today-japanese-yen-gathers-strength-after-boj-hike-us-dollar-extends-correction-202612180708"
   ]
  ],
  "coinPremiums": {
