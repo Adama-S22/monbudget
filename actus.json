@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T18:47:16",
+ "updatedAt": "2026-12-19T06:48:12",
  "news": [
   {
    "id": "fr-bce-hausse-credit-immo",
@@ -67,27 +67,26 @@
    ]
   },
   {
-   "id": "fr-budget-2027-senat-colere",
+   "id": "fr-budget-2027-adopte",
    "zone": "france",
    "cat": "Budget",
-   "date": "2026-12-16",
-   "title": "Budget 2027 : la majorité sénatoriale quitte l'hémicycle pour protester contre les choix du gouvernement",
-   "summary": "Mercredi, des dizaines de sénateurs LR et centristes ont quitté la séance des questions au gouvernement. Ils reprochent à l'exécutif d'avoir écarté leur version du budget, qui prévoyait un déficit de 5,1 % du PIB.",
-   "details": "La veille, l'Assemblée avait adopté le budget en nouvelle lecture grâce au 49.3, les motions de censure ayant été rejetées. Le gouvernement a rétabli un effort d'environ 5,4 Md€ demandé aux collectivités locales et prévoit de relever de 700 M€ la contribution exceptionnelle sur les bénéfices des grandes entreprises. Le chef des sénateurs LR, Mathieu Darnaud, a parlé de « mascarade budgétaire » ; Sébastien Lecornu a répondu que la majorité voulait gagner sur tous les tableaux. L'objectif du gouvernement reste un déficit de 5 % du PIB en 2027, avec une adoption définitive espérée vendredi 18 décembre.",
+   "date": "2026-12-18",
+   "title": "Budget 2027 : les dernières motions de censure rejetées, le budget définitivement adopté",
+   "summary": "L'Assemblée a rejeté vendredi les quatre ultimes motions de censure : les budgets 2027 de l'État et de la Sécurité sociale sont définitivement adoptés, sans loi spéciale cette année.",
+   "details": "Le gouvernement de Sébastien Lecornu a eu recours sept fois au 49.3 en moins de deux semaines pour faire passer les textes, le RN choisissant de ne pas censurer. L'objectif affiché est un déficit public de 5 % du PIB en 2027 ; le Haut Conseil des finances publiques juge la cible atteignable mais voit surtout des risques de dérapage, et la Banque de France table sur 5,4 %. C'est la première fois depuis la dissolution de juin 2024 que la France évite une loi spéciale pour démarrer l'année. Plusieurs élus prévoient de saisir le Conseil constitutionnel, et le Premier ministre compte lui-même lui soumettre certaines dispositions rétroactives.",
    "figures": [
-    "Effort demandé aux collectivités : ≈ 5,4 Md€",
-    "Version du Sénat : déficit de 5,1 % du PIB",
-    "Objectif du gouvernement : 5 % du PIB en 2027",
-    "Surtaxe des grandes entreprises : +700 M€"
+    "Déficit visé en 2027 : 5 % du PIB (Banque de France : 5,4 %)",
+    "7 recours au 49.3 en moins de deux semaines",
+    "Dette publique : 119,6 % du PIB au 3e trimestre"
    ],
    "sources": [
     {
-     "label": "Ouest-France (16/12/2026)",
-     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-furieux-des-arbitrages-de-sebastien-lecornu-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-lhemicycle-cb71e752-f95f-11f1-8d3c-6c4c1e8f88a2"
+     "label": "Ouest-France (18/12/2026)",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
     },
     {
-     "label": "Le JDD (16/12/2026)",
-     "url": "https://www.lejdd.fr/politique/une-mascarade-budgetaire-en-colere-contre-sebastien-lecornu-la-majorite-senatoriale-quitte-lhemicycle-191560"
+     "label": "Ouest-France, direct (18/12/2026)",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-face-a-quatre-ultimes-motions-de-censure-avant-de-clore-le-feuilleton-budgetaire-4cddbe4a-1755-4e1c-977a-b703602b34c5"
     }
    ]
   },
@@ -131,25 +130,6 @@
     {
      "label": "GhanaWeb (17/12/2026)",
      "url": "https://www.ghanaweb.com/GhanaHomePage/business/Ghana-s-international-reserves-can-cover-4-5-months-of-imports-BoG-2066436"
-    }
-   ]
-  },
-  {
-   "id": "gh-prix-production-4-9",
-   "zone": "ghana",
-   "cat": "Inflation",
-   "date": "2026-12-17",
-   "title": "Ghana : l'inflation des prix à la production ralentit à 4,9 % en novembre",
-   "summary": "Les prix à la production ont progressé de 4,9 % sur un an en novembre, contre 5,2 % en octobre, mettant fin à quatre mois d'accélération.",
-   "details": "Selon les chiffres relayés par IntelliNews, le ralentissement vient d'une baisse mensuelle des prix dans les mines et carrières, secteur lié notamment à l'or. Elle a compensé des pressions en hausse dans l'industrie manufacturière ainsi que dans l'électricité et le gaz. L'inflation à la production mesure les prix payés aux producteurs et peut annoncer l'évolution des prix à la consommation.",
-   "figures": [
-    "Prix à la production : 4,9 % sur un an (nov. 2026)",
-    "Octobre : 5,2 %"
-   ],
-   "sources": [
-    {
-     "label": "IntelliNews (17/12/2026)",
-     "url": "https://www.intellinews.com/datawatch-ghanas-producer-inflation-eases-to-4-9-in-november-as-mining-prices-fall/"
     }
    ]
   },
@@ -214,6 +194,25 @@
     {
      "label": "Ghanaian Times (18/12/2026)",
      "url": "https://ghanaiantimes.com.gh/accra-traders-lament-slow-christmas-sales-despite-drop-in-food-prices/"
+    }
+   ]
+  },
+  {
+   "id": "gh-ports-plafond-720",
+   "zone": "ghana",
+   "cat": "Commerce",
+   "date": "2026-12-19",
+   "title": "Ports : le plafond de 720 GH¢ par conteneur reste en vigueur malgré le recours des armateurs",
+   "summary": "L'Autorité des chargeurs du Ghana rappelle que les frais administratifs sur les conteneurs restent plafonnés à 720 GH¢ par EVP, la justice ayant rejeté la demande de suspension des compagnies maritimes.",
+   "details": "Le plafond a été fixé par une directive du 11 mai 2026. Les compagnies maritimes l'ont contesté en justice, mais leur demande d'injonction a été rejetée et la décision finale sur le fond a été reportée. En attendant, armateurs et agents ne peuvent pas facturer davantage, directement ou indirectement, sous peine de sanctions prévues par la loi de 2024 sur l'Autorité. L'objectif affiché est d'alléger le coût des opérations portuaires pendant la période des fêtes.",
+   "figures": [
+    "Plafond : 720 GH¢ par conteneur équivalent vingt pieds (EVP)",
+    "Directive en vigueur depuis le 11 mai 2026"
+   ],
+   "sources": [
+    {
+     "label": "GhanaWeb (19/12/2026)",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/business/GH-720-container-charge-cap-remains-binding-despite-court-ruling-GSA-2066677"
     }
    ]
   },
@@ -365,30 +364,6 @@
    ]
   },
   {
-   "id": "mo-petrole-brent-18-12",
-   "zone": "monde",
-   "cat": "Pétrole",
-   "date": "2026-12-18",
-   "title": "Pétrole : le Brent recule vers 88,5 $ mais reste en forte hausse sur la semaine",
-   "summary": "Après un bond de près de 8 % en deux séances, dû à des attaques de pétroliers, le Brent cédait environ 1,3 % vendredi matin, à 88,47 $.",
-   "details": "Le Brent a clôturé jeudi à 89,66 $ et le WTI à 81,51 $, contre 83,17 $ et 76,08 $ le 15 décembre. Au moins huit pétroliers ont été touchés le 17 décembre, un record depuis le début du conflit en février. Vendredi vers 9 h 30 GMT, le Brent revenait à 88,47 $ et le WTI à 80,36 $. Les deux contrats restaient en route pour une hausse hebdomadaire de plus de 5 %, mais le Brent recule encore de plus de 7 % sur le mois.",
-   "figures": [
-    "Brent : 88,47 $ (−1,3 %) vendredi matin",
-    "Clôture du 17/12 : 89,66 $ (Brent), 81,51 $ (WTI)",
-    "+7,8 % pour le Brent sur les séances du 16 et 17/12"
-   ],
-   "sources": [
-    {
-     "label": "Admiral Markets (18/12/2026)",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
-    },
-    {
-     "label": "Gulf News (18/12/2026)",
-     "url": "https://gulfnews.com/business/retail/gold-slips-as-japans-rate-hike-fuels-global-tightening-1.500788628"
-    }
-   ]
-  },
-  {
    "id": "mo-fed-hausse-4-25",
    "zone": "monde",
    "cat": "Fed",
@@ -410,6 +385,26 @@
     {
      "label": "TMGM (14/12/2026)",
      "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
+    }
+   ]
+  },
+  {
+   "id": "mo-petrole-brent-90-semaine",
+   "zone": "monde",
+   "cat": "Pétrole",
+   "date": "2026-12-18",
+   "title": "Pétrole : le Brent termine la semaine à 90 $, en hausse de plus de 6 %",
+   "summary": "Le Brent a clôturé vendredi à 90,01 $ le baril, soit +6,2 % sur la semaine, après de nouvelles attaques contre des pétroliers au Moyen-Orient.",
+   "details": "Le WTI américain a fini à 81,25 $ (+5,25 % sur la semaine). Le rebond s'explique par les attaques contre des navires pétroliers dans la région et par une baisse inattendue d'environ 2,1 millions de barils des stocks de brut aux États-Unis. La hausse reste limitée par des exportations du Moyen-Orient revenues autour de 110 % de leur niveau d'avant-guerre selon JPMorgan, et par l'attente d'un excédent d'offre mondial en 2027. Un pétrole plus cher se répercute sur les prix à la pompe, en France comme au Ghana.",
+   "figures": [
+    "Brent : 90,01 $/baril le 18/12 (+6,2 % sur la semaine)",
+    "WTI : 81,25 $/baril (+5,25 % sur la semaine)",
+    "Stocks américains : environ −2,1 millions de barils"
+   ],
+   "sources": [
+    {
+     "label": "EnergyNow (18/12/2026)",
+     "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
     }
    ]
   },
@@ -457,7 +452,7 @@
  ],
  "gold": {
   "asOf": "2026-12-18",
-  "spot": 3648.55,
+  "spot": 3655.01,
   "prevClose": 3713.48,
   "weekAgo": 3721.05,
   "monthAgo": 3723.73,
@@ -522,11 +517,11 @@
    ]
   ],
   "fx": {
-   "EUR": 0.93023,
+   "EUR": 0.93572,
    "GHS": 11.93,
-   "XOF": 610.19
+   "XOF": 613.79
   },
-  "fxNote": "EUR/USD ≈ 1,075 le 18/12 (FXStreet) · Banque du Ghana, taux moyen du 18/12 : 1 $ = 11,93 GH¢, 1 € = 12,74 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA",
+  "fxNote": "EUR/USD ≈ 1,0687 le 18/12 (FXStreet) · Banque du Ghana, taux moyen du 18/12 : 1 $ = 11,93 GH¢, 1 € = 12,74 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -868,31 +863,31 @@
   },
   {
    "icon": "💵",
-   "title": "Nouveau repli vendredi après la hausse de la Banque du Japon",
-   "text": "Après un rebond jeudi (clôture vers 3 713 $), l'once est retombée vendredi : −1,65 % à 3 651 $ vers 11 h GMT, puis environ 3 649 $ en fin d'après-midi. La Banque du Japon a relevé son taux à 1,5 %, après la BCE la veille, et le dollar reste proche de ses plus hauts de près de deux ans. L'or file vers une deuxième baisse hebdomadaire et reste environ 15 % sous son niveau de janvier.",
+   "title": "Deuxième semaine de baisse, vendredi à 3 655 $",
+   "text": "Après un rebond jeudi (clôture à 3 713 $), l'once a reculé d'environ 1,6 % vendredi pour clôturer vers 3 655 $, signant une deuxième baisse hebdomadaire d'affilée. La Banque du Japon a relevé son taux à 1,5 %, les marchés donnent environ 85 % de chances à une hausse de la Fed en janvier et le dollar enchaîne sa plus longue série de hausses depuis plus de trois ans. Prochain rendez-vous : l'indice des prix PCE aux États-Unis.",
    "src": [
     [
-     "Gulf News (18/12/2026)",
-     "https://gulfnews.com/business/retail/gold-slips-as-japans-rate-hike-fuels-global-tightening-1.500788628"
+     "MetalCharts (clôture du 18/12/2026)",
+     "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "FinanceFeeds (18/12/2026)",
-     "https://financefeeds.com/gold-price-today-spot-gold-falls-1-65-to-3651-as-boj-lifts-rates-to-1-5/"
+     "Kitco/Reuters (18/12/2026)",
+     "https://www.kitco.com/news/off-the-wire/2026-12-18/gold-heads-second-straight-weekly-fall-hawkish-fed-signals-dollar"
     ],
     [
-     "FXEmpire (18/12/2026)",
-     "https://fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
+     "Eastern Herald (18/12/2026)",
+     "https://easternherald.com/market/gold-price-today-december-18-2026/"
     ]
    ]
   },
   {
    "icon": "🛢️",
-   "title": "Le pétrole repart à la hausse",
-   "text": "Le Brent est remonté jeudi vers 88 $ après des attaques contre des pétroliers au Moyen-Orient et une baisse des stocks américains. Un pétrole plus cher entretient l'inflation et donc la perspective de taux élevés, ce qui pèse sur l'or, qui ne rapporte pas d'intérêts.",
+   "title": "Le pétrole repasse les 90 $",
+   "text": "Le Brent a clôturé vendredi à 90,01 $ (+6,2 % sur la semaine) après des attaques contre des pétroliers au Moyen-Orient et une baisse des stocks américains. Un pétrole plus cher entretient l'inflation et donc la perspective de taux élevés, ce qui pèse sur l'or, qui ne rapporte pas d'intérêts.",
    "src": [
     [
-     "HDFC Sky (17/12/2026)",
-     "https://hdfcsky.com/news/brent-crude-oil-price-today-december-17-2026-brent-crude-jumps-1-7percent-to-87-7-on-supply-fears"
+     "EnergyNow (18/12/2026)",
+     "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
     ]
    ]
   },
@@ -998,10 +993,6 @@
    "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
-   "Kitco/Reuters – or du 17/12",
-   "https://www.kitco.com/news/off-the-wire/2026-12-17/gold-rises-two-week-low-dollar-eases-fed-outlook-caps-gains"
-  ],
-  [
    "USAGOLD – historique des cours",
    "https://usagold.com/daily-gold-price-history"
   ],
@@ -1022,10 +1013,6 @@
    "https://www.ghanaweb.com/GhanaHomePage/business/Ghana-s-international-reserves-can-cover-4-5-months-of-imports-BoG-2066436"
   ],
   [
-   "Gulf News – or du 18/12",
-   "https://gulfnews.com/business/retail/gold-slips-as-japans-rate-hike-fuels-global-tightening-1.500788628"
-  ],
-  [
    "FXEmpire – or du 18/12",
    "https://fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
   ],
@@ -1034,8 +1021,12 @@
    "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-18-2026-2026121809182804847"
   ],
   [
+   "Kitco/Reuters – or du 18/12",
+   "https://www.kitco.com/news/off-the-wire/2026-12-18/gold-heads-second-straight-weekly-fall-hawkish-fed-signals-dollar"
+  ],
+  [
    "FXStreet – EUR/USD du 18/12",
-   "https://www.fxstreet.com/news/forex-today-japanese-yen-gathers-strength-after-boj-hike-us-dollar-extends-correction-202612180708"
+   "https://www.fxstreet.com/news/euro-heads-for-eighth-straight-weekly-loss-as-hawkish-fed-contrasts-with-cautious-ecb-202612181538"
   ]
  ],
  "coinPremiums": {
