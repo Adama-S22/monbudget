@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T06:48:12",
+ "updatedAt": "2026-12-19T18:47:08",
  "news": [
   {
    "id": "fr-bce-hausse-credit-immo",
@@ -178,26 +178,6 @@
    ]
   },
   {
-   "id": "gh-marches-noel-accra",
-   "zone": "ghana",
-   "cat": "Prix",
-   "date": "2026-12-18",
-   "title": "Accra : des marchés calmes avant Noël malgré des produits alimentaires moins chers",
-   "summary": "Sur les marchés de Makola, Mallam et Nima, les commerçants se plaignent de ventes lentes, alors que l'igname et le riz coûtent moins cher qu'il y a un an.",
-   "details": "Le Ghanaian Times a interrogé des commerçants de trois marchés d'Accra à une semaine de Noël. La fréquentation est faible et les clients achètent en petites quantités. Une igname qui valait 30 à 45 GH¢ l'an dernier se vend 20 à 25 GH¢, et un sac de riz de 4,5 kg est passé de 70–80 GH¢ à 60 GH¢. Le gombo et les oignons ont aussi baissé. Le poisson fumé reste cher : un carton acheté au port de Tema coûte 1 350 GH¢.",
-   "figures": [
-    "Igname : 20–25 GH¢ (30–45 GH¢ l'an dernier)",
-    "Riz 4,5 kg : 60 GH¢ (70–80 GH¢ l'an dernier)",
-    "Panier de tomates : ≈ 200 GH¢"
-   ],
-   "sources": [
-    {
-     "label": "Ghanaian Times (18/12/2026)",
-     "url": "https://ghanaiantimes.com.gh/accra-traders-lament-slow-christmas-sales-despite-drop-in-food-prices/"
-    }
-   ]
-  },
-  {
    "id": "gh-ports-plafond-720",
    "zone": "ghana",
    "cat": "Commerce",
@@ -213,6 +193,27 @@
     {
      "label": "GhanaWeb (19/12/2026)",
      "url": "https://www.ghanaweb.com/GhanaHomePage/business/GH-720-container-charge-cap-remains-binding-despite-court-ruling-GSA-2066677"
+    }
+   ]
+  },
+  {
+   "id": "gh-budget-2027-vote",
+   "zone": "ghana",
+   "cat": "Budget",
+   "date": "2026-12-18",
+   "title": "Budget 2027 : le Parlement ghanéen autorise 421 milliards de GH¢ de dépenses",
+   "summary": "Vendredi, les députés ont adopté par vote oral la loi de finances 2027, qui fixe l'enveloppe de dépenses de l'État à environ 421,2 milliards de cédis.",
+   "details": "Le projet de loi de crédits (Appropriation Bill) a été voté le 18 décembre sans scrutin nominal. Le texte prévoit 323,4 milliards de GH¢ de recettes et dons, face à 314 milliards de dépenses primaires, soit un excédent primaire visé de 0,5 % du PIB. GoldBod, l'organisme public de l'or, reçoit environ 3,08 milliards de GH¢. Dans le même temps, le bon du Trésor à 91 jours rapporte 4,76 %, moins que l'inflation (5,4 %), et l'adjudication du 11 décembre a de nouveau manqué son objectif.",
+   "figures": [
+    "Dépenses autorisées : ≈ 421,2 Md GH¢",
+    "Excédent primaire visé : 0,5 % du PIB",
+    "Dotation GoldBod : ≈ 3,08 Md GH¢",
+    "Bon du Trésor 91 j : 4,76 % (inflation 5,4 %)"
+   ],
+   "sources": [
+    {
+     "label": "3News (19/12/2026)",
+     "url": "https://3news.com/business/economy/week-in-numbers-19-december-2026"
     }
    ]
   },
@@ -364,31 +365,6 @@
    ]
   },
   {
-   "id": "mo-fed-hausse-4-25",
-   "zone": "monde",
-   "cat": "Fed",
-   "date": "2026-12-09",
-   "title": "La Fed relève ses taux à 4,00–4,25 % et prévoit deux hausses de plus en 2027",
-   "summary": "La Réserve fédérale présidée par Kevin Warsh a voté à l'unanimité une hausse d'un quart de point le 9 décembre. Les marchés jugent probable une nouvelle hausse dès janvier.",
-   "details": "Le vote a été acquis à 12 voix contre 0. La projection médiane des responsables situe le taux directeur à 4,6 % fin 2027, contre 4,1 % en septembre, soit deux hausses supplémentaires. Ils anticipent une inflation PCE de 3,7 % en 2026, ramenée à 2,4 % en 2027. Selon l'outil FedWatch du CME, la probabilité d'une hausse en janvier dépasse 80 %.",
-   "figures": [
-    "Fed funds : 4,00–4,25 % (+0,25 pt)",
-    "Vote : 12–0",
-    "Médiane fin 2027 : 4,6 %",
-    "Inflation PCE : 3,7 % (2026) → 2,4 % (2027)"
-   ],
-   "sources": [
-    {
-     "label": "Stock Analysis (09/12/2026)",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
-    },
-    {
-     "label": "TMGM (14/12/2026)",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
-    }
-   ]
-  },
-  {
    "id": "mo-petrole-brent-90-semaine",
    "zone": "monde",
    "cat": "Pétrole",
@@ -405,6 +381,31 @@
     {
      "label": "EnergyNow (18/12/2026)",
      "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+    }
+   ]
+  },
+  {
+   "id": "mo-wall-street-semaine-18-12",
+   "zone": "monde",
+   "cat": "Bourse",
+   "date": "2026-12-18",
+   "title": "Wall Street finit la semaine en hausse : +3,3 % pour le S&P 500, +5,5 % pour le Nasdaq",
+   "summary": "Les grands indices américains ont gagné du terrain vendredi pour la troisième séance d'affilée, malgré des marchés qui misent sur une nouvelle hausse des taux de la Fed en janvier.",
+   "details": "Vendredi 18 décembre, le S&P 500 a pris 1,5 % à 7 301 points, le Dow Jones 1,2 % à 49 575 points et le Nasdaq 1,9 % à 24 888 points. Sur la semaine, le Nasdaq grimpe de 5,5 % et le S&P 500 de 3,3 %. Depuis janvier, le S&P 500 progresse de 6,7 %. Les marchés estimaient à environ 84 % la probabilité d'une hausse des taux de la Fed en janvier 2027, et le rendement à 10 ans américain approchait 4,98 %, ce qui pèse sur l'or.",
+   "figures": [
+    "S&P 500 : 7 301 pts (+3,3 % sur la semaine)",
+    "Nasdaq : 24 888 pts (+5,5 % sur la semaine)",
+    "Probabilité d'une hausse de la Fed en janvier : ≈ 84 %",
+    "Taux US à 10 ans : ≈ 4,98 %"
+   ],
+   "sources": [
+    {
+     "label": "AP via Yahoo Finance (18/12/2026)",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+    },
+    {
+     "label": "Centrino Capital (18/12/2026)",
+     "url": "https://centrinocapital.com/insights/market-news-2026-12-18"
     }
    ]
   },
@@ -429,23 +430,22 @@
    ]
   },
   {
-   "id": "co-circana-fetes-prudence",
+   "id": "co-amazon-super-samedi-2026",
    "zone": "conso",
    "cat": "Fêtes",
-   "date": "2026-12-15",
-   "title": "États-Unis : Black Friday et Cyber Monday en recul, les consommateurs gardent leurs achats pour la fin",
-   "summary": "Selon Circana, les ventes de biens d'équipement ont baissé sur les semaines du Black Friday et du Cyber Monday ; beaucoup d'acheteurs attendent les dernières semaines avant Noël.",
-   "details": "Sur les quatre semaines achevées le 28 novembre, les ventes au détail américaines suivies par Circana progressent de 1,7 % en valeur mais reculent de 0,8 % en volume. Les biens d'équipement (hors alimentation) baissent de 1,3 % en valeur sur les deux semaines du Black Friday et du Cyber Monday. Le commerce en ligne a représenté 43 % des dépenses la semaine du Black Friday et 54 % celle du Cyber Monday. Selon une enquête de septembre, 74 % des consommateurs comptaient changer leurs habitudes pour économiser.",
+   "date": "2026-12-17",
+   "title": "Amazon étend son « Super Saturday » sur deux jours, les 19 et 20 décembre",
+   "summary": "Pour le dernier week-end avant Noël, Amazon organise aux États-Unis un « Super Saturday » et un « Super Sunday », avec des remises annoncées jusqu'à 50 % sur une sélection d'articles.",
+   "details": "L'opération, qui ne durait qu'une journée jusque-là, couvre cette année le samedi 19 et le dimanche 20 décembre. Les remises annoncées vont jusqu'à 50 % sur une sélection d'électronique et d'articles pour la maison, jusqu'à 40 % sur des jouets et produits de beauté et jusqu'à 20 % sur des cartes cadeaux. Amazon met en avant la livraison le jour même jusqu'au 24 décembre dans plus de 10 000 villes américaines. Ce week-end est traditionnellement l'un des plus chargés de la saison des achats de fin d'année.",
    "figures": [
-    "Ventes au détail : +1,7 % en valeur, −0,8 % en volume",
-    "Black Friday + Cyber Monday : −1,3 %",
-    "Part du e-commerce : 43 % puis 54 %",
-    "Budget fêtes moyen prévu : 779 $ (−2 %)"
+    "Dates : 19 et 20 décembre 2026",
+    "Remises : jusqu'à 50 % (sélection)",
+    "Livraison le jour même : > 10 000 villes US jusqu'au 24/12"
    ],
    "sources": [
     {
-     "label": "Circana / GlobeNewswire (15/12/2026)",
-     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421443/0/en/holiday-opportunity-remains-as-selective-consumers-reserve-spending-for-season-s-final-weeks-reports-circana.html"
+     "label": "Amazon News (17/12/2026)",
+     "url": "https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals"
     }
    ]
   }
@@ -517,11 +517,11 @@
    ]
   ],
   "fx": {
-   "EUR": 0.93572,
+   "EUR": 0.93423,
    "GHS": 11.93,
-   "XOF": 613.79
+   "XOF": 612.81
   },
-  "fxNote": "EUR/USD ≈ 1,0687 le 18/12 (FXStreet) · Banque du Ghana, taux moyen du 18/12 : 1 $ = 11,93 GH¢, 1 € = 12,74 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA",
+  "fxNote": "BCE, taux de référence du 18/12 : 1 € = 1,0704 $ · Banque du Ghana, taux moyen du 18/12 : 1 $ = 11,93 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA",
   "daily": [
    [
     "2026-09-01",
@@ -1025,8 +1025,8 @@
    "https://www.kitco.com/news/off-the-wire/2026-12-18/gold-heads-second-straight-weekly-fall-hawkish-fed-signals-dollar"
   ],
   [
-   "FXStreet – EUR/USD du 18/12",
-   "https://www.fxstreet.com/news/euro-heads-for-eighth-straight-weekly-loss-as-hawkish-fed-contrasts-with-cautious-ecb-202612181538"
+   "BCE – taux de référence du 18/12",
+   "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
   ]
  ],
  "coinPremiums": {
