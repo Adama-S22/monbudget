@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T18:47:08",
+ "updatedAt": "2026-12-20T06:48:05",
  "news": [
   {
    "id": "fr-bce-hausse-credit-immo",
@@ -26,23 +26,26 @@
    ]
   },
   {
-   "id": "fr-insee-croissance-0-2-2026",
+   "id": "fr-bdf-projections-dec-2026",
    "zone": "france",
    "cat": "Conjoncture",
-   "date": "2026-12-16",
-   "title": "Insee : croissance abaissée à 0,2 % en 2026, petit rebond attendu au 4e trimestre",
-   "summary": "L'Insee prévoit +0,3 % au 4e trimestre après un recul au 3e, mais seulement +0,2 % sur l'année 2026 et +0,1 % par trimestre début 2027.",
-   "details": "Dans sa note de conjoncture publiée le 16 décembre, l'Insee table sur une hausse du PIB de 0,3 % au 4e trimestre, après une baisse de 0,2 % au 3e. Sur l'ensemble de 2026, la croissance ne dépasserait pas 0,2 %, contre 0,4 % prévu en septembre et 0,9 % en 2025. Le rythme retomberait à 0,1 % par trimestre au premier semestre 2027. L'inflation, montée à 3,4 % en octobre puis 2,8 % en novembre, resterait proche de 3 % jusqu'en février avant de revenir vers 2,5 % en juin 2027. Le chômage passerait de 8,2 % à 8,5 % d'ici mi-2027.",
+   "date": "2026-12-18",
+   "title": "Banque de France : 0,2 % de croissance en 2026, reprise repoussée à 2028",
+   "summary": "Dans ses projections de décembre, la Banque de France table sur une croissance de 0,2 % en 2026 et 0,5 % en 2027, avec une inflation qui grimperait à 2,9 % l'an prochain.",
+   "details": "La Banque de France a publié le 18 décembre ses nouvelles projections macroéconomiques. Après une année 2026 quasi à l'arrêt (+0,2 %), le PIB progresserait de 0,5 % en 2027, puis de 1,0 % en 2028, l'institution évoquant une reprise décalée à 2028. L'inflation harmonisée (IPCH) passerait de 2,5 % en 2026 à 2,9 % en 2027 avant de redescendre à 2,1 % en 2028 et 1,8 % en 2029. Le chômage, à 8,2 % au 3e trimestre 2026, culminerait à 8,4 % en 2027 avant de refluer vers 8,0 % en 2029. Le gouvernement avait déjà ramené début décembre sa prévision 2026 à 0,2 % et celle de 2027 à 0,5 %.",
    "figures": [
-    "PIB 2026 : +0,2 % (0,4 % prévu en septembre)",
-    "PIB T4 2026 : +0,3 %",
-    "Inflation : ~3 % jusqu'en février, 2,5 % en juin 2027",
-    "Chômage : 8,5 % attendu en juin 2027"
+    "PIB : +0,2 % en 2026, +0,5 % en 2027, +1,0 % en 2028",
+    "Inflation IPCH : 2,5 % (2026), 2,9 % (2027), 2,1 % (2028)",
+    "Chômage : pic à 8,4 % en 2027 (8,2 % au T3 2026)"
    ],
    "sources": [
     {
-     "label": "Boursorama / Reuters (16/12/2026)",
-     "url": "https://www.boursorama.com/actualite-economique/actualites/france-l-insee-abaisse-a-0-2-sa-prevision-de-croissance-pour-2026-7d4d3bb042b24948343eae7daee31863"
+     "label": "Banque de France (18/12/2026)",
+     "url": "https://www.banque-france.fr/system/files/2026-12/Projections-macroeconomiques_Decembre-2026.pdf"
+    },
+    {
+     "label": "ABC Bourse (09/12/2026)",
+     "url": "https://www.abcbourse.com/marches/la-france-en-recession-technique-le-gouvernement-divise-par-cinq-sa-prevision-i_707333"
     }
    ]
   },
@@ -134,21 +137,22 @@
    ]
   },
   {
-   "id": "gh-achats-publics-made-in-ghana",
+   "id": "gh-noel-transports-2026",
    "zone": "ghana",
-   "cat": "Commerce",
-   "date": "2026-12-16",
-   "title": "Achats publics : l'État veut imposer la priorité aux produits fabriqués au Ghana",
-   "summary": "Le gouvernement prévoit de modifier la loi sur les marchés publics pour obliger les institutions publiques à privilégier les biens produits localement.",
-   "details": "Annoncée dans la déclaration budgétaire 2027, la réforme de la loi sur les marchés publics obligerait les administrations et organismes publics à donner la priorité aux produits fabriqués au Ghana lorsqu'ils dépensent l'argent de l'État. L'information a été présentée par Theo Acheampong, conseiller technique au ministère des Finances. Aucun calendrier ni montant n'a encore été précisé.",
+   "cat": "Prix",
+   "date": "2026-12-19",
+   "title": "Noël : combien coûte le trajet depuis Accra en bus ou en avion",
+   "summary": "Relevés du 19 décembre pour un départ le 23 : de 75 GH¢ (Ho) à 440 GH¢ (Bolgatanga) en car, et au moins 1 686 GH¢ en avion pour Kumasi.",
+   "details": "Pulse Ghana a relevé le 19 décembre les tarifs pour voyager depuis Accra le 23 décembre. En car, l'aller simple coûte 75 GH¢ pour Ho, 125 GH¢ pour Kumasi (STC), 115 à 140 GH¢ pour Takoradi, 220 GH¢ pour Sunyani, 245 à 380 GH¢ pour Tamale et 290 à 440 GH¢ pour Bolgatanga. En avion (classe économique, aller simple), Africa World Airlines affichait 1 686 GH¢ pour Kumasi, 2 274 GH¢ pour Tamale et 2 586 GH¢ pour Takoradi. Il n'existe pas de vol direct vers Ho ni Bolgatanga. Le relevé ne compare pas ces prix avec ceux de l'an dernier.",
    "figures": [
-    "Mesure inscrite au budget 2027",
-    "Cible : achats des institutions publiques"
+    "Car Accra–Kumasi : 125 GH¢ (STC)",
+    "Car Accra–Tamale : 245 à 380 GH¢",
+    "Avion Accra–Kumasi : 1 686 GH¢ (aller simple)"
    ],
    "sources": [
     {
-     "label": "GBC Ghana (16/12/2026)",
-     "url": "https://www.gbcghanaonline.com/general-news/government-to-amend-procurement-act/2026/"
+     "label": "Pulse Ghana (19/12/2026)",
+     "url": "https://www.pulse.com.gh/story/accra-christmas-travel-costs-2026-2026121918241861464"
     }
    ]
   },
@@ -410,26 +414,6 @@
    ]
   },
   {
-   "id": "co-us-ventes-detail-novembre",
-   "zone": "conso",
-   "cat": "Consommation",
-   "date": "2026-12-16",
-   "title": "États-Unis : ventes au détail stables en novembre, en début de saison des fêtes",
-   "summary": "Les ventes au détail américaines n'ont pas progressé en novembre, comme prévu, après une hausse révisée à 0,3 % en octobre. Hors automobiles, elles sont aussi stables, un peu mieux qu'attendu.",
-   "details": "Sur un an, les ventes progressent de 6,2 %. Les économistes tablaient sur un léger recul hors automobiles (−0,1 %), finalement évité. Ce chiffre, publié mercredi, a été suivi d'une baisse marquée de l'or, les marchés continuant de parier sur de nouvelles hausses de taux de la Fed.",
-   "figures": [
-    "Novembre : 0,0 % sur un mois",
-    "Octobre (révisé) : +0,3 %",
-    "Sur un an : +6,2 %"
-   ],
-   "sources": [
-    {
-     "label": "Kitco (16/12/2026)",
-     "url": "https://kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
-    }
-   ]
-  },
-  {
    "id": "co-amazon-super-samedi-2026",
    "zone": "conso",
    "cat": "Fêtes",
@@ -446,6 +430,30 @@
     {
      "label": "Amazon News (17/12/2026)",
      "url": "https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals"
+    }
+   ]
+  },
+  {
+   "id": "co-super-saturday-nrf-174m",
+   "zone": "conso",
+   "cat": "Fêtes",
+   "date": "2026-12-19",
+   "title": "« Super Saturday » : un record de 174 millions d'acheteurs attendu aux États-Unis",
+   "summary": "Pour le dernier samedi avant Noël, la fédération américaine du commerce (NRF) attendait 173,8 millions d'acheteurs, contre 158,9 millions l'an dernier.",
+   "details": "Selon l'enquête de la NRF publiée le 14 décembre, 173,8 millions de consommateurs prévoyaient de faire des achats le samedi 19 décembre, un record. 46 % comptaient acheter à la fois en magasin et en ligne, 29 % seulement en magasin et 25 % seulement en ligne. Début décembre, les acheteurs n'avaient bouclé en moyenne que 51 % de leurs cadeaux. 55 % des consommateurs disent utiliser des outils d'IA pour leurs achats des fêtes. La NRF prévoit des ventes de fin d'année de 1 013 milliards de dollars (+4,2 %). Le jour même, des médias américains notaient des prix en hausse sur un an pour les bijoux (+12,5 %) et les jouets (+8,7 %).",
+   "figures": [
+    "173,8 millions d'acheteurs attendus (158,9 M en 2025)",
+    "Ventes des fêtes prévues : 1 013 Md$ (+4,2 %)",
+    "55 % utilisent l'IA pour leurs achats de Noël"
+   ],
+   "sources": [
+    {
+     "label": "NRF (14/12/2026)",
+     "url": "https://nrf.com/media-center/press-releases/record-174-million-consumers-plan-to-shop-on-super-saturday"
+    },
+    {
+     "label": "KSAT / AP (19/12/2026)",
+     "url": "https://www.ksat.com/business/2026/12/19/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping/"
     }
    ]
   }
