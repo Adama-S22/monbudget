@@ -1,30 +1,6 @@
 {
- "updatedAt": "2026-12-20T06:48:05",
+ "updatedAt": "2026-12-20T18:42:00",
  "news": [
-  {
-   "id": "fr-bce-hausse-credit-immo",
-   "zone": "france",
-   "cat": "Crédit",
-   "date": "2026-12-17",
-   "title": "Hausse de la BCE : quel effet sur les crédits immobiliers en France ?",
-   "summary": "Le taux de dépôt de la BCE passe à 2,75 % le 23 décembre. Les nouveaux prêts pourraient renchérir, sans effet sur les crédits à taux fixe déjà signés.",
-   "details": "Les trois taux directeurs de la BCE montent de 0,25 point, avec effet au 23 décembre 2026 : 2,75 % pour la facilité de dépôt, 2,90 % pour le refinancement et 3,15 % pour le prêt marginal. Selon Économie Matin, cette hausse ne se répercute ni automatiquement ni intégralement sur les taux des crédits immobiliers. Le média donne un exemple : pour 200 000 € sur 20 ans, passer de 3,50 % à 3,75 % ferait monter la mensualité d'environ 1 160 € à 1 186 €, soit plus de 6 200 € d'intérêts en plus sur la durée. Les prêts à taux fixe déjà signés ne changent pas.",
-   "figures": [
-    "Taux de dépôt BCE : 2,50 % → 2,75 % (effet au 23/12)",
-    "Exemple 200 000 € sur 20 ans : ≈ 1 160 € → ≈ 1 186 €/mois",
-    "Surcoût d'intérêts : plus de 6 200 € sur la durée"
-   ],
-   "sources": [
-    {
-     "label": "Économie Matin (17/12/2026)",
-     "url": "https://www.economiematin.fr/bce-hausse-taux-directeurs-inflation-credit-2027"
-    },
-    {
-     "label": "Boursorama (17/12/2026)",
-     "url": "https://boursorama.com/bourse/actualites/la-bce-releve-encore-ses-taux-au-terme-d-une-annee-mouvementee-3ed461fb947f8ca041eb6399650f9e1d"
-    }
-   ]
-  },
   {
    "id": "fr-bdf-projections-dec-2026",
    "zone": "france",
@@ -157,31 +133,6 @@
    ]
   },
   {
-   "id": "gh-npa-planchers-16-12",
-   "zone": "ghana",
-   "cat": "Carburants",
-   "date": "2026-12-15",
-   "title": "Carburants : le prix plancher du diesel baisse de 1,15 GH¢, l'essence et le GPL montent dès le 16 décembre",
-   "summary": "L'autorité pétrolière (NPA) a fixé les nouveaux prix planchers de la seconde quinzaine de décembre : nette baisse pour le diesel, légère hausse pour l'essence et le gaz.",
-   "details": "À partir du mercredi 16 décembre, le prix minimum du diesel passe de 17,12 à 15,97 GH¢ le litre. Celui de l'essence monte de 18 pesewas, à 12,44 GH¢, et celui du GPL passe de 12,89 à 13,07 GH¢ le kilo. Aucune explication officielle n'a été donnée ; la baisse des cours mondiaux du brut et la pression sur le cédi sont évoquées. Ces planchers n'incluent pas les marges des distributeurs : les prix à la pompe peuvent donc différer d'une station à l'autre.",
-   "figures": [
-    "Diesel : 15,97 GH¢/l (−1,15 GH¢)",
-    "Essence : 12,44 GH¢/l (+0,18 GH¢)",
-    "GPL : 13,07 GH¢/kg (contre 12,89)",
-    "En vigueur du 16 au 31 décembre"
-   ],
-   "sources": [
-    {
-     "label": "Adom Online (15/12/2026)",
-     "url": "https://www.adomonline.com/npa-raises-petrol-lpg-price-floors-but-cuts-diesel-minimum-price-for-december-16-window/"
-    },
-    {
-     "label": "News Ghana (12/12/2026)",
-     "url": "https://newsghana.com.gh/ghanas-week-in-numbers-growth-wine-duty-and-cocoa-shares/"
-    }
-   ]
-  },
-  {
    "id": "gh-ports-plafond-720",
    "zone": "ghana",
    "cat": "Commerce",
@@ -222,27 +173,22 @@
    ]
   },
   {
-   "id": "af-uemoa-excedent-t3",
-   "zone": "afrique",
-   "cat": "Commerce",
+   "id": "cedi-2026-stabilite-relative",
+   "zone": "ghana",
+   "cat": "Cédi",
    "date": "2026-12-15",
-   "title": "UEMOA : l'excédent commercial grimpe d'environ 10 % sur un an au 3e trimestre 2026",
-   "summary": "Selon le bulletin trimestriel de la BCEAO, les huit pays de l'Union ont dégagé un excédent commercial de 721 milliards de F CFA entre juillet et septembre.",
-   "details": "L'excédent du troisième trimestre atteint 721 milliards de F CFA (environ 1,18 milliard de dollars), en hausse de près de 10 % sur un an, porté par des exportations en progression de 23,2 %. Les prix des produits alimentaires importés ont toutefois augmenté de 17 % sur un an. En 2025, la balance commerciale de l'Union était déjà passée d'un léger déficit à un excédent de 7 834 milliards de F CFA. Début décembre, la BCEAO a maintenu son taux directeur à 3 %.",
+   "title": "Cédi : un recul d'environ 10 % face au dollar en 2026, mais une volatilité au plus bas depuis quatre ans",
+   "summary": "Selon le rapport de politique monétaire de la Banque du Ghana, le cédi a perdu une partie de ses gains de 2025 tout en restant relativement stable cette année.",
+   "details": "À fin octobre 2026, le cédi cédait 10,07 % face au dollar depuis janvier, 9,67 % face à la livre et 7,57 % face à l'euro. Sur la même période de 2025, il s'était au contraire apprécié de près de 35 % face au dollar. La Banque du Ghana souligne que la volatilité sur les 223 premiers jours de cotation de 2026 a été plus faible que sur les quatre années précédentes. Cette stabilité donne de la visibilité aux importateurs et aux entreprises, mais un cédi plus faible renchérit les importations et la dette libellée en dollars, ce qui peut peser sur les prix intérieurs.",
    "figures": [
-    "Excédent T3 2026 : 721 Md F CFA (+9,98 %)",
-    "Exportations : +23,2 % sur un an",
-    "Prix des aliments importés : +17 %",
-    "Taux directeur BCEAO : 3 % (inchangé)"
+    "−10,07 % face au dollar à fin octobre 2026",
+    "−7,57 % face à l'euro sur la même période",
+    "+34,86 % face au dollar sur la même période de 2025"
    ],
    "sources": [
     {
-     "label": "Agence Ecofin (15/12/2026)",
-     "url": "https://www.agenceecofin.com/actualites/1512-144440-uemoa-l-excedent-commercial-progresse-de-9-9-sur-un-an-au-troisieme-trimestre-2026"
-    },
-    {
-     "label": "Africtelegraph (02/12/2026)",
-     "url": "https://africtelegraph.com/blog/zone-uemoa-la-politique-monetaire-figee-a-3-pour-decembre-2026/"
+     "label": "Ghana News Agency (15/12/2026)",
+     "url": "https://gna.org.gh/2026/12/cedi-maintains-relative-stability-in-2026-despite-reversal-of-last-years-gains/"
     }
    ]
   },
@@ -313,6 +259,29 @@
     {
      "label": "Sika Finance (14/12/2026)",
      "url": "https://www.sikafinance.com/marches/eco-la-cedeao-reaffirme-le-cap-dun-lancement-progressif-de-sa-monnaie-unique-entre-2027-et-2030_66328"
+    }
+   ]
+  },
+  {
+   "id": "dangote-ipo-record-afrique",
+   "zone": "afrique",
+   "cat": "Bourse",
+   "date": "2026-12-09",
+   "title": "Nigeria : l'introduction en Bourse de la raffinerie Dangote lève plus de 2 milliards de dollars",
+   "summary": "La raffinerie géante de Lagos a fait ses débuts en Bourse avec la plus grosse introduction jamais réalisée en Afrique, au-delà de l'objectif initial.",
+   "details": "La raffinerie Dangote a levé plus de 2 milliards de dollars, soit environ 2 798 milliards de nairas, alors que l'objectif de départ était de 1,6 milliard. Il s'agit d'un record pour une introduction en Bourse sur le continent. Africanews range cette opération parmi les faits économiques marquants de l'année 2026 en Afrique. La raffinerie, l'une des plus grandes au monde, est un atout majeur pour réduire les importations de carburants du Nigeria.",
+   "figures": [
+    "Plus de 2 milliards $ levés (≈ 2 798 milliards de nairas)",
+    "Objectif initial : 1,6 milliard $"
+   ],
+   "sources": [
+    {
+     "label": "EWN (09/12/2026)",
+     "url": "https://www.ewn.co.za/2026/12/09/dangote-takes-nigeria-refinery-public-in-africas-biggest-ipo"
+    },
+    {
+     "label": "Africanews (18/12/2026)",
+     "url": "https://www.africanews.com/2026/12/18/review-of-the-year-2026-key-economic-developments/"
     }
    ]
   },
@@ -389,27 +358,22 @@
    ]
   },
   {
-   "id": "mo-wall-street-semaine-18-12",
+   "id": "wall-street-semaine-noel-pce",
    "zone": "monde",
-   "cat": "Bourse",
+   "cat": "Marchés",
    "date": "2026-12-18",
-   "title": "Wall Street finit la semaine en hausse : +3,3 % pour le S&P 500, +5,5 % pour le Nasdaq",
-   "summary": "Les grands indices américains ont gagné du terrain vendredi pour la troisième séance d'affilée, malgré des marchés qui misent sur une nouvelle hausse des taux de la Fed en janvier.",
-   "details": "Vendredi 18 décembre, le S&P 500 a pris 1,5 % à 7 301 points, le Dow Jones 1,2 % à 49 575 points et le Nasdaq 1,9 % à 24 888 points. Sur la semaine, le Nasdaq grimpe de 5,5 % et le S&P 500 de 3,3 %. Depuis janvier, le S&P 500 progresse de 6,7 %. Les marchés estimaient à environ 84 % la probabilité d'une hausse des taux de la Fed en janvier 2027, et le rendement à 10 ans américain approchait 4,98 %, ce qui pèse sur l'or.",
+   "title": "Semaine de Noël : l'inflation PCE attendue mercredi, Wall Street fermée vendredi",
+   "summary": "Les marchés américains abordent une semaine écourtée par Noël, avec l'indice d'inflation préféré de la Fed au programme.",
+   "details": "L'indice des prix PCE de novembre est publié mercredi : les économistes interrogés par Reuters attendent une hausse de 3,3 % sur un an pour l'indice sous-jacent. La confiance des consommateurs et une nouvelle estimation du PIB du 3e trimestre sont aussi attendues. Les marchés seront fermés vendredi 25 décembre. La Fed a relevé ses taux d'un quart de point ce mois-ci, sa deuxième hausse de 2026, et les marchés anticipent environ deux hausses de plus en 2027. Le S&P 500 gagne environ 5 % depuis janvier mais reste près de 8 % sous son record du 6 octobre.",
    "figures": [
-    "S&P 500 : 7 301 pts (+3,3 % sur la semaine)",
-    "Nasdaq : 24 888 pts (+5,5 % sur la semaine)",
-    "Probabilité d'une hausse de la Fed en janvier : ≈ 84 %",
-    "Taux US à 10 ans : ≈ 4,98 %"
+    "PCE sous-jacent attendu : +3,3 % sur un an",
+    "Fed : 2e hausse de taux de 2026 en décembre",
+    "S&P 500 : ≈ +5 % depuis janvier, ≈ 8 % sous son record"
    ],
    "sources": [
     {
-     "label": "AP via Yahoo Finance (18/12/2026)",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
-    },
-    {
-     "label": "Centrino Capital (18/12/2026)",
-     "url": "https://centrinocapital.com/insights/market-news-2026-12-18"
+     "label": "Reuters via Kitco (18/12/2026)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
     }
    ]
   },
@@ -454,6 +418,26 @@
     {
      "label": "KSAT / AP (19/12/2026)",
      "url": "https://www.ksat.com/business/2026/12/19/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping/"
+    }
+   ]
+  },
+  {
+   "id": "noel-2026-budget-francais",
+   "zone": "conso",
+   "cat": "Noël",
+   "date": "2026-12-10",
+   "title": "Noël 2026 : les Français prévoient 581 € en moyenne, environ 90 € de plus qu'en 2025",
+   "summary": "Selon le baromètre Cofidis, le budget de Noël repart à la hausse, porté surtout par les cadeaux.",
+   "details": "Le budget moyen prévu pour Noël atteint environ 581 €, contre 491 € l'an dernier ; le budget médian s'établit à 400 €. Les cadeaux représentent la plus grosse dépense (340 € en moyenne), devant le repas (132 €) et les transports (33 €). L'étude a été menée par CASA Research pour Cofidis auprès de 1 009 Français de 18 ans et plus, interrogés en ligne début octobre 2026.",
+   "figures": [
+    "Budget moyen : ≈ 581 € (491 € en 2025)",
+    "Cadeaux : 340 € · repas : 132 € · transports : 33 €",
+    "Budget médian : 400 €"
+   ],
+   "sources": [
+    {
+     "label": "La finance pour tous (10/12/2026)",
+     "url": "https://www.lafinancepourtous.com/2026/12/10/depenses-de-noel-2026-un-budget-en-legere-hausse/"
     }
    ]
   }
