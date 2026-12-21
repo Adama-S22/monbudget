@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-21T06:50:39",
+ "updatedAt": "2026-12-21T18:47:22",
  "news": [
+  {
+   "id": "fr-budget-2027-adopte",
+   "zone": "france",
+   "cat": "Budget",
+   "date": "2026-12-18",
+   "title": "Budget 2027 : l'État et la Sécu ont leurs budgets, adoptés définitivement le 18 décembre",
+   "summary": "Après sept recours au 49.3 et le rejet de toutes les motions de censure, les budgets 2027 de l'État et de la Sécurité sociale ont été adoptés le 18 décembre au soir.",
+   "details": "Le Parlement a définitivement adopté vendredi 18 décembre les lois de finances et de financement de la Sécurité sociale pour 2027. Les dernières motions de censure n'ont recueilli que 120 à 149 voix, loin des 288 nécessaires ; 14 motions ont été rejetées depuis le 11 décembre. Le gouvernement vise un déficit public de 5 % du PIB en 2027. Parmi les mesures citées : un plafond de 1 000 € pour l'abattement de 10 % sur les pensions et une contribution exceptionnelle des grandes entreprises. Le Conseil constitutionnel doit encore être saisi ; la loi doit paraître au Journal officiel avant le 31 décembre pour s'appliquer au 1er janvier.",
+   "figures": [
+    "Déficit public visé en 2027 : 5 % du PIB",
+    "Motions de censure : 120 à 149 voix sur 288 requises",
+    "49.3 utilisé 7 fois sur les deux budgets"
+   ],
+   "sources": [
+    {
+     "label": "Légifiscal (18/12/2026)",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
+    },
+    {
+     "label": "NosParlementaires (19/12/2026)",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    }
+   ]
+  },
   {
    "id": "fr-livret-a-2-5-fevrier-2027",
    "zone": "france",
@@ -42,26 +66,27 @@
    ]
   },
   {
-   "id": "fr-credit-immo-hausse-dec-2026",
-   "zone": "france",
-   "cat": "Crédit",
-   "date": "2026-12-02",
-   "title": "Crédit immobilier : les taux continuent de grimper, près de 3,9 % sur 25 ans",
-   "summary": "Les courtiers relèvent en décembre des taux moyens autour de 3,6 % sur 15 ans, 3,8 % sur 20 ans et 3,9 % sur 25 ans, en hausse d'environ un demi-point en un an.",
-   "details": "Selon le baromètre CAFPI du 2 décembre, le taux moyen hors assurance atteint 3,59 % sur 15 ans, 3,78 % sur 20 ans et 3,88 % sur 25 ans. La Centrale de Financement donne des niveaux proches (3,80 % sur 20 ans, 3,91 % sur 25 ans). Cette hausse suit celle de l'OAT à 10 ans, passée de 4,09 % à 4,76 % au quatrième trimestre. Le revenu nécessaire pour emprunter 240 000 € sur 25 ans est passé de 3 400 € à environ 3 590 € net par mois depuis janvier.",
+   "id": "gh-cedi-12-00-bog",
+   "zone": "ghana",
+   "cat": "Cédi",
+   "date": "2026-12-21",
+   "title": "Cédi : le dollar franchit 12 GH¢ au taux de la Banque du Ghana",
+   "summary": "Le taux moyen de la Banque du Ghana publié pour ce lundi passe à 12,00 GH¢ pour un dollar, contre 11,93 GH¢ auparavant ; les banques vendent le dollar entre 12,10 et 12,30 GH¢.",
+   "details": "Fondé sur la clôture interbancaire du vendredi 18 décembre, le taux moyen de la Banque du Ghana s'établit à 12,00 GH¢ pour un dollar, en hausse de 7 pesewas (+0,59 %). L'euro ressort à 12,815 GH¢ en moyenne. Au guichet, Société Générale Ghana vend le dollar 12,10 GH¢ et Stanbic 12,30 GH¢ ; pour l'euro, les prix de vente vont de 12,97 à 13,26 GH¢. Le cédi a perdu environ 12,7 % face au dollar depuis le début de l'année.",
    "figures": [
-    "25 ans : 3,88 % (CAFPI) à 3,91 % (La Centrale de Financement)",
-    "+0,5 point environ depuis fin 2025 sur 20-25 ans",
-    "OAT 10 ans : 4,76 % au T4"
+    "BoG 21/12 : 1 $ = 12,00 GH¢ (+0,59 %)",
+    "1 € = 12,815 GH¢ (taux moyen BoG)",
+    "Banques : dollar vendu 12,10 à 12,30 GH¢",
+    "Cédi : -12,7 % face au dollar depuis janvier"
    ],
    "sources": [
     {
-     "label": "FranceTransactions (02/12/2026)",
-     "url": "https://www.francetransactions.com/actus/immobilier/taux-immo/credit-immobilier-poursuite-hausse-taux.html"
+     "label": "3News (21/12/2026)",
+     "url": "https://3news.com/business/finance/dollar-rate-today-21-december-2026"
     },
     {
-     "label": "Journal de l'Économie (30/11/2026)",
-     "url": "https://www.journaldeleconomie.fr/immobilier-les-taux-de-credit-progressent-au-quatrieme-trimestre-2026/"
+     "label": "Pulse Ghana (21/12/2026)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-21-2026122108384320788"
     }
    ]
   },
@@ -124,34 +149,6 @@
     {
      "label": "Ghanamma (20/12/2026)",
      "url": "https://www.ghanamma.com/2026/12/20/public-sector-december-salaries-start-monday-21-december/"
-    }
-   ]
-  },
-  {
-   "id": "gh-cedi-bureaux-12-60-noel",
-   "zone": "ghana",
-   "cat": "Cédi",
-   "date": "2026-12-18",
-   "title": "Cédi : 11,93 GH¢ le dollar à la Banque du Ghana, jusqu'à 12,60 dans les bureaux de change",
-   "summary": "À l'approche de Noël, le dollar s'échange autour de 11,93 GH¢ au taux moyen de la Banque du Ghana, mais jusqu'à 12,60 GH¢ dans les bureaux de change.",
-   "details": "Le 18 décembre, la Banque du Ghana affichait un taux moyen de 11,93 GH¢ pour un dollar et 12,74 GH¢ pour un euro. Dans les bureaux de change, le dollar se vendait jusqu'à 12,60 GH¢ et l'euro jusqu'à 13,62 GH¢. La Banque centrale indiquait début décembre ne pas prévoir de ventes de devises ce mois-ci, tout en se disant prête à intervenir en cas de forte volatilité. Le cédi a perdu environ 12 % face au dollar depuis janvier.",
-   "figures": [
-    "BoG 18/12 : 1 $ = 11,93 GH¢ ; 1 € = 12,74 GH¢",
-    "Bureaux de change : 1 $ jusqu'à 12,60 GH¢",
-    "Cédi : -12,18 % face au dollar depuis janvier (au 08/12)"
-   ],
-   "sources": [
-    {
-     "label": "Pulse Ghana (18/12/2026)",
-     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-18-2026-2026121809182804847"
-    },
-    {
-     "label": "Oman Ghana (18/12/2026)",
-     "url": "https://omanghana.com/business/dollar-at-gh%C2%A212-60-at-forex-bureaux-as-cedi-holds-steady-into-christmas-week/"
-    },
-    {
-     "label": "Adom Online (09/12/2026)",
-     "url": "https://www.adomonline.com/bog-rules-out-planned-fx-intermediation-in-december-but-stands-ready-to-curb-volatility/"
     }
    ]
   },
@@ -375,7 +372,7 @@
  ],
  "gold": {
   "asOf": "2026-12-21",
-  "spot": 3661.28,
+  "spot": 3625.57,
   "prevClose": 3655.01,
   "weekAgo": 3663.79,
   "monthAgo": 3520.57,
@@ -763,12 +760,23 @@
   ],
   "fx": {
    "EUR": 0.93423,
-   "GHS": 11.93,
+   "GHS": 12.0,
    "XOF": 612.81
   },
-  "fxNote": "Banque de France / BCE, taux de référence du 18/12 : 1 € = 1,0704 $ · Banque du Ghana, taux moyen du 18/12 : 1 $ = 11,93 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA"
+  "fxNote": "BCE, taux de référence du 18/12 : 1 € = 1,0704 $ · Banque du Ghana, taux moyen publié le 21/12 : 1 $ = 12,00 GH¢ (Pulse Ghana, 3News) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
+  {
+   "icon": "📈",
+   "title": "Les taux longs américains repassent au-dessus de 5 %",
+   "text": "Lundi 21 décembre, l'once est tombée vers 3 613 $ en séance, au plus bas depuis le 2 décembre. Le rendement à 10 ans des États-Unis a dépassé 5 % et les marchés voient 85 % de chances d'une hausse des taux de la Fed en janvier : détenir de l'or, qui ne rapporte rien, coûte alors plus cher. L'inflation PCE de mercredi est très attendue.",
+   "src": [
+    [
+     "Reuters via Korea Times (21/12)",
+     "https://www.koreatimes.co.kr/world/20261222/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
+    ]
+   ]
+  },
   {
    "icon": "🏦",
    "title": "Une Fed qui continue de monter ses taux",
@@ -894,6 +902,10 @@
    "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
+   "Reuters via Korea Times – or du 21/12",
+   "https://www.koreatimes.co.kr/world/20261222/gold-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields"
+  ],
+  [
    "Eastern Herald – or du 21/12",
    "https://easternherald.com/market/gold-price-today-december-21-2026/"
   ],
@@ -918,12 +930,12 @@
    "https://africagrowthintelligence.substack.com/p/africa-growth-brief-ghana-keeps-the"
   ],
   [
-   "Pulse Ghana – taux BoG du 18/12",
-   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-december-18-2026-2026121809182804847"
-  ],
-  [
    "Banque de France – parités du 18/12",
    "https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2026-12-18"
+  ],
+  [
+   "Pulse Ghana – taux BoG du 21/12",
+   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-21-2026122108384320788"
   ]
  ],
  "coinPremiums": {
