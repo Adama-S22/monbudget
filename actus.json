@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:55:00",
+ "updatedAt": "2026-12-22T18:58:00",
  "news": [
   {
    "id": "fr-loi-finances-2027-ptz-lmnp",
@@ -62,22 +62,23 @@
    ]
   },
   {
-   "id": "gh-cedi-12-dollar",
+   "id": "gh-cedi-12-03-dollar",
    "zone": "ghana",
    "cat": "Cédi",
-   "date": "2026-12-21",
-   "title": "Cédi : le dollar à 12,00 GH¢ au taux moyen de la Banque du Ghana",
-   "summary": "Le taux moyen publié par la Banque du Ghana pour le 21 décembre atteint 12,00 GH¢ pour 1 $, contre 10,45 GH¢ fin 2025.",
-   "details": "Le taux publié le 21 décembre, fondé sur la clôture interbancaire du vendredi 18, s'établit à 12,00 GH¢ pour 1 $ ; l'euro vaut 12,815 GH¢ et la livre 15,332 GH¢. Le 14 décembre, le taux moyen était de 11,97 GH¢, soit une dépréciation estimée à 12,7 % depuis janvier par 3News. Le 9 décembre, la Banque du Ghana a dit ne pas prévoir d'intervention sur le marché des changes en décembre, tout en se tenant prête à agir en cas de forte volatilité.",
+   "date": "2026-12-22",
+   "title": "Cédi : le dollar à 12,03 GH¢ au taux moyen de la Banque du Ghana",
+   "summary": "Le taux moyen publié par la Banque du Ghana le 22 décembre atteint 12,0275 GH¢ pour 1 $, après 12,00 GH¢ la veille, contre 10,45 GH¢ fin 2025.",
+   "details": "Le taux publié le 22 décembre, établi sur la clôture interbancaire du lundi 21, ressort à 12,0275 GH¢ pour 1 $ ; l'euro vaut 12,8813 GH¢ et la livre 15,3694 GH¢. La veille, le taux moyen était de 12,00 GH¢. Le 14 décembre, il s'établissait à 11,97 GH¢, soit une dépréciation estimée à 12,7 % depuis janvier par 3News. Le 9 décembre, la Banque du Ghana a dit ne pas prévoir d'intervention sur le marché des changes en décembre, tout en restant prête à agir en cas de forte volatilité.",
    "figures": [
-    "1 $ = 12,00 GH¢ ; 1 € = 12,815 GH¢ (BoG, 21/12)",
+    "1 $ = 12,0275 GH¢ ; 1 € = 12,8813 GH¢ (BoG, 22/12)",
+    "Veille : 12,00 GH¢ pour 1 $",
     "Fin 2025 : 10,45 GH¢ pour 1 $",
     "Dépréciation 2026 estimée : 12,7 % (3News)"
    ],
    "sources": [
     {
-     "label": "Pulse Ghana (21/12/2026)",
-     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-21-2026122108384320788"
+     "label": "Pulse Ghana (22/12/2026)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-22-2026122208555931212"
     },
     {
      "label": "3News (15/12/2026)",
@@ -189,6 +190,34 @@
    ]
   },
   {
+   "id": "gh-fidelity-bank-bourse",
+   "zone": "ghana",
+   "cat": "Bourse",
+   "date": "2026-12-22",
+   "title": "Fidelity Bank Ghana entre à la Bourse d'Accra, le gouverneur appelle d'autres banques à suivre",
+   "summary": "Fidelity Bank Ghana a été cotée le 21 décembre à la Ghana Stock Exchange après une introduction en bourse à 10 GH¢ l'action ; la Banque du Ghana veut d'autres cotations bancaires.",
+   "details": "L'offre, ouverte du 30 novembre au 9 décembre, portait sur 160 millions d'actions à 10 GH¢, soit 1,6 milliard de GH¢, environ 20 % du capital après l'opération, avec un minimum de 500 actions. Lors de la cérémonie de cotation du 21 décembre, le gouverneur Johnson Asiama a invité davantage de banques commerciales à entrer en bourse, dans le cadre d'un projet de la Banque du Ghana visant à élargir l'actionnariat des banques et à approfondir le marché financier local. Il a aussi rappelé que la cotation impose plus de transparence et de rigueur de gouvernance.",
+   "figures": [
+    "160 millions d'actions à 10 GH¢",
+    "Montant de l'offre : 1,6 Md GH¢ (≈ 20 % du capital)",
+    "Cotation : 21 décembre 2026"
+   ],
+   "sources": [
+    {
+     "label": "GhanaWeb (22/12/2026)",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/business/BoG-Governor-calls-for-more-banks-to-join-the-stock-market-2067119"
+    },
+    {
+     "label": "GNA (01/12/2026)",
+     "url": "https://gna.org.gh/2026/12/fidelity-bank-urges-public-to-buy-shares-assures-of-dividendpayments/"
+    },
+    {
+     "label": "Graphic Online (28/11/2026)",
+     "url": "https://www.graphic.com.gh/business/business-news/fidelity-bank-ghana-opens-ipo-offers-160-million-shares-at-ghc10.html"
+    }
+   ]
+  },
+  {
    "id": "af-nigeria-inflation-13-92",
    "zone": "afrique",
    "cat": "Nigeria",
@@ -232,19 +261,28 @@
    ]
   },
   {
-   "id": "af-senegal-dette-110",
+   "id": "af-senegal-fmi-2-1-milliards",
    "zone": "afrique",
    "cat": "Sénégal",
-   "date": "2026-12-18",
-   "title": "Sénégal : une dette publique à 110,1 % du PIB réévalué, discussions avec le FMI en cours",
-   "summary": "La dette atteignait 110,1 % du PIB réévalué fin 2025 ; l'État a déjà versé plus de 4 000 milliards FCFA à ses créanciers à fin septembre 2026.",
-   "details": "Selon les chiffres relayés le 18 décembre, la dette publique sénégalaise représentait 110,1 % du PIB réévalué fin 2025, dont plus de 17 400 milliards FCFA de dette extérieure. À fin septembre 2026, l'État avait payé 4 024,9 milliards FCFA à ses créanciers. Les discussions avec le FMI se poursuivent.",
+   "date": "2026-12-22",
+   "title": "Sénégal : le FMI approuve un programme de 2,1 milliards de dollars sur 36 mois",
+   "summary": "Le conseil d'administration du FMI a validé le 21 décembre une facilité élargie de crédit pour le Sénégal ; un premier versement d'environ 371 millions de dollars est attendu d'ici fin 2026.",
+   "details": "Le programme, une facilité élargie de crédit de 1 537,1 millions de DTS (environ 2,1 milliards de dollars), court sur 36 mois. Un accord avait été trouvé avec les services du FMI le 1er septembre ; le conseil a aussi accordé une dérogation pour les anciennes déclarations erronées de données. Le premier décaissement, environ 227,3 milliards de FCFA, doit arriver avant la fin de l'année, et les autres partenaires prévoient environ 3 milliards de dollars d'appuis budgétaires. Le gouvernement annonce aussi l'extension des bourses de sécurité familiale à plus d'un million de ménages dès 2027. Selon le président Faye, l'épargne, les salaires et les pensions ne sont pas touchés par le traitement de la dette. Fin 2025, la dette publique atteignait 110,1 % du PIB réévalué.",
    "figures": [
-    "Dette publique fin 2025 : 110,1 % du PIB réévalué",
-    "Dette extérieure : > 17 400 Md FCFA",
-    "Paiements aux créanciers à fin sept. 2026 : 4 024,9 Md FCFA"
+    "Programme FMI : 1 537,1 M DTS ≈ 2,1 Md$ sur 36 mois",
+    "1er décaissement : ≈ 371 M$ (≈ 227,3 Md FCFA) d'ici fin 2026",
+    "Appuis des autres partenaires : ≈ 3 Md$",
+    "Dette publique fin 2025 : 110,1 % du PIB réévalué"
    ],
    "sources": [
+    {
+     "label": "Le Jecos (22/12/2026)",
+     "url": "https://www.lejecos.com/Accord-avec-le-Fmi-Le-Senegal-attend-un-decaissement-d-environ-2273-milliards-d-ici-la-fin-de-l-annee_a32081.html"
+    },
+    {
+     "label": "Le Jecos – réaction du président (22/12/2026)",
+     "url": "https://www.lejecos.com/Accord-avec-le-Fmi-Le-president-de-la-Republique-salue-l-aboutissement-d-un-choix-de-verite_a32082.html"
+    },
     {
      "label": "Impact.sn (18/12/2026)",
      "url": "https://www.impact.sn/Les-actualites-du-18-decembre-2026-en-region-ouest-africaine_a60345.html"
@@ -339,6 +377,27 @@
    ]
   },
   {
+   "id": "mo-us-confiance-92",
+   "zone": "monde",
+   "cat": "États-Unis",
+   "date": "2026-12-22",
+   "title": "États-Unis : la confiance des consommateurs chute à 92,2 en décembre",
+   "summary": "L'indice du Conference Board perd 10,2 points en décembre, effaçant presque tout le rebond de novembre, sur fond de taux élevés et d'inflation persistante.",
+   "details": "Publié le 22 décembre, l'indice de confiance tombe à 92,2. La composante des anticipations recule de 9,2 points à 73,8 et celle de la situation actuelle de 11,4 points à 119,9. La part des ménages jugeant les emplois abondants passe de 30,1 % à 26,3 %. L'économiste du Conference Board cite la baisse des actions, la hausse des taux, l'inflation et le ralentissement de l'emploi, en partie compensés par la baisse de l'essence. Côté dépenses, Visa relève des ventes de fêtes en hausse de 5 % depuis le 1er novembre.",
+   "figures": [
+    "Indice de confiance : 92,2 (−10,2 points)",
+    "Anticipations : 73,8 (−9,2 points)",
+    "Inflation américaine en novembre : 3,7 %",
+    "Ventes de fêtes (Visa) : +5 % sur un an"
+   ],
+   "sources": [
+    {
+     "label": "AP via KSAT (22/12/2026)",
+     "url": "https://ksat.com/business/2026/12/22/us-consumer-confidence-slumps-this-month-as-anxiety-over-inflation-job-market-persist"
+    }
+   ]
+  },
+  {
    "id": "co-carburants-france-baisse",
    "zone": "conso",
    "cat": "Carburants",
@@ -377,31 +436,11 @@
      "url": "https://www.adheo.fr/actualites/autres/noel-2026-le-budget-des-francais-rebondit-malgre-une-inquietude-croissante/"
     }
    ]
-  },
-  {
-   "id": "co-noel-usa-1000-milliards",
-   "zone": "conso",
-   "cat": "Fêtes",
-   "date": "2026-10-15",
-   "title": "États-Unis : des ventes de fêtes attendues à 1 013 milliards de dollars",
-   "summary": "La fédération américaine du commerce (NRF) prévoit des ventes de novembre-décembre en hausse de 4,2 %, au-delà de 1 000 milliards de dollars.",
-   "details": "La NRF table sur 1 013 milliards de dollars de ventes pour novembre et décembre 2026, contre 972 milliards en 2025 (+3,1 % alors). Les commerçants prévoient d'embaucher entre 325 000 et 375 000 saisonniers. La dernière semaine avant Noël reste décisive pour de nombreux magasins.",
-   "figures": [
-    "Ventes de fêtes prévues : 1 013 Md $ (+4,2 %)",
-    "2025 : 972 Md $",
-    "Saisonniers : 325 000 à 375 000"
-   ],
-   "sources": [
-    {
-     "label": "NRF (15/10/2026)",
-     "url": "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient"
-    }
-   ]
   }
  ],
  "gold": {
   "asOf": "2026-12-22",
-  "spot": 3597.2,
+  "spot": 3579,
   "prevClose": 3620.03,
   "weekAgo": 3715.01,
   "monthAgo": 3520.57,
@@ -793,16 +832,16 @@
   ],
   "fx": {
    "EUR": 0.93423,
-   "GHS": 12.0,
+   "GHS": 12.0275,
    "XOF": 612.81
   },
-  "fxNote": "BCE, taux de référence du 18/12 : 1 € = 1,0704 $ (Banca d'Italia) · Banque du Ghana, taux moyen publié le 21/12 : 1 $ = 12,00 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA"
+  "fxNote": "BCE, taux de référence du 18/12 : 1 € = 1,0704 $ (Banca d'Italia) · Banque du Ghana, taux moyen publié le 22/12 : 1 $ = 12,0275 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
    "icon": "📉",
    "title": "L'once glisse vers 3 600 $, en route pour sa pire année depuis 2013",
-   "text": "Lundi 21 décembre, l'or a clôturé à 3 620 $ et reculait encore vers 3 597 $ mardi. Il a perdu près de 2 % la semaine dernière et se situe environ 35 % sous son sommet de janvier, proche de 5 600 $. Le métal se dirige vers sa plus mauvaise année depuis 2013.",
+   "text": "Lundi 21 décembre, l'or a clôturé à 3 620 $ et tombait vers 3 579 $ mardi en milieu de journée (heure de New York). Il a perdu près de 2 % la semaine dernière et se situe environ 35 % sous son sommet de janvier, proche de 5 600 $. Le métal se dirige vers sa plus mauvaise année depuis 2013.",
    "src": [
     [
      "MetalCharts",
@@ -811,6 +850,10 @@
     [
      "USAGOLD (21/12)",
      "https://www.usagold.com/daily-precious-metals-market-report-december-21-2026/"
+    ],
+    [
+     "24/7 Wall St.",
+     "https://247wallst.com/investing/2026/12/22/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-4/"
     ]
    ]
   },
@@ -944,12 +987,16 @@
    "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
   ],
   [
-   "Pulse Ghana – taux BoG du 21/12",
-   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-21-2026122108384320788"
-  ],
-  [
    "3News – le cédi en 2026",
    "https://3news.com/immersive/cedi-dollar-2026"
+  ],
+  [
+   "Pulse Ghana – taux BoG du 22/12",
+   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-22-2026122208555931212"
+  ],
+  [
+   "24/7 Wall St. – or le 22/12",
+   "https://247wallst.com/investing/2026/12/22/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-4/"
   ]
  ],
  "coinPremiums": {
