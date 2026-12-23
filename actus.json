@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:58:00",
+ "updatedAt": "2026-12-23T06:46:58",
  "news": [
   {
    "id": "fr-loi-finances-2027-ptz-lmnp",
@@ -58,6 +58,26 @@
     {
      "label": "Selectra (11/12/2026)",
      "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
+    }
+   ]
+  },
+  {
+   "id": "fr-bdf-projections-dec-2026",
+   "zone": "france",
+   "cat": "Conjoncture",
+   "date": "2026-12-18",
+   "title": "Banque de France : croissance de 0,5 % attendue en 2027, inflation à 2,9 %",
+   "summary": "Dans ses projections de décembre, la Banque de France table sur une croissance faible en 2026 (0,2 %) puis 0,5 % en 2027, avec une inflation qui remonterait à 2,9 % l'an prochain.",
+   "details": "La Banque de France a publié le 18 décembre ses projections macroéconomiques. Le PIB progresserait de 0,2 % en moyenne en 2026, puis de 0,5 % en 2027 et de 1,0 % en 2028. L'inflation mesurée par l'indice harmonisé atteindrait 2,5 % en 2026, 2,9 % en 2027, avant de redescendre à 2,1 % en 2028. Le chômage, à 8,2 % au 3e trimestre 2026, culminerait à 8,4 % en 2027 et reviendrait vers 8,0 % en 2029.",
+   "figures": [
+    "PIB : +0,2 % (2026), +0,5 % (2027), +1,0 % (2028)",
+    "Inflation IPCH : 2,5 % (2026), 2,9 % (2027), 2,1 % (2028)",
+    "Chômage : pic à 8,4 % en 2027"
+   ],
+   "sources": [
+    {
+     "label": "Banque de France (18/12/2026)",
+     "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026"
     }
    ]
   },
@@ -171,25 +191,6 @@
    ]
   },
   {
-   "id": "gh-carburants-fin-decembre",
-   "zone": "ghana",
-   "cat": "Prix",
-   "date": "2026-12-17",
-   "title": "Carburants au Ghana : le diesel baisse, l'essence et le GPL remontent pour Noël",
-   "summary": "Pour la seconde quinzaine de décembre, le diesel pourrait baisser jusqu'à 6,42 %, mais la faiblesse du cédi pousse l'essence et le GPL à la hausse.",
-   "details": "La fenêtre de prix de la seconde moitié de décembre montre des ajustements contrastés à la pompe. Le diesel est attendu en baisse, jusqu'à 6,42 %, alors que l'essence et le gaz de pétrole liquéfié devraient légèrement augmenter. Le recul du cédi face au dollar renchérit les produits importés et limite l'effet de la baisse des cours mondiaux.",
-   "figures": [
-    "Diesel : jusqu'à −6,42 %",
-    "Essence et GPL : légère hausse attendue"
-   ],
-   "sources": [
-    {
-     "label": "B&FT (17/12/2026)",
-     "url": "https://thebftonline.com/article/fuel-market-sees-mixed-christmas-price-adjustments-as-cedi-weakens"
-    }
-   ]
-  },
-  {
    "id": "gh-fidelity-bank-bourse",
    "zone": "ghana",
    "cat": "Bourse",
@@ -290,6 +291,26 @@
    ]
   },
   {
+   "id": "mo-us-pce-pib-23-decembre",
+   "zone": "monde",
+   "cat": "États-Unis",
+   "date": "2026-12-23",
+   "title": "États-Unis : inflation PCE et PIB du 3e trimestre publiés ce mercredi avant Noël",
+   "summary": "Les marchés attendent ce 23 décembre l'indice des prix PCE de novembre, suivi de près par la Fed, et la version finale du PIB du 3e trimestre.",
+   "details": "Mercredi concentre l'essentiel des statistiques américaines de la semaine, les marchés fermant tôt jeudi et restant fermés vendredi. Selon le calendrier de Trading Economics, l'inflation PCE de novembre est attendue stable sur un mois, après +0,3 % en octobre, et l'indice sous-jacent à +0,2 %. Le PIB du 3e trimestre devrait être confirmé à 4,3 % en rythme annualisé. Revenus et dépenses des ménages sont attendus en hausse de 0,3 %. Ces chiffres pèsent sur les anticipations de taux de la Fed, donc sur le dollar et l'or.",
+   "figures": [
+    "PCE novembre attendu : 0,0 % sur un mois (oct. : +0,3 %)",
+    "PCE sous-jacent attendu : +0,2 %",
+    "PIB T3 attendu : +4,3 % annualisé"
+   ],
+   "sources": [
+    {
+     "label": "Trading Economics (18/12/2026)",
+     "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    }
+   ]
+  },
+  {
    "id": "mo-bce-hausse-taux-2-75",
    "zone": "monde",
    "cat": "BCE",
@@ -358,25 +379,6 @@
    ]
   },
   {
-   "id": "mo-boj-hausse-1-5",
-   "zone": "monde",
-   "cat": "Banques centrales",
-   "date": "2026-12-18",
-   "title": "Japon : la Banque du Japon relève son taux directeur vers 1,5 %",
-   "summary": "La Banque du Japon a relevé son taux le 18 décembre par 7 voix contre 2, tandis que la Chine a laissé ses taux de référence inchangés.",
-   "details": "La Banque du Japon a porté son taux directeur à environ 1,5 % le 18 décembre, une décision prise par 7 voix contre 2. En Chine, les taux de référence des prêts sont restés à 3 % (1 an) et 3,5 % (5 ans). Avec la Fed et la BCE, plusieurs grandes banques centrales ont donc resserré leur politique en décembre.",
-   "figures": [
-    "Taux BoJ : ~1,5 % (vote 7-2)",
-    "Chine : LPR 1 an 3 %, 5 ans 3,5 %"
-   ],
-   "sources": [
-    {
-     "label": "Rio Times (22/12/2026)",
-     "url": "https://www.riotimesonline.com/global-economy-briefing-december-22-2026/"
-    }
-   ]
-  },
-  {
    "id": "mo-us-confiance-92",
    "zone": "monde",
    "cat": "États-Unis",
@@ -439,12 +441,12 @@
   }
  ],
  "gold": {
-  "asOf": "2026-12-22",
-  "spot": 3579,
-  "prevClose": 3620.03,
-  "weekAgo": 3715.01,
-  "monthAgo": 3520.57,
-  "yearAgo": 4433.7,
+  "asOf": "2026-12-23",
+  "spot": 3594.3,
+  "prevClose": 3596.25,
+  "weekAgo": 3645.39,
+  "monthAgo": 3643.42,
+  "yearAgo": 4491.6,
   "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
@@ -824,6 +826,10 @@
    [
     "2026-12-21",
     3620.03
+   ],
+   [
+    "2026-12-22",
+    3596.25
    ]
   ],
   "dailySource": [
@@ -840,16 +846,16 @@
  "goldDrivers": [
   {
    "icon": "📉",
-   "title": "L'once glisse vers 3 600 $, en route pour sa pire année depuis 2013",
-   "text": "Lundi 21 décembre, l'or a clôturé à 3 620 $ et tombait vers 3 579 $ mardi en milieu de journée (heure de New York). Il a perdu près de 2 % la semaine dernière et se situe environ 35 % sous son sommet de janvier, proche de 5 600 $. Le métal se dirige vers sa plus mauvaise année depuis 2013.",
+   "title": "L'once stagne vers 3 595 $, en route pour sa pire année depuis 2013",
+   "text": "Mardi 22 décembre, l'or a clôturé à 3 596 $ (MetalCharts), après 3 620 $ la veille ; mercredi matin il s'échangeait vers 3 594 $. Il a perdu près de 2 % la semaine dernière et se situe environ 35 % sous son sommet de janvier, proche de 5 600 $. Le métal se dirige vers sa plus mauvaise année depuis 2013.",
    "src": [
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "USAGOLD (21/12)",
-     "https://www.usagold.com/daily-precious-metals-market-report-december-21-2026/"
+     "USAGOLD",
+     "https://usagold.com/daily-gold-price-history"
     ],
     [
      "24/7 Wall St.",
@@ -959,8 +965,8 @@
    "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
-   "USAGOLD – marché du 21/12",
-   "https://www.usagold.com/daily-precious-metals-market-report-december-21-2026/"
+   "USAGOLD – cours et marché du 22/12",
+   "https://usagold.com/daily-gold-price-history"
   ],
   [
    "Rio Times – marchés du 22/12",
