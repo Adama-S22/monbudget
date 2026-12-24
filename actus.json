@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T18:53:00",
+ "updatedAt": "2026-12-24T06:53:21",
  "news": [
   {
    "id": "fr-credit-immo-3-80",
@@ -62,22 +62,27 @@
    ]
   },
   {
-   "id": "fr-livret-a-fevrier-2027",
+   "id": "fr-insee-morosite-2027",
    "zone": "france",
-   "cat": "Épargne",
-   "date": "2026-12-11",
-   "title": "Livret A : la formule pointe vers 2,5 % ou 2,6 % au 1er février 2027",
-   "summary": "Avec une inflation confirmée à 2,8 % en novembre, la formule de calcul donnerait 2,5 % ou 2,6 % pour le Livret A, contre 1,7 % aujourd'hui.",
-   "details": "L'Insee a confirmé le 11 décembre une inflation de 2,8 % sur un an en novembre, après 3,4 % en octobre. La formule du Livret A et du LDDS fait la moyenne de l'inflation hors tabac et du taux €STR sur six mois. Elle donnerait 2,5 % ou 2,6 %, et 3,0 % ou 3,1 % pour le LEP (2,5 % aujourd'hui). Ce ne sont que des projections : la Banque de France fera sa proposition vers la mi-janvier et le ministre de l'Économie peut retenir un autre taux.",
+   "cat": "Conjoncture",
+   "date": "2026-12-16",
+   "title": "Insee : croissance ramenée à 0,2 % en 2026, chômage attendu à 8,5 % mi-2027",
+   "summary": "Dans sa note de conjoncture de décembre, l'Insee abaisse sa prévision de croissance pour 2026 et ne voit qu'une progression très lente de l'activité au premier semestre 2027.",
+   "details": "Après un recul de 0,2 % du PIB au 3e trimestre, l'Insee table sur un rebond de 0,3 % en fin d'année, puis sur environ 0,1 % par trimestre début 2027. L'inflation resterait proche de 3 % jusqu'en février avant de refluer vers 2,5 % en juin 2027 ; elle avait culminé à 3,4 % en octobre. L'institut prévient que la hausse de l'énergie pourrait se diffuser aux prix alimentaires et industriels. Côté emploi, environ 120 000 postes salariés privés seraient perdus en un an, et le chômage grimperait à 8,5 % d'ici juin 2027.",
    "figures": [
-    "Livret A : 1,7 % aujourd'hui → 2,5–2,6 % selon la formule",
-    "LEP : 2,5 % → 3,0–3,1 % selon la formule",
-    "Inflation de novembre : 2,8 % sur un an"
+    "Croissance 2026 : 0,2 %",
+    "Inflation : ~3 % jusqu'en février 2027, 2,5 % en juin",
+    "Chômage : 8,5 % attendu en juin 2027",
+    "Climat des affaires de décembre : 95,1 (moyenne 100)"
    ],
    "sources": [
     {
-     "label": "Selectra (11/12/2026)",
-     "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
+     "label": "Zonebourse / AFP (16/12/2026)",
+     "url": "https://www.zonebourse.com/actualite-bourse/france-l-insee-plus-pessimiste-pour-la-croissance-en-2026-ce7850dcdb81f626"
+    },
+    {
+     "label": "XTB (18/12/2026)",
+     "url": "https://www.xtb.com/fr/analyses-marches/climat-des-affaires-france-decembre-2026"
     }
    ]
   },
@@ -111,25 +116,23 @@
    ]
   },
   {
-   "id": "gh-noel-sans-credit",
+   "id": "gh-tbill-objectif-baisse",
    "zone": "ghana",
-   "cat": "Budget des ménages",
+   "cat": "Trésor",
    "date": "2026-12-23",
-   "title": "Fêtes : un économiste conseille aux Ghanéens de ne pas s'endetter pour Noël",
-   "summary": "L'économiste Samuel Worlanyo Mensah invite les ménages à dépenser selon leurs moyens et à éviter d'emprunter pour les fêtes, alors que l'inflation est retombée à 5,4 % en novembre.",
-   "details": "Interrogé par l'agence GNA, l'économiste juge particulièrement imprudent de contracter un prêt pour célébrer Noël. Il recommande de donner la priorité aux dépenses essentielles, d'éviter les achats impulsifs et les cadeaux coûteux, et d'adapter dons et aides à ses capacités financières. Il demande aussi aux administrations d'organiser des fêtes peu coûteuses. Citi Newsroom rappelle de son côté qu'une inflation plus faible signifie que les prix montent moins vite, pas qu'ils baissent : les ménages ressentent encore le coût de la vie, malgré une croissance de 6,9 % au 3e trimestre.",
+   "title": "Bons du Trésor : l'État réduit son objectif à 4,19 milliards de GH¢ après une adjudication ratée",
+   "summary": "Après une adjudication du 18 décembre restée nettement sous l'objectif, le Trésor ghanéen vise moins haut pour la prochaine, ce qui pourrait soulager la pression de financement avant les fêtes.",
+   "details": "Le 18 décembre, l'État visait 5,41 milliards de cédis mais n'a reçu que 3,93 milliards d'offres et n'en a retenu que 2,58 milliards, soit moins de la moitié de l'objectif. Les investisseurs demandaient jusqu'à 11,55 % sur le bon à 364 jours, mais le Trésor n'a accepté qu'un taux maximal de 10,25 %. Les bons ont aussi souffert de la concurrence de deux réouvertures d'obligations à 4 et 7 ans, qui ont attiré près de 7,97 milliards d'offres avec des rendements de 14 à 15 %. La Banque du Ghana avait abaissé son taux directeur de 14 % à 11 % en novembre.",
    "figures": [
-    "Inflation au Ghana : 5,4 % en novembre 2026",
-    "Croissance du PIB : 6,9 % au 3e trimestre 2026"
+    "Nouvel objectif : GH¢4,186 Md (−22,6 %)",
+    "18/12 : GH¢2,576 Md retenus sur GH¢5,406 Md visés",
+    "Bon à 364 jours : 10,25 % max accepté",
+    "Taux directeur BoG : 11 %"
    ],
    "sources": [
     {
-     "label": "GhanaWeb / GNA (23/12/2026)",
-     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Economist-cautions-Ghanaians-against-borrowing-to-celebrate-Christmas-2067207"
-    },
-    {
-     "label": "Citi Newsroom (21/12/2026)",
-     "url": "https://www.citinewsroom.com/2026/12/did-the-2026-economic-gains-translate-into-better-business-and-household-fortunes/"
+     "label": "GhanaWeb (23/12/2026)",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Lower-Treasury-bill-target-may-ease-funding-pressure-ahead-of-Yuletide-2067260"
     }
    ]
   },
@@ -162,6 +165,26 @@
    ]
   },
   {
+   "id": "gh-cocobod-benefice-8md",
+   "zone": "ghana",
+   "cat": "Cacao",
+   "date": "2026-12-22",
+   "title": "COCOBOD affiche 8 milliards de GH¢ de bénéfice dans ses comptes déposés à la Bourse",
+   "summary": "L'office ghanéen du cacao a publié via la Bourse d'Accra des comptes 2024/25 bénéficiaires, après une lourde perte l'année précédente.",
+   "details": "Sur l'exercice clos le 30 septembre 2025, COCOBOD dégage un bénéfice net de 8,02 milliards de cédis, contre une perte de 6,83 milliards un an plus tôt. Son chiffre d'affaires a plus que triplé, à 48,54 milliards, dont 35,51 milliards à l'export. Sa dette a reculé à 14,63 milliards et ses fonds propres redeviennent positifs. Ce bénéfice dépasse d'environ 2,9 milliards le chiffre de 5,11 milliards publié auparavant par l'autorité de gouvernance des entreprises publiques, qui reposait sur des comptes de gestion.",
+   "figures": [
+    "Bénéfice net 2024/25 : GH¢8,02 Md (perte de 6,83 Md avant)",
+    "Chiffre d'affaires : GH¢48,54 Md",
+    "Emprunts : GH¢14,63 Md (17,22 Md avant)"
+   ],
+   "sources": [
+    {
+     "label": "Ghanamma (22/12/2026)",
+     "url": "https://www.ghanamma.com/2026/12/22/cocobod-profit-hits-gh%c2%a28bn-in-accounts-filed-with-gse/"
+    }
+   ]
+  },
+  {
    "id": "gh-goldbod-prix-fetes",
    "zone": "ghana",
    "cat": "Or",
@@ -178,46 +201,6 @@
     {
      "label": "Citi Newsroom (22/12/2026)",
      "url": "https://www.citinewsroom.com/2026/12/goldbod-adjusts-gold-pricing-schedule-for-christmas-new-year-holidays/"
-    }
-   ]
-  },
-  {
-   "id": "gh-cyberattaque-banques",
-   "zone": "ghana",
-   "cat": "Banques",
-   "date": "2026-12-21",
-   "title": "Cyberattaque contre les banques : le gouverneur revient sur un « week-end difficile »",
-   "summary": "L'attaque du 28 novembre avait perturbé applications bancaires et paiements numériques ; la Banque du Ghana assure que la stabilité n'a pas été remise en cause.",
-   "details": "Le gouverneur Johnson Asiama a évoqué le 21 décembre la cyberattaque qui a frappé le secteur bancaire ghanéen le 28 novembre. Des clients de plusieurs établissements n'ont pas pu accéder à certains services ; la Banque du Ghana avait temporairement restreint des opérations numériques et demandé aux banques de renforcer leur sécurité. Il s'exprimait lors de l'entrée en bourse de Fidelity Bank Ghana (code FBG), qui porte sur 786,2 millions d'actions valorisées 7,86 milliards GH¢. Aucun bilan chiffré de l'attaque n'a été publié.",
-   "figures": [
-    "Date de l'attaque : 28 novembre 2026",
-    "Fidelity Bank Ghana en bourse : 786,2 millions d'actions",
-    "Valeur des actions cotées : 7,86 Md GH¢"
-   ],
-   "sources": [
-    {
-     "label": "GhanaWeb (21/12/2026)",
-     "url": "https://www.ghanaweb.com/GhanaHomePage/business/It-was-a-difficult-weekend-BoG-Governor-recalls-banking-sector-cyberattack-2067014"
-    }
-   ]
-  },
-  {
-   "id": "gh-tresor-obligations-rouvertes",
-   "zone": "ghana",
-   "cat": "Dette publique",
-   "date": "2026-12-19",
-   "title": "Trésor : l'État rouvre ses obligations 2030 et 2033 après des adjudications décevantes",
-   "summary": "Depuis le 13 novembre, l'État n'a levé qu'environ 20,85 milliards GH¢ sur 31,65 milliards visés en bons du Trésor ; il rouvre deux obligations avant la fin d'année.",
-   "details": "La Banque du Ghana a rouvert les obligations échéance septembre 2030 et mars 2033, avec règlement le 21 décembre. Sur cinq adjudications de bons du Trésor depuis le 13 novembre, le manque à lever atteint environ 10,8 milliards GH¢. Le bon à 364 jours est remonté à 9,87 %, tandis que celui à 91 jours (4,76 %) rapporte moins que l'inflation de 5,4 %. La souscription minimale aux obligations est de 50 000 GH¢.",
-   "figures": [
-    "Bons du Trésor : ~20,85 Md GH¢ levés sur ~31,65 Md visés",
-    "Bon à 364 jours : 9,87 % (contre 9,42 %)",
-    "Bon à 91 jours : 4,76 %, sous l'inflation (5,4 %)"
-   ],
-   "sources": [
-    {
-     "label": "GhanaWeb (19/12/2026)",
-     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Gov-t-reopens-2030-2033-bonds-to-raise-funds-before-year-end-2066731"
     }
    ]
   },
@@ -367,23 +350,26 @@
    ]
   },
   {
-   "id": "mo-us-confiance-92",
+   "id": "us-pib-t3-4-3",
    "zone": "monde",
    "cat": "États-Unis",
-   "date": "2026-12-22",
-   "title": "États-Unis : la confiance des consommateurs chute à 92,2 en décembre",
-   "summary": "L'indice du Conference Board perd 10,2 points en décembre, effaçant presque tout le rebond de novembre, sur fond de taux élevés et d'inflation persistante.",
-   "details": "Publié le 22 décembre, l'indice de confiance tombe à 92,2. La composante des anticipations recule de 9,2 points à 73,8 et celle de la situation actuelle de 11,4 points à 119,9. La part des ménages jugeant les emplois abondants passe de 30,1 % à 26,3 %. L'économiste du Conference Board cite la baisse des actions, la hausse des taux, l'inflation et le ralentissement de l'emploi, en partie compensés par la baisse de l'essence. Côté dépenses, Visa relève des ventes de fêtes en hausse de 5 % depuis le 1er novembre.",
+   "date": "2026-12-23",
+   "title": "États-Unis : la croissance du 3e trimestre confirmée à 4,3 %, plus fort rythme depuis 2023",
+   "summary": "La troisième estimation du PIB américain confirme une croissance annualisée de 4,3 % au 3e trimestre, portée par la consommation des ménages.",
+   "details": "Le Bureau of Economic Analysis n'a pas révisé la croissance du 3e trimestre, après 2,2 % au trimestre précédent. Les dépenses des ménages ont progressé de 3,9 % en rythme annuel et ont apporté 2,6 points à la croissance. Les prix PCE ont été revus légèrement en hausse, à 2,2 % (2,6 % hors énergie et alimentation) en rythme annualisé sur le trimestre. Cette économie solide, ajoutée à une inflation tenace, renforce les anticipations d'une nouvelle hausse des taux de la Fed.",
    "figures": [
-    "Indice de confiance : 92,2 (−10,2 points)",
-    "Anticipations : 73,8 (−9,2 points)",
-    "Inflation américaine en novembre : 3,7 %",
-    "Ventes de fêtes (Visa) : +5 % sur un an"
+    "PIB T3 : +4,3 % en rythme annuel",
+    "Consommation : +3,9 %",
+    "PCE sous-jacent T3 : 2,6 % annualisé"
    ],
    "sources": [
     {
-     "label": "AP via KSAT (22/12/2026)",
-     "url": "https://ksat.com/business/2026/12/22/us-consumer-confidence-slumps-this-month-as-anxiety-over-inflation-job-market-persist"
+     "label": "StockAnalysis (23/12/2026)",
+     "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
+    },
+    {
+     "label": "Mitrade (24/12/2026)",
+     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
     }
    ]
   },
@@ -408,6 +394,26 @@
     {
      "label": "Vianova (21/12/2026)",
      "url": "https://vianova-groupe.fr/conseil-investissement-immobilier/actualite-vianova/lactualite-immobiliere-et-economique-de-la-semaine-du-21-decembre-2026-loi-de-finances-adoptee-bce-en-hausse-credits-autour-de-380"
+    }
+   ]
+  },
+  {
+   "id": "fr-soldes-hiver-2027",
+   "zone": "conso",
+   "cat": "Soldes",
+   "date": "2026-12-22",
+   "title": "Soldes d'hiver 2027 : départ le 6 janvier, pour cinq semaines au lieu de quatre",
+   "summary": "Les soldes d'hiver commenceront le mercredi 6 janvier 2027 à 8 h dans la plupart des départements et dureront exceptionnellement cinq semaines.",
+   "details": "La période s'étendra du 6 janvier au 9 février 2027 inclus. La semaine supplémentaire a été demandée par le Premier ministre pour aider les commerçants touchés par les troubles sociaux de l'automne ; l'arrêté était encore en cours de signature. Quatre départements de l'Est (Meurthe-et-Moselle, Meuse, Moselle, Vosges) et la Guadeloupe démarrent dès le 2 janvier. Les territoires ultramarins comme La Réunion ou Saint-Martin ont leurs propres dates.",
+   "figures": [
+    "Début : 6 janvier 2027 à 8 h",
+    "Fin : 9 février 2027",
+    "Est et Guadeloupe : dès le 2 janvier"
+   ],
+   "sources": [
+    {
+     "label": "MoneyVox (22/12/2026)",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111839/carte-soldes-hiver-2027-top-depart-le-2-janvier-ou-le-6-janvier-voici-les-dates-pour-votre-departement"
     }
    ]
   },
@@ -450,35 +456,15 @@
      "url": "https://presseagence.fr/paris-consommation-noel-2026-place-sous-le-signe-des-arbitrages-budgetaires/"
     }
    ]
-  },
-  {
-   "id": "co-noel-budget-581",
-   "zone": "conso",
-   "cat": "Noël",
-   "date": "2026-11-20",
-   "title": "Noël 2026 : 581 € de budget moyen en France, mais 62 % des Français inquiets",
-   "summary": "Selon le baromètre Cofidis-CSA, le budget de Noël rebondit de 90 €, tandis que l'inquiétude liée aux prix grimpe nettement.",
-   "details": "Le budget moyen atteint 581 € (contre 491 € en 2025), dont 340 € de cadeaux et 132 € de repas. 62 % des sondés craignent que le contexte économique pèse sur leurs fêtes (48 % en 2025), notamment à cause des prix alimentaires et des carburants. Un tiers prévoit de dépenser moins et le nombre moyen de cadeaux recule à 7. 28 % utilisent ou envisagent d'utiliser l'IA pour leurs achats de fêtes.",
-   "figures": [
-    "Budget moyen : 581 € (+90 € sur un an)",
-    "Cadeaux : 340 € ; repas : 132 €",
-    "Inquiets pour leurs fêtes : 62 % (48 % en 2025)"
-   ],
-   "sources": [
-    {
-     "label": "Adheo (20/11/2026)",
-     "url": "https://www.adheo.fr/actualites/autres/noel-2026-le-budget-des-francais-rebondit-malgre-une-inquietude-croissante/"
-    }
-   ]
   }
  ],
  "gold": {
-  "asOf": "2026-12-23",
-  "spot": 3583.39,
-  "prevClose": 3596.25,
-  "weekAgo": 3645.39,
-  "monthAgo": 3643.42,
-  "yearAgo": 4491.6,
+  "asOf": "2026-12-24",
+  "spot": 3638.14,
+  "prevClose": 3610.49,
+  "weekAgo": 3713.48,
+  "monthAgo": 3556.26,
+  "yearAgo": 4479.53,
   "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
@@ -862,6 +848,10 @@
    [
     "2026-12-22",
     3596.25
+   ],
+   [
+    "2026-12-23",
+    3610.49
    ]
   ],
   "dailySource": [
@@ -869,29 +859,25 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   "fx": {
-   "EUR": 0.93545,
-   "GHS": 11.95,
-   "XOF": 613.62
+   "EUR": 0.9365,
+   "GHS": 11.96,
+   "XOF": 614.31
   },
-  "fxNote": "BCE, taux de référence du 22/12 : 1 € = 1,0690 $ · Banque du Ghana, taux moyen publié le 23/12 : 1 $ = 11,95 GH¢ (Pulse Ghana) · 1 € = 655,957 F CFA"
+  "fxNote": "BCE, taux de référence du 23/12 : 1 € = 1,0678 $ · Banque du Ghana, interbancaire du 23/12 : 1 $ = 11,96 GH¢ (Modern Ghana ; Pulse : 11,95) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
-   "icon": "📉",
-   "title": "L'once glisse vers 3 583 $ après l'inflation américaine",
-   "text": "Mardi 22 décembre, l'or a clôturé à 3 596 $ (MetalCharts). Mercredi, il a oscillé autour de 3 600 $ avant de reculer de 0,4 %, vers 3 583 $ en fin de journée, après la publication de l'inflation PCE. Il reste environ 35 % sous son record de janvier, proche de 5 600 $, et se dirige vers sa plus mauvaise année depuis 2013.",
+   "icon": "📈",
+   "title": "L'once remonte vers 3 638 $ à la veille de Noël",
+   "text": "Mercredi 23 décembre, l'or a clôturé à 3 610 $ (MetalCharts), en hausse après un passage sous 3 600 $. Jeudi matin, il s'échangeait vers 3 638 $. Des chiffres américains mitigés (commandes de biens durables −1,6 %, ventes de logements neufs −11 %) ont ravivé les achats, dans un marché peu actif avant Noël. L'once reste environ 35 % sous son record de janvier.",
    "src": [
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "TLDR Daily News (23/12)",
-     "https://tldrdailynews.com/news/business/markets/gold-slides-to-dollar3583-as-us-inflation-data-fuels-fed-hike-bets-rb4kgvnd4o"
-    ],
-    [
-     "USAGOLD (23/12)",
-     "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
+     "Mitrade (24/12)",
+     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
     ]
    ]
   },
@@ -997,24 +983,24 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   [
-   "Pulse Ghana (23/12)",
-   "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-23-2026-2026122309263045160"
+   "Modern Ghana – cédi du 23/12",
+   "https://www.modernghana.com/news/1556179/december-23-cedi-trades-at-gh1265-on-forex-mark.html"
   ],
   [
-   "BCE – taux EUR/USD",
-   "https://www.ecb.europa.eu/stats/policy%5Fand%5Fexchange%5Frates/euro%5Freference%5Fexchange%5Frates/html/eurofxref-graph-usd.en.html"
+   "Global Macro Expert – taux BCE de décembre",
+   "https://globalmacro.expert/fx/ecb/2026-12/"
   ],
   [
-   "TLDR Daily News (23/12)",
-   "https://tldrdailynews.com/news/business/markets/gold-slides-to-dollar3583-as-us-inflation-data-fuels-fed-hike-bets-rb4kgvnd4o"
+   "Mitrade – or du 24/12",
+   "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
   ],
   [
    "MetalCharts – clôtures 2025",
    "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
-   "USAGOLD – cours et marché du 22/12",
-   "https://usagold.com/daily-gold-price-history"
+   "Pricegold.net – or du 24/12/2025",
+   "https://pricegold.net/2025/december/24/"
   ],
   [
    "Rio Times – marchés du 22/12",
