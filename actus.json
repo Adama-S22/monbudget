@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T06:53:21",
+ "updatedAt": "2026-12-24T18:48:10",
  "news": [
   {
    "id": "fr-credit-immo-3-80",
@@ -62,56 +62,52 @@
    ]
   },
   {
-   "id": "fr-insee-morosite-2027",
+   "id": "fr-pmi-flash-decembre-46",
    "zone": "france",
    "cat": "Conjoncture",
    "date": "2026-12-16",
-   "title": "Insee : croissance ramenée à 0,2 % en 2026, chômage attendu à 8,5 % mi-2027",
-   "summary": "Dans sa note de conjoncture de décembre, l'Insee abaisse sa prévision de croissance pour 2026 et ne voit qu'une progression très lente de l'activité au premier semestre 2027.",
-   "details": "Après un recul de 0,2 % du PIB au 3e trimestre, l'Insee table sur un rebond de 0,3 % en fin d'année, puis sur environ 0,1 % par trimestre début 2027. L'inflation resterait proche de 3 % jusqu'en février avant de refluer vers 2,5 % en juin 2027 ; elle avait culminé à 3,4 % en octobre. L'institut prévient que la hausse de l'énergie pourrait se diffuser aux prix alimentaires et industriels. Côté emploi, environ 120 000 postes salariés privés seraient perdus en un an, et le chômage grimperait à 8,5 % d'ici juin 2027.",
+   "title": "PMI flash : l'activité du privé recule plus vite en France en décembre",
+   "summary": "L'indice PMI composite tombe à 46,0 en décembre, plus bas depuis sept mois, plombé par les services ; l'industrie résiste un peu mieux mais reste en contraction.",
+   "details": "Selon les estimations préliminaires de S&P Global, l'indice des services chute à 45,9, bien en dessous des 48,0 attendus et des 47,7 de novembre. L'industrie remonte à 48,7, au-dessus des prévisions, mais reste sous le seuil de 50 qui sépare croissance et contraction. Les nouvelles commandes reculent pour le 13e mois d'affilée, même si la baisse ralentit, et l'emploi continue de diminuer. Les prix de vente restent plus fermes dans les services que dans l'industrie.",
    "figures": [
-    "Croissance 2026 : 0,2 %",
-    "Inflation : ~3 % jusqu'en février 2027, 2,5 % en juin",
-    "Chômage : 8,5 % attendu en juin 2027",
-    "Climat des affaires de décembre : 95,1 (moyenne 100)"
+    "PMI composite : 46,0 (attendu 47,7 ; nov. 47,1)",
+    "Services : 45,9 (attendu 48,0)",
+    "Industrie : 48,7 (nov. 47,6)",
+    "Nouvelles commandes en baisse depuis 13 mois"
    ],
    "sources": [
     {
-     "label": "Zonebourse / AFP (16/12/2026)",
-     "url": "https://www.zonebourse.com/actualite-bourse/france-l-insee-plus-pessimiste-pour-la-croissance-en-2026-ce7850dcdb81f626"
-    },
-    {
-     "label": "XTB (18/12/2026)",
-     "url": "https://www.xtb.com/fr/analyses-marches/climat-des-affaires-france-decembre-2026"
+     "label": "investingLive (16/12/2026)",
+     "url": "https://investinglive.com/news/france-december-flash-services-pmi-45-9-vs-48-0-expected/"
     }
    ]
   },
   {
-   "id": "gh-cedi-11-95-dollar",
+   "id": "gh-cedi-12-035-noel",
    "zone": "ghana",
    "cat": "Cédi",
-   "date": "2026-12-23",
-   "title": "Cédi : le dollar redescend à 11,95 GH¢ au taux moyen de la Banque du Ghana",
-   "summary": "Le taux moyen de la Banque du Ghana publié le 23 décembre s'établit à 11,95 GH¢ pour 1 $, contre 12,03 GH¢ la veille : le cédi regagne un peu de terrain avant Noël.",
-   "details": "Selon la grille de la Banque du Ghana reprise par Pulse Ghana, le dollar s'achète 11,944 GH¢ et se vend 11,956 GH¢ sur le marché interbancaire ce mercredi, soit un taux moyen de 11,95 GH¢. L'euro se négocie autour de 12,80 GH¢ et la livre vers 15,30 GH¢. Dans les bureaux de change, l'écart reste net : le dollar y est vendu 12,65 GH¢, selon Modern Ghana. La semaine du 14 au 21 décembre, le taux de vente de la Banque du Ghana était passé de 11,84 à 12,00 GH¢, d'après l'agence GNA.",
+   "date": "2026-12-24",
+   "title": "Cédi : le dollar remonte à 12,035 GH¢ au taux moyen de la Banque du Ghana à la veille de Noël",
+   "summary": "Le taux moyen interbancaire de la Banque du Ghana s'établit à 12,035 GH¢ pour 1 $, contre 11,95 GH¢ la veille ; en banque, le dollar se vend entre 12,10 et 12,50 GH¢.",
+   "details": "La Banque du Ghana achète le dollar à 12,029 GH¢ et le vend à 12,041 GH¢, soit un taux moyen de 12,035 GH¢. L'euro ressort à 12,85 GH¢ et la livre à 15,35 GH¢. Les banques commerciales affichent des prix plus élevés : 12,10 GH¢ chez Societe Generale, 12,30 GH¢ chez Stanbic et 12,50 GH¢ chez CalBank. Sur l'ensemble de 2026, le cédi a perdu environ 12,7 % face au dollar selon le calcul de 3News à la mi-décembre, après une forte hausse en 2025.",
    "figures": [
-    "1 $ = 11,95 GH¢ (taux moyen BoG, 23/12)",
-    "1 € ≈ 12,80 GH¢ ; 1 £ ≈ 15,30 GH¢ (BoG)",
-    "Bureaux de change : 12,65 GH¢ à la vente pour 1 $",
-    "Veille : 12,03 GH¢ pour 1 $"
+    "1 $ = 12,035 GH¢ (taux moyen BoG)",
+    "1 € = 12,85 GH¢ ; 1 £ = 15,35 GH¢",
+    "Banques : 12,10 à 12,50 GH¢ à la vente pour 1 $",
+    "Cédi 2026 : environ −12,7 % face au dollar (3News, 15/12)"
    ],
    "sources": [
     {
-     "label": "Pulse Ghana (23/12/2026)",
-     "url": "https://www.pulse.com.gh/story/ghana-cedi-to-dollar-rate-bog-december-23-2026-2026122309263045160"
+     "label": "Pulse Ghana (24/12/2026)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
     },
     {
-     "label": "Modern Ghana (23/12/2026)",
-     "url": "https://www.modernghana.com/news/1556179/december-23-cedi-trades-at-gh1265-on-forex-mark.html"
+     "label": "3News (24/12/2026)",
+     "url": "https://3news.com/business/finance/dollar-rate-today-24-december-2026"
     },
     {
-     "label": "GNA (21/12/2026)",
-     "url": "https://gna.org.gh/2026/12/cedi-weakens-against-dollar-steady-against-pound-euro/"
+     "label": "3News (15/12/2026)",
+     "url": "https://3news.com/immersive/cedi-dollar-2026"
     }
    ]
   },
@@ -297,6 +293,34 @@
    ]
   },
   {
+   "id": "mo-treve-usa-chine-juillet-2027",
+   "zone": "monde",
+   "cat": "Commerce",
+   "date": "2026-12-24",
+   "title": "États-Unis–Chine : la trêve commerciale prolongée de six mois, jusqu'au 10 juillet 2027",
+   "summary": "Washington et Pékin prolongent leur trêve commerciale de six mois, ce qui a soutenu les marchés et pesé un peu sur le dollar à la veille de Noël.",
+   "details": "Pékin avait confirmé le 17 décembre une nouvelle prolongation de l'accord conclu lors des discussions de Kuala Lumpur, après une rencontre des deux dirigeants à Miami. Washington a ensuite annoncé que la trêve était reconduite pour six mois, jusqu'au 10 juillet 2027. Les différends sur les puces et les terres rares ne sont pas réglés, selon le SCMP. L'annonce a fait reculer le dollar face au yuan et a soutenu l'or et l'argent jeudi.",
+   "figures": [
+    "Nouvelle échéance : 10 juillet 2027",
+    "Prolongation : 6 mois",
+    "Indice dollar : vers 106,30 (24/12)"
+   ],
+   "sources": [
+    {
+     "label": "Kitco (24/12/2026)",
+     "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+    },
+    {
+     "label": "BullionVault (24/12/2026)",
+     "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261"
+    },
+    {
+     "label": "SCMP (17/12/2026)",
+     "url": "https://scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
+    }
+   ]
+  },
+  {
    "id": "mo-us-pce-novembre-3-4",
    "zone": "monde",
    "cat": "États-Unis",
@@ -350,30 +374,6 @@
    ]
   },
   {
-   "id": "us-pib-t3-4-3",
-   "zone": "monde",
-   "cat": "États-Unis",
-   "date": "2026-12-23",
-   "title": "États-Unis : la croissance du 3e trimestre confirmée à 4,3 %, plus fort rythme depuis 2023",
-   "summary": "La troisième estimation du PIB américain confirme une croissance annualisée de 4,3 % au 3e trimestre, portée par la consommation des ménages.",
-   "details": "Le Bureau of Economic Analysis n'a pas révisé la croissance du 3e trimestre, après 2,2 % au trimestre précédent. Les dépenses des ménages ont progressé de 3,9 % en rythme annuel et ont apporté 2,6 points à la croissance. Les prix PCE ont été revus légèrement en hausse, à 2,2 % (2,6 % hors énergie et alimentation) en rythme annualisé sur le trimestre. Cette économie solide, ajoutée à une inflation tenace, renforce les anticipations d'une nouvelle hausse des taux de la Fed.",
-   "figures": [
-    "PIB T3 : +4,3 % en rythme annuel",
-    "Consommation : +3,9 %",
-    "PCE sous-jacent T3 : 2,6 % annualisé"
-   ],
-   "sources": [
-    {
-     "label": "StockAnalysis (23/12/2026)",
-     "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
-    },
-    {
-     "label": "Mitrade (24/12/2026)",
-     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
-    }
-   ]
-  },
-  {
    "id": "mo-bce-hausse-taux-2-75",
    "zone": "monde",
    "cat": "BCE",
@@ -418,6 +418,30 @@
    ]
   },
   {
+   "id": "co-usa-fetes-mastercard-5-7",
+   "zone": "conso",
+   "cat": "Fêtes",
+   "date": "2026-12-22",
+   "title": "États-Unis : ventes des fêtes en hausse de 5,7 %, tirées par l'électronique et le commerce en ligne",
+   "summary": "Selon Mastercard SpendingPulse, les ventes au détail américaines (hors auto et carburant) ont progressé de 5,7 % sur un an du 1er novembre au 20 décembre.",
+   "details": "Les achats en ligne bondissent de 13,7 %, contre 2,9 % en magasin. L'électronique et les logiciels sont la catégorie la plus dynamique, avec +18,4 %. Les restaurants progressent de 6 %, l'habillement de 3 % et la bijouterie de 1 %. Ces chiffres ne sont pas corrigés de l'inflation. Novembre a été particulièrement fort (+6,6 %), aidé par un Cyber Monday tombé ce mois-ci.",
+   "figures": [
+    "Ventes des fêtes : +5,7 % sur un an (hors auto et carburant)",
+    "En ligne : +13,7 % ; en magasin : +2,9 %",
+    "Électronique et logiciels : +18,4 %"
+   ],
+   "sources": [
+    {
+     "label": "Business Wire / Mastercard (22/12/2026)",
+     "url": "https://www.businesswire.com/news/home/20261222042301/en/Mastercard-SpendingPulse-U.S.-Holiday-Retail-Sales-Rise-5.7-Fueled-by-Strong-Tech-Spending"
+    },
+    {
+     "label": "investingLive (22/12/2026)",
+     "url": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/"
+    }
+   ]
+  },
+  {
    "id": "co-carburants-france-baisse",
    "zone": "conso",
    "cat": "Carburants",
@@ -436,31 +460,11 @@
      "url": "https://media.roole.fr/quotidien/au-volant/prix-des-carburants-voici-les-tarifs-en-france-ce-dimanche-20-decembre-2026"
     }
    ]
-  },
-  {
-   "id": "co-noel-arbitrages-vistaprint",
-   "zone": "conso",
-   "cat": "Fêtes",
-   "date": "2026-12-08",
-   "title": "Noël 2026 : un Français sur trois réduit son budget cadeaux",
-   "summary": "Selon une enquête VistaPrint/Pollfish, 32,8 % des Français réduisent leur budget cadeaux cette année et le budget est la première source de stress des fêtes.",
-   "details": "L'étude, menée en novembre auprès de 1 000 Français de 18 à 64 ans, montre que 31,6 % citent l'argent comme principal souci des fêtes, devant la recherche de cadeaux. Un quart des sondés réduisent aussi les dépenses de décoration, et près d'un sur trois se fixe un plafond. Les cadeaux des enfants restent toutefois sanctuarisés pour 54,2 % des répondants. L'intelligence artificielle s'invite dans les achats : 39,3 % l'ont déjà utilisée pour trouver des idées, et 57,6 % chez les 18-34 ans.",
-   "figures": [
-    "Budget cadeaux réduit : 32,8 % des Français",
-    "Plafond de dépenses fixé : 30,7 %",
-    "IA utilisée pour les idées de cadeaux : 39,3 %"
-   ],
-   "sources": [
-    {
-     "label": "Presse Agence (08/12/2026)",
-     "url": "https://presseagence.fr/paris-consommation-noel-2026-place-sous-le-signe-des-arbitrages-budgetaires/"
-    }
-   ]
   }
  ],
  "gold": {
   "asOf": "2026-12-24",
-  "spot": 3638.14,
+  "spot": 3642.6,
   "prevClose": 3610.49,
   "weekAgo": 3713.48,
   "monthAgo": 3556.26,
@@ -860,24 +864,28 @@
   ],
   "fx": {
    "EUR": 0.9365,
-   "GHS": 11.96,
+   "GHS": 12.035,
    "XOF": 614.31
   },
-  "fxNote": "BCE, taux de référence du 23/12 : 1 € = 1,0678 $ · Banque du Ghana, interbancaire du 23/12 : 1 $ = 11,96 GH¢ (Modern Ghana ; Pulse : 11,95) · 1 € = 655,957 F CFA"
+  "fxNote": "BCE, taux de référence du 23/12 : 1 € = 1,0678 $ (croisé BoG du 24/12 : 1,0676) · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,035 GH¢ (Pulse, 3News) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
    "icon": "📈",
-   "title": "L'once remonte vers 3 638 $ à la veille de Noël",
-   "text": "Mercredi 23 décembre, l'or a clôturé à 3 610 $ (MetalCharts), en hausse après un passage sous 3 600 $. Jeudi matin, il s'échangeait vers 3 638 $. Des chiffres américains mitigés (commandes de biens durables −1,6 %, ventes de logements neufs −11 %) ont ravivé les achats, dans un marché peu actif avant Noël. L'once reste environ 35 % sous son record de janvier.",
+   "title": "L'once repasse au-dessus de 3 640 $ à la veille de Noël",
+   "text": "Après une clôture à 3 610 $ mercredi (MetalCharts), l'or valait 3 642,60 $ jeudi en milieu de journée (Kitco), environ +0,9 %, et le fixing de Londres ressortait vers 3 643 $ (BullionVault). Le rebond suit un plus bas de quatre semaines vers 3 569 $ mardi-mercredi. Les volumes sont faibles avant Noël, ce qui peut amplifier les mouvements. L'once reste environ 20 % sous son niveau d'il y a un an.",
    "src": [
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "Mitrade (24/12)",
-     "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
+     "Kitco (24/12)",
+     "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+    ],
+    [
+     "BullionVault (24/12)",
+     "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261"
     ]
    ]
   },
@@ -919,6 +927,21 @@
     [
      "Capital Street FX (23/12)",
      "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-23-dec-2026/"
+    ]
+   ]
+  },
+  {
+   "icon": "🤝",
+   "title": "Trêve commerciale et dollar en pause",
+   "text": "La prolongation de six mois de la trêve commerciale entre Washington et Pékin, jusqu'au 10 juillet 2027, a freiné le dollar, dont l'indice tournait vers 106,30 jeudi. Mais le rendement américain à 10 ans, à 5,04 %, et une probabilité d'environ 85 % d'une hausse des taux de la Fed en janvier limitent l'élan de l'or, qui ne rapporte pas d'intérêts.",
+   "src": [
+    [
+     "Kitco (24/12)",
+     "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+    ],
+    [
+     "Anchor Bullion (24/12)",
+     "https://anchorbullion.com/blogs/market-intelligence/gold-christmas-eve-2026-12-24"
     ]
    ]
   }
@@ -983,8 +1006,12 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   [
-   "Modern Ghana – cédi du 23/12",
-   "https://www.modernghana.com/news/1556179/december-23-cedi-trades-at-gh1265-on-forex-mark.html"
+   "Kitco – or du 24/12",
+   "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+  ],
+  [
+   "Pulse Ghana – taux BoG du 24/12",
+   "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
   ],
   [
    "Global Macro Expert – taux BCE de décembre",
@@ -1001,10 +1028,6 @@
   [
    "Pricegold.net – or du 24/12/2025",
    "https://pricegold.net/2025/december/24/"
-  ],
-  [
-   "Rio Times – marchés du 22/12",
-   "https://www.riotimesonline.com/global-economy-briefing-december-22-2026/"
   ],
   [
    "Reuters via Investing.com – pétrole du 22/12",
