@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:48:10",
+ "updatedAt": "2026-12-25T06:58:00",
  "news": [
   {
    "id": "fr-credit-immo-3-80",
@@ -58,27 +58,6 @@
     {
      "label": "Banque de France (18/12/2026)",
      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026"
-    }
-   ]
-  },
-  {
-   "id": "fr-pmi-flash-decembre-46",
-   "zone": "france",
-   "cat": "Conjoncture",
-   "date": "2026-12-16",
-   "title": "PMI flash : l'activité du privé recule plus vite en France en décembre",
-   "summary": "L'indice PMI composite tombe à 46,0 en décembre, plus bas depuis sept mois, plombé par les services ; l'industrie résiste un peu mieux mais reste en contraction.",
-   "details": "Selon les estimations préliminaires de S&P Global, l'indice des services chute à 45,9, bien en dessous des 48,0 attendus et des 47,7 de novembre. L'industrie remonte à 48,7, au-dessus des prévisions, mais reste sous le seuil de 50 qui sépare croissance et contraction. Les nouvelles commandes reculent pour le 13e mois d'affilée, même si la baisse ralentit, et l'emploi continue de diminuer. Les prix de vente restent plus fermes dans les services que dans l'industrie.",
-   "figures": [
-    "PMI composite : 46,0 (attendu 47,7 ; nov. 47,1)",
-    "Services : 45,9 (attendu 48,0)",
-    "Industrie : 48,7 (nov. 47,6)",
-    "Nouvelles commandes en baisse depuis 13 mois"
-   ],
-   "sources": [
-    {
-     "label": "investingLive (16/12/2026)",
-     "url": "https://investinglive.com/news/france-december-flash-services-pmi-45-9-vs-48-0-expected/"
     }
    ]
   },
@@ -201,6 +180,30 @@
    ]
   },
   {
+   "id": "naira-1403-decembre",
+   "zone": "afrique",
+   "cat": "Change",
+   "date": "2026-12-23",
+   "title": "Nigeria : le naira glisse à 1 403 pour 1 $, en recul de 21 nairas depuis le début de décembre",
+   "summary": "Sur le marché officiel des changes (NFEM), le naira a perdu 3,50 nairas en une séance le 22 décembre, pour finir à 1 403 nairas pour un dollar.",
+   "details": "Le naira valait 1 382 pour 1 $ le 1er décembre : il a donc cédé environ 1,5 % sur le mois. Depuis le 2 novembre, la baisse atteint environ 4,2 %. La pression est revenue après une courte embellie à la mi-décembre, sur fond de réserves de change en repli. Les réserves liquides sont passées d'environ 53,0 à 51,95 milliards de dollars entre le 1er et le 10 décembre. Pour améliorer l'offre de dollars, la Banque centrale autorise notamment les banques à vendre jusqu'à 1 million de dollars en espèces aux bureaux de change.",
+   "figures": [
+    "1 403 ₦ pour 1 $ le 22 décembre (NFEM)",
+    "−21 ₦ (≈ −1,5 %) depuis le 1er décembre",
+    "Réserves liquides ≈ 51,95 Md$ au 10 décembre"
+   ],
+   "sources": [
+    {
+     "label": "Nairametrics (23/12/2026)",
+     "url": "https://nairametrics.com/2026/12/23/naira-depreciates-to-n1403-as-currency-loses-n21-in-december/"
+    },
+    {
+     "label": "Nairametrics (22/12/2026)",
+     "url": "https://nairametrics.com/2026/12/22/naira-weakens-to-n1399-50-sheds-1-27-in-december/"
+    }
+   ]
+  },
+  {
    "id": "af-senegal-fmi-2-1-milliards",
    "zone": "afrique",
    "cat": "Sénégal",
@@ -265,30 +268,6 @@
     {
      "label": "Impact.sn (18/12/2026)",
      "url": "https://www.impact.sn/Les-actualites-du-18-decembre-2026-en-region-ouest-africaine_a60345.html"
-    }
-   ]
-  },
-  {
-   "id": "af-nigeria-inflation-13-92",
-   "zone": "afrique",
-   "cat": "Nigeria",
-   "date": "2026-12-15",
-   "title": "Nigeria : l'inflation ralentit à 13,92 %, mais les prix accélèrent sur un mois",
-   "summary": "L'inflation annuelle est passée de 14,06 % à 13,92 % en novembre, mais la hausse mensuelle a bondi à 1,10 %, portée par l'inflation sous-jacente.",
-   "details": "Selon le Bureau national des statistiques (NBS), l'inflation sur un an a légèrement reculé en novembre. Sur un mois, les prix ont pourtant augmenté de 1,10 %, contre 0,43 % en octobre. L'inflation alimentaire a reculé à 17,94 %, tandis que l'inflation sous-jacente est remontée à 11,49 %. Le naira évoluait autour de 1 397 ₦ pour 1 $ à la mi-décembre sur le marché officiel.",
-   "figures": [
-    "Inflation : 13,92 % (contre 14,06 %)",
-    "Hausse mensuelle : 1,10 % (contre 0,43 %)",
-    "Alimentaire : 17,94 % ; sous-jacente : 11,49 %"
-   ],
-   "sources": [
-    {
-     "label": "BrandSpur (16/12/2026)",
-     "url": "https://brandspurng.com/2026/12/16/headline-inflation-13-92-november-2026/"
-    },
-    {
-     "label": "Nairametrics (15/12/2026)",
-     "url": "https://nairametrics.com/2026/12/15/naira-edges-up-to-n1397-25-ahead-of-november-inflation-data/"
     }
    ]
   },
@@ -460,14 +439,34 @@
      "url": "https://media.roole.fr/quotidien/au-volant/prix-des-carburants-voici-les-tarifs-en-france-ce-dimanche-20-decembre-2026"
     }
    ]
+  },
+  {
+   "id": "budget-noel-2026-581",
+   "zone": "conso",
+   "cat": "Fêtes",
+   "date": "2026-12-10",
+   "title": "Noël 2026 : un budget moyen de 581 € par Français, en hausse de 90 € sur un an",
+   "summary": "Selon le baromètre Cofidis réalisé avec CASA Research, les Français prévoient en moyenne 581 € de dépenses pour Noël, contre 491 € en 2025.",
+   "details": "Les cadeaux restent le premier poste, avec environ 340 € en moyenne. Le repas de fête représente près de 132 € et les déplacements environ 33 €, les sondés s'inquiétant de la hausse du prix des carburants. Le budget médian monte à 400 €. L'enquête a été menée en ligne du 6 au 8 octobre 2026 auprès de 1 009 adultes.",
+   "figures": [
+    "Budget moyen : 581 € (491 € en 2025)",
+    "Cadeaux : ≈ 340 € · repas : ≈ 132 €",
+    "Budget médian : 400 €"
+   ],
+   "sources": [
+    {
+     "label": "La finance pour tous (10/12/2026)",
+     "url": "https://www.lafinancepourtous.com/2026/12/10/depenses-de-noel-2026-un-budget-en-legere-hausse/"
+    }
+   ]
   }
  ],
  "gold": {
-  "asOf": "2026-12-24",
-  "spot": 3642.6,
-  "prevClose": 3610.49,
-  "weekAgo": 3713.48,
-  "monthAgo": 3556.26,
+  "asOf": "2026-12-25",
+  "spot": 3639.75,
+  "prevClose": 3636.86,
+  "weekAgo": 3655.01,
+  "monthAgo": 3581.41,
   "yearAgo": 4479.53,
   "low52": 3520.57,
   "ath": 5589.38,
@@ -856,6 +855,10 @@
    [
     "2026-12-23",
     3610.49
+   ],
+   [
+    "2026-12-24",
+    3636.86
    ]
   ],
   "dailySource": [
@@ -863,29 +866,29 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   "fx": {
-   "EUR": 0.9365,
+   "EUR": 0.935,
    "GHS": 12.035,
-   "XOF": 614.31
+   "XOF": 613.33
   },
-  "fxNote": "BCE, taux de référence du 23/12 : 1 € = 1,0678 $ (croisé BoG du 24/12 : 1,0676) · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,035 GH¢ (Pulse, 3News) · 1 € = 655,957 F CFA"
+  "fxNote": "BCE, taux de référence du 24/12 : 1 € = 1,0695 $ · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,035 GH¢ (Pulse, 3News ; pas de cotation le 25/12, jour férié) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
-   "icon": "📈",
-   "title": "L'once repasse au-dessus de 3 640 $ à la veille de Noël",
-   "text": "Après une clôture à 3 610 $ mercredi (MetalCharts), l'or valait 3 642,60 $ jeudi en milieu de journée (Kitco), environ +0,9 %, et le fixing de Londres ressortait vers 3 643 $ (BullionVault). Le rebond suit un plus bas de quatre semaines vers 3 569 $ mardi-mercredi. Les volumes sont faibles avant Noël, ce qui peut amplifier les mouvements. L'once reste environ 20 % sous son niveau d'il y a un an.",
+   "icon": "🎄",
+   "title": "L'or finit la veille de Noël vers 3 637 $, mais recule pour la 3e semaine",
+   "text": "Le 24 décembre, l'once a clôturé à 3 636,86 $ (MetalCharts), contre 3 610,49 $ la veille ; une autre source donne 3 639,41 $ (+0,4 %). Le plus haut du jour a touché 3 663 $. Sur la semaine, l'or reste en baisse d'environ 0,5 %, sa troisième baisse hebdomadaire d'affilée, et il cote près de 19 % sous son niveau d'il y a un an. Le 25 décembre, les marchés sont quasi fermés : les échanges sont très minces.",
    "src": [
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "Kitco (24/12)",
-     "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+     "The Company Chronicle (24/12)",
+     "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"
     ],
     [
-     "BullionVault (24/12)",
-     "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261"
+     "Longbridge (24/12)",
+     "https://longbridge.com/en/news/309711495"
     ]
    ]
   },
@@ -1014,7 +1017,7 @@
    "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
   ],
   [
-   "Global Macro Expert – taux BCE de décembre",
+   "Global Macro Expert – taux BCE de décembre (24/12 : 1,0695)",
    "https://globalmacro.expert/fx/ecb/2026-12/"
   ],
   [
@@ -1044,6 +1047,10 @@
   [
    "Rio Times – vente de dollars GoldBod",
    "https://www.riotimesonline.com/ghana-goldbod-extra-120-million-dollar-sale"
+  ],
+  [
+   "The Company Chronicle – or du 24/12",
+   "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"
   ]
  ],
  "coinPremiums": {
