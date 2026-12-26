@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:55:46",
+ "updatedAt": "2026-12-26T18:58:00",
  "news": [
   {
    "id": "fr-credit-immo-dec-2026",
@@ -42,22 +42,23 @@
    ]
   },
   {
-   "id": "fr-livret-a-fevrier-2027",
+   "id": "fr-bilan-2026-annee-noire",
    "zone": "france",
-   "cat": "Épargne",
-   "date": "2026-12-05",
-   "title": "Livret A : un taux attendu entre 2,5 % et 2,6 % au 1er février 2027",
-   "summary": "Avec le retour de l'inflation et la hausse des taux de la BCE, la formule de calcul pousse le taux du Livret A nettement au-dessus de 1,70 %.",
-   "details": "Le Livret A rapporte 1,70 % net depuis août 2026. Son taux est révisé tous les six mois : la formule fait la moyenne de l'inflation hors tabac et du taux €STR sur juillet-décembre. L'inflation hors tabac est passée de 2,1 % en juillet à 3,4 % en octobre (2,9 % provisoire en novembre), et l'€STR a tourné autour de 2,32 %. Le calcul donne environ 2,50 à 2,60 %. Le gouverneur de la Banque de France fera sa recommandation mi-janvier et le ministre de l'Économie décidera ; il peut s'écarter de la formule dans des cas exceptionnels.",
+   "cat": "Conjoncture",
+   "date": "2026-12-21",
+   "title": "Bilan 2026 : crise énergétique, taux longs record et recul du PIB pour l'économie française",
+   "summary": "Une dépêche AFP dresse le bilan d'une année difficile : PIB en baisse sur deux des trois premiers trimestres, inflation remontée jusqu'à 3,4 % en octobre et taux à 10 ans au plus haut depuis 2002.",
+   "details": "Selon ce bilan de fin d'année, l'activité a reculé de 0,1 % au premier trimestre 2026, stagné au deuxième puis baissé de 0,2 % au troisième, après une croissance de 0,9 % en 2025. La prévision de croissance annuelle a été divisée par plus de deux début décembre. L'inflation, à 0,3 % en janvier, est montée à 1,7 % en mars puis a culminé à 3,4 % en octobre, dans le sillage de la crise énergétique. Le gazole a dépassé 2,38 € le litre en avril et atteint 2,39 € en septembre. Côté financement de l'État, le taux d'emprunt à dix ans a touché 5,14 % fin octobre, un niveau inédit depuis 2002.",
    "figures": [
-    "Taux actuel : 1,70 % net",
-    "Projection au 1er février 2027 : 2,50 % à 2,60 %",
-    "Inflation hors tabac : 3,4 % en octobre"
+    "PIB : −0,1 % au T1, 0 % au T2, −0,2 % au T3 2026",
+    "Inflation : pic à 3,4 % en octobre (0,3 % en janvier)",
+    "Taux à 10 ans : 5,14 % fin octobre, record depuis 2002",
+    "Gazole : jusqu'à 2,39 €/l en septembre"
    ],
    "sources": [
     {
-     "label": "LaBanque.org (05/12)",
-     "url": "https://labanque.org/actualites/livret-a-hausse-taux-attendue"
+     "label": "AFP via The Times of Israel (21/12/2026)",
+     "url": "https://fr.timesofisrael.com/crise-energetique-dette-et-recession-2026-annee-noire-pour-leconomie-francaise/amp/"
     }
    ]
   },
@@ -174,6 +175,26 @@
     {
      "label": "Rio Times (22/12)",
      "url": "https://www.riotimesonline.com/ghana-goldbod-christmas-new-year-holiday-gold-price-notice/"
+    }
+   ]
+  },
+  {
+   "id": "gh-bog-priorites-2027",
+   "zone": "ghana",
+   "cat": "Banque du Ghana",
+   "date": "2026-12-21",
+   "title": "Banque du Ghana : cinq priorités annoncées pour 2027, dont la régulation des cryptoactifs",
+   "summary": "Le gouverneur Johnson Asiama a présenté les axes de la banque centrale pour 2027 : stabilité macroéconomique, solidité du secteur financier, finance numérique, technologie et gouvernance.",
+   "details": "Le gouverneur de la Banque du Ghana, Johnson Pandit Asiama, a détaillé ces orientations le 18 décembre lors du service d'action de grâce de l'institution à Accra. La banque entend poursuivre une politique monétaire prospective fondée sur les données pour garder les anticipations d'inflation ancrées. Elle prévoit une supervision plus étroite des banques (qualité des actifs, fonds propres, gouvernance, gestion des risques). Avec la SEC, elle doit mettre en œuvre la loi de 2025 sur les prestataires de services d'actifs virtuels (Act 1154), avec agrément et supervision de ces acteurs. Elle veut aussi renforcer l'analyse de données, l'intelligence artificielle et ses contrôles internes.",
+   "figures": [
+    "5 priorités pour 2027",
+    "Loi Act 1154 (2025) sur les actifs virtuels à mettre en œuvre avec la SEC",
+    "Annonce faite le 18/12/2026 à Accra"
+   ],
+   "sources": [
+    {
+     "label": "MyJoyOnline (21/12/2026)",
+     "url": "https://www.myjoyonline.com/bog-outlines-five-key-priorities-to-shape-ghanas-financial-and-economic-agenda-in-2027/"
     }
    ]
   },
@@ -398,26 +419,6 @@
     {
      "label": "Kalkine (24/12)",
      "url": "https://kalkine.com.au/news/consumer/boxing-day-2026-macro-record-spending-forecast-trails-inflation"
-    }
-   ]
-  },
-  {
-   "id": "co-carburants-france-noel",
-   "zone": "conso",
-   "cat": "Carburants",
-   "date": "2026-12-18",
-   "title": "Carburants : le SP95-E10 à 1,88 € et le gazole à 1,92 € avant les départs de Noël",
-   "summary": "Les prix à la pompe poursuivent leur baisse en France en décembre, après un pic début novembre.",
-   "details": "Le 18 décembre, la moyenne nationale sur sept jours atteignait 1,923 € le litre pour le gazole, 1,879 € pour le SP95-E10 et 1,984 € pour le SP98. Du 2 novembre au 7 décembre, le gazole était passé de 2,206 € à 1,995 € (environ −21 centimes) et l'E10 de 2,050 € à 1,903 € (environ −15 centimes). La baisse s'est poursuivie depuis.",
-   "figures": [
-    "Gazole : 1,923 €/l · E10 : 1,879 €/l · SP98 : 1,984 €/l",
-    "Gazole : ≈ −21 centimes du 2/11 au 7/12",
-    "Moyennes nationales sur 7 jours au 18/12"
-   ],
-   "sources": [
-    {
-     "label": "Prix-carburant.eu (18/12)",
-     "url": "https://prix-carburant.eu/article/prix-carburants-departs-vacances-noel-2026"
     }
    ]
   }
