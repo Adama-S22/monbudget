@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:58:00",
+ "updatedAt": "2026-12-27T07:05:00",
  "news": [
   {
    "id": "fr-credit-immo-dec-2026",
@@ -22,26 +22,6 @@
    ]
   },
   {
-   "id": "fr-bdf-projections-dec-2026",
-   "zone": "france",
-   "cat": "Conjoncture",
-   "date": "2026-12-18",
-   "title": "Banque de France : croissance de 0,5 % attendue en 2027, inflation à 2,9 %",
-   "summary": "La Banque de France prévoit une croissance faible et une inflation encore élevée en 2027, avec un chômage qui culminerait à 8,4 %.",
-   "details": "Dans ses projections de décembre, la Banque de France table sur une croissance du PIB de 0,2 % en 2026, d'environ 0,5 % en 2027 et de 1,0 % en 2028. L'inflation (IPCH) atteindrait 2,5 % en 2026 puis 2,9 % en 2027, avant de revenir à 2,1 % en 2028. Le taux de chômage, à 8,2 % au 3e trimestre 2026, culminerait à 8,4 % en 2027 et redescendrait à 8,0 % en 2029.",
-   "figures": [
-    "PIB : +0,2 % (2026), ≈ +0,5 % (2027), +1,0 % (2028)",
-    "Inflation : 2,5 % (2026), 2,9 % (2027), 2,1 % (2028)",
-    "Chômage : pic à 8,4 % en 2027"
-   ],
-   "sources": [
-    {
-     "label": "Banque de France (18/12)",
-     "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026"
-    }
-   ]
-  },
-  {
    "id": "fr-bilan-2026-annee-noire",
    "zone": "france",
    "cat": "Conjoncture",
@@ -59,6 +39,27 @@
     {
      "label": "AFP via The Times of Israel (21/12/2026)",
      "url": "https://fr.timesofisrael.com/crise-energetique-dette-et-recession-2026-annee-noire-pour-leconomie-francaise/amp/"
+    }
+   ]
+  },
+  {
+   "id": "fr-changements-janvier-2027",
+   "zone": "france",
+   "cat": "Budget des ménages",
+   "date": "2026-12-22",
+   "title": "1er janvier 2027 : retraites +1,8 %, gaz +3,9 %, timbre plus cher",
+   "summary": "Plusieurs changements touchent le budget des ménages au 1er janvier : revalorisation des pensions de base, hausse du prix repère du gaz et nouveaux tarifs postaux.",
+   "details": "Les retraites de base seront revalorisées de 1,8 %, selon la version finale du budget de la Sécurité sociale pour 2027. Le prix repère du gaz passe de 206,26 à 214,37 €/MWh, soit environ 12 € TTC de plus par facture en moyenne d'après Service-Public ; les offres à prix fixe ne bougent pas. La lettre verte de 20 g passe de 2,02 à 2,17 €. Le plafond de la Sécurité sociale augmente de 1,74 %, à 4 075 € par mois. Les chèques énergie seront envoyés à partir du 14 janvier, et le budget de MaPrimeRénov' recule de 30 %, à 1,8 milliard d'euros.",
+   "figures": [
+    "Retraites de base : +1,8 %",
+    "Prix repère du gaz : 214,37 €/MWh (+3,9 %)",
+    "Lettre verte 20 g : 2,17 € (contre 2,02 €)",
+    "MaPrimeRénov' : 1,8 Md€ (−30 %)"
+   ],
+   "sources": [
+    {
+     "label": "MoneyVox (22/12)",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
     }
    ]
   },
@@ -339,26 +340,27 @@
    ]
   },
   {
-   "id": "mo-bce-hausse-taux-2-75",
+   "id": "mo-or-pire-annee-depuis-2013",
    "zone": "monde",
-   "cat": "BCE",
-   "date": "2026-12-17",
-   "title": "BCE : troisième hausse de l'année, le taux de dépôt passe à 2,75 %",
-   "summary": "La Banque centrale européenne a relevé ses taux d'un quart de point et revu en hausse ses prévisions d'inflation.",
-   "details": "Le 17 décembre, la BCE a porté son taux de dépôt de 2,50 % à 2,75 %, son taux de refinancement à 2,90 % et son taux de prêt marginal à 3,15 %, avec effet au 23 décembre. C'est la troisième hausse de 2026, après juin et septembre. Ses économistes prévoient une inflation de 3,1 % en 2026 et en 2027, puis de 2,3 % en 2028, et une croissance de 1,1 % en 2026 puis 1,4 % en 2027.",
+   "cat": "Or",
+   "date": "2026-12-24",
+   "title": "Or : vers sa plus forte baisse annuelle depuis 2013, plombé par les hausses de taux de la Fed",
+   "summary": "L'once d'or recule de plus de 15 % sur l'année et de 35 % depuis son record de fin janvier, les marchés anticipant de nouvelles hausses de taux aux États-Unis.",
+   "details": "Le 24 décembre, l'or au comptant gagnait 0,3 %, à 3 633,64 $ l'once, aidé par un dollar plus faible, mais restait en baisse de 0,6 % sur la semaine, en route pour un troisième repli hebdomadaire. Depuis le début de l'année, le métal perd plus de 15,7 %, sa pire performance annuelle depuis 2013, et il est 35,1 % sous son record de fin janvier (5 594,82 $). Les opérateurs estimaient à 85 % la probabilité d'une hausse de taux de 0,25 point par la Fed en janvier, et à environ 63 % celle d'une autre en mars. La banque Julius Baer prévoit malgré tout 4 300 $ dans trois mois.",
    "figures": [
-    "Taux de dépôt : 2,75 % (au lieu de 2,50 %)",
-    "Inflation prévue : 3,1 % en 2026 et 2027",
-    "Prochaine réunion : 3 et 4 février 2027"
+    "Or au comptant : 3 633,64 $/once (24/12, mi-séance)",
+    "Sur 2026 : −15,7 %",
+    "−35,1 % depuis le record de 5 594,82 $",
+    "Hausse de la Fed en janvier : 85 % de probabilité (CME FedWatch)"
    ],
    "sources": [
     {
-     "label": "Stock Analysis (17/12)",
-     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+     "label": "Khaleej Times / Reuters (24/12)",
+     "url": "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
     },
     {
-     "label": "Pretto (20/12)",
-     "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+     "label": "MetalCharts",
+     "url": "https://metalcharts.org/xauusd-historical-data/2026"
     }
    ]
   },
@@ -403,22 +405,23 @@
    ]
   },
   {
-   "id": "co-boxing-day-australie",
+   "id": "co-ventes-fetes-usa-5-7",
    "zone": "conso",
-   "cat": "Australie",
-   "date": "2026-12-24",
-   "title": "Australie : 1,64 milliard de dollars de ventes attendues pour le Boxing Day, moins que l'inflation",
-   "summary": "Les dépenses prévues progressent de 3,6 %, un rythme inférieur à l'inflation de 4,9 %, signe de la pression sur le pouvoir d'achat.",
-   "details": "L'Australian Retail Council et Roy Morgan prévoient 1,64 milliard de dollars australiens de dépenses le 26 décembre, en hausse de 57 millions (+3,6 %). Avec une inflation de 4,9 %, les volumes reculeraient donc en réalité. Les articles pour la maison arrivent en tête (499 millions), devant l'alimentation (394 millions) et l'habillement (232 millions). De Noël au 31 décembre, les dépenses dépasseraient 4 milliards (+4,2 %).",
+   "cat": "Fêtes de fin d'année",
+   "date": "2026-12-22",
+   "title": "États-Unis : ventes des fêtes en hausse de 5,7 %, tirées par l'électronique et le web",
+   "summary": "Entre le 1er novembre et le 20 décembre, les ventes au détail américaines hors automobile et carburant ont progressé de 5,7 % sur un an, selon Mastercard SpendingPulse.",
+   "details": "Le commerce en ligne a bondi de 13,7 %, contre 2,9 % pour les magasins physiques. L'électronique et les logiciels forment la catégorie la plus dynamique (+18,4 %), loin devant l'habillement (+3 %) et la bijouterie (+1 %) ; la restauration progresse de 6 %. Le mois de novembre a profité d'un Cyber Monday tombé ce mois-là (+6,6 %). Ces chiffres ne sont pas corrigés de l'inflation.",
    "figures": [
-    "Boxing Day : 1,64 Md $ AU prévus (+3,6 %)",
-    "Inflation : 4,9 %",
-    "Maison : 499 M$ · alimentation : 394 M$"
+    "Ventes des fêtes : +5,7 % sur un an",
+    "En ligne : +13,7 % · magasins : +2,9 %",
+    "Électronique et logiciels : +18,4 %",
+    "Non corrigé de l'inflation"
    ],
    "sources": [
     {
-     "label": "Kalkine (24/12)",
-     "url": "https://kalkine.com.au/news/consumer/boxing-day-2026-macro-record-spending-forecast-trails-inflation"
+     "label": "Business Wire – Mastercard (22/12)",
+     "url": "https://www.businesswire.com/news/home/20261222042301/en/Mastercard-SpendingPulse-U.S.-Holiday-Retail-Sales-Rise-5.7-Fueled-by-Strong-Tech-Spending"
     }
    ]
   }
