@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:05:00",
+ "updatedAt": "2026-12-27T18:50:00",
  "news": [
   {
    "id": "fr-credit-immo-dec-2026",
@@ -112,26 +112,6 @@
    ]
   },
   {
-   "id": "gh-fidelity-ipo-1-65md",
-   "zone": "ghana",
-   "cat": "Bourse",
-   "date": "2026-12-21",
-   "title": "Fidelity Bank Ghana entre en Bourse après une introduction record de 1,65 milliard de GH¢",
-   "summary": "La plus grosse introduction en Bourse d'une banque au Ghana a été légèrement sursouscrite ; l'action cote depuis le 21 décembre sous le code FBG.",
-   "details": "Fidelity Bank Ghana proposait 160 millions d'actions à 10 GH¢ entre le 30 novembre et le 11 décembre. Les demandes ont atteint 1,649 milliard de GH¢, soit 103,1 % de l'offre de 1,6 milliard. Au total, 164,88 millions d'actions ont été attribuées, dont 4,88 millions cédées en plus par des actionnaires existants. Les titres se négocient sur le marché principal de la Bourse d'Accra depuis le 21 décembre.",
-   "figures": [
-    "Demandes : 1,649 Md GH¢ (103,1 % de l'offre)",
-    "Prix : 10 GH¢ par action",
-    "Code boursier : FBG"
-   ],
-   "sources": [
-    {
-     "label": "Ghanamma (23/12)",
-     "url": "https://www.ghanamma.com/2026/12/23/fidelity-bank-raises-gh%c2%a21-65bn-in-largest-bank-ipo-on-gse/"
-    }
-   ]
-  },
-  {
    "id": "gh-cocobod-benefice-8md",
    "zone": "ghana",
    "cat": "Cacao",
@@ -196,6 +176,30 @@
     {
      "label": "MyJoyOnline (21/12/2026)",
      "url": "https://www.myjoyonline.com/bog-outlines-five-key-priorities-to-shape-ghanas-financial-and-economic-agenda-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "gh-purc-electricite-eau-2027",
+   "zone": "ghana",
+   "cat": "Prix / services publics",
+   "date": "2026-12-22",
+   "title": "Électricité +3,80 % et eau +2,35 % au Ghana à partir du 1er janvier 2027",
+   "summary": "Le régulateur PURC relève les tarifs du premier trimestre 2027, surtout à cause de la baisse du cédi.",
+   "details": "La Commission de régulation des services publics (PURC) a décidé le 22 décembre une hausse de 3,80 % de l'électricité et de 2,35 % de l'eau, applicable dès le 1er janvier 2027. Elle a revu son hypothèse de change de 11,5646 à 11,9760 GH¢ pour 1 $, soit une dépréciation de 3,56 %, et son hypothèse d'inflation de 4,97 % à 5,37 %. Selon le régulateur, le change explique environ 89 % du manque à gagner du secteur électrique. La légère baisse du coût du gaz (−2,01 %) a limité la hausse. Les tarifs n'avaient pas bougé au quatrième trimestre 2026.",
+   "figures": [
+    "Électricité : +3,80 % · eau : +2,35 % au 1er janvier 2027",
+    "Hypothèse de change : 11,9760 GH¢/$ (contre 11,5646)",
+    "Tranche sociale (0–30 kWh) : 93,35 pesewas/kWh (contre 89,93)"
+   ],
+   "sources": [
+    {
+     "label": "Rio Times (22/12)",
+     "url": "https://www.riotimesonline.com/ghana-purc-cedi-drives-january-electricity-tariff-rise"
+    },
+    {
+     "label": "Ghanamma (23/12)",
+     "url": "https://www.ghanamma.com/2026/12/23/another-utilities-hike-on-1-january-2027/"
     }
    ]
   },
@@ -300,22 +304,26 @@
    ]
   },
   {
-   "id": "mo-treve-usa-chine-juillet-2027",
+   "id": "mo-wall-street-noel-sp500",
    "zone": "monde",
-   "cat": "Commerce",
+   "cat": "Bourses",
    "date": "2026-12-24",
-   "title": "États-Unis–Chine : la trêve commerciale prolongée de six mois, jusqu'au 10 juillet 2027",
-   "summary": "Washington et Pékin repoussent l'échéance de leur trêve douanière, qui devait expirer le 10 janvier.",
-   "details": "Les deux pays ont prolongé de six mois leur trêve commerciale, désormais valable jusqu'au 10 juillet 2027 ; Pékin a confirmé la prolongation. La trêve précédente avait ramené les droits de douane cumulés américains de 145 % à 30 %, et ceux de la Chine de 125 % à 10 %. Les tensions restent fortes sur la technologie, notamment les exportations de puces d'IA avancées.",
+   "title": "Wall Street : le S&P 500 gagne 1,8 % sur la semaine de Noël, aidé par la trêve États-Unis–Chine",
+   "summary": "Deuxième semaine de hausse d'affilée pour les grands indices américains, sans retrouver le record d'octobre.",
+   "details": "Lors de la séance écourtée du 24 décembre, le S&P 500 a pris 0,71 % à 7 430,93 points, et le Dow Jones 0,86 % à 50 539,15. Sur la semaine, le S&P 500 progresse de 1,8 %, porté notamment par la prolongation de six mois, jusqu'au 10 juillet 2027, de la trêve commerciale entre Washington et Pékin. L'indice reste environ 5 % sous son record du 6 octobre. Le taux américain à 10 ans tourne autour de 5 %. Prochain rendez-vous : le compte rendu de la réunion de la Fed des 8 et 9 décembre, attendu le 30 décembre.",
    "figures": [
-    "Nouvelle échéance : 10 juillet 2027 (au lieu du 10 janvier)",
-    "Droits américains ramenés de 145 % à 30 % par la trêve",
-    "Droits chinois ramenés de 125 % à 10 %"
+    "S&P 500 : 7 430,93 (+1,8 % sur la semaine)",
+    "Dow Jones : 50 539,15 · Nasdaq : 25 187,15",
+    "Taux US à 10 ans : environ 5,02 %"
    ],
    "sources": [
     {
-     "label": "Al Jazeera (24/12)",
-     "url": "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+     "label": "BBN Times (24/12)",
+     "url": "https://www.bbntimes.com/financial/s-p-500-rises-0-71-to-7-430-93-on-christmas-eve-as-us-china-truce-opens-the-santa-claus-rally-window"
+    },
+    {
+     "label": "Ouinex (27/12)",
+     "url": "https://ouinex.com/en/blog/forex-finance-news/markets-week-in-review-27-december-2026"
     }
    ]
   },
