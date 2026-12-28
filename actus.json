@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:51:00",
+ "updatedAt": "2026-12-28T18:58:00",
  "news": [
   {
    "id": "fr-insee-conjoncture-dec-2026",
@@ -61,6 +61,26 @@
     {
      "label": "RH Mag (21/12)",
      "url": "https://rhmag.fr/2026/12/21/ce-qui-change-au-1er-janvier-2027/"
+    }
+   ]
+  },
+  {
+   "id": "fr-impots-prelevement-28-dec",
+   "zone": "france",
+   "cat": "Impôts",
+   "date": "2026-12-28",
+   "title": "Impôts : dernier prélèvement du solde de l'impôt sur le revenu 2025 ce 28 décembre",
+   "summary": "Les foyers qui devaient plus de 300 € au titre de 2025 voient passer le quatrième et dernier prélèvement de leur solde ; certains redevables de taxes locales sont aussi débités.",
+   "details": "Quand le solde de l'impôt 2025 dépassait 300 €, il a été étalé sur quatre prélèvements : septembre, octobre, novembre et le 28 décembre. En dessous de ce seuil, il a été prélevé en une fois. À partir du 28 décembre, l'administration peut aussi débiter certains propriétaires de résidences secondaires (taxe d'habitation) et les redevables de la taxe sur les logements vacants qui ont choisi le paiement en ligne, avec une échéance fixée au 20 décembre. Un rejet bancaire peut entraîner des pénalités ; l'échéancier se consulte dans l'espace particulier du site des impôts.",
+   "figures": [
+    "Seuil d'étalement : solde supérieur à 300 €",
+    "4 prélèvements : septembre, octobre, novembre, 28 décembre",
+    "Taxes locales : date limite du 20 décembre"
+   ],
+   "sources": [
+    {
+     "label": "L'Express via Orange Actu (25/12)",
+     "url": "https://actu.orange.fr/france/impots-attention-au-prelevement-du-28-decembre-l-express-via-6medias-CNT000002uj5Ou.html"
     }
    ]
   },
@@ -165,6 +185,27 @@
     {
      "label": "Adom Online (18/12)",
      "url": "https://www.adomonline.com/fuel-prices-to-fall-further-in-2027-comac-chairman/"
+    }
+   ]
+  },
+  {
+   "id": "gh-banques-creances-douteuses",
+   "zone": "ghana",
+   "cat": "Banques",
+   "date": "2026-12-28",
+   "title": "Banques ghanéennes : les créances douteuses tombent à 13,1 % des prêts",
+   "summary": "Selon le bulletin aux investisseurs de la Banque du Ghana, le secteur bancaire se renforce : moins de prêts non remboursés, plus de dépôts et des taux de crédit en baisse.",
+   "details": "Fin octobre 2026, la part des prêts non performants est descendue à 13,1 %, contre 19,5 % un an plus tôt ; hors catégorie « pertes », elle n'est que de 3,3 %. Le ratio de solvabilité atteint 18,5 %, au-dessus du minimum réglementaire de 13 %. L'actif total des banques s'élève à 512,9 milliards de GH¢ (+21,2 % sur un an), les dépôts progressent de 22,5 % et les prêts de 36,7 %. Le taux débiteur moyen est tombé à 15,79 % en octobre, et le taux de référence du Ghana est à 8,77 % en décembre. Une échéance d'eurobond de 590 millions de dollars tombe en janvier 2027.",
+   "figures": [
+    "Prêts non performants : 13,1 % (19,5 % un an avant)",
+    "Solvabilité : 18,5 % (minimum 13 %)",
+    "Taux débiteur moyen : 15,79 % en octobre",
+    "Taux de référence du Ghana : 8,77 % en décembre"
+   ],
+   "sources": [
+    {
+     "label": "MyJoyOnline (28/12)",
+     "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/"
     }
    ]
   },
@@ -366,7 +407,7 @@
  ],
  "gold": {
   "asOf": "2026-12-28",
-  "spot": 3585.69,
+  "spot": 3595.43,
   "prevClose": 3639.6,
   "weekAgo": 3620.03,
   "monthAgo": 3654.4,
@@ -773,7 +814,7 @@
    "GHS": 12.035,
    "XOF": 613.33
   },
-  "fxNote": "EUR/USD : 1,0695 (BCE, 24/12) · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,035 GH¢ (25 et 26/12 fériés) · 1 € = 655,957 F CFA"
+  "fxNote": "EUR/USD : 1,0695 (BCE, 24/12) · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,035 GH¢ (25 et 28/12 fériés au Ghana) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
@@ -794,7 +835,7 @@
   {
    "icon": "📉",
    "title": "Lundi : l'once retombe sous 3 600 $ à la reprise",
-   "text": "Après une clôture à 3 639,60 $ le 25 décembre, l'or perdait 1,3 % lundi matin (3 592,51 $ à 4 h 13 GMT) et environ 1,5 % plus tard sur MetalCharts. Dollar ferme et prises de bénéfices dans un marché peu liquide accentuent le mouvement. Depuis janvier, l'or cède plus de 16 % : sa pire année depuis 2013.",
+   "text": "Après une clôture à 3 639,60 $ le 25 décembre, l'or perdait 1,3 % lundi matin (3 592,51 $ à 4 h 13 GMT) et s'échangeait encore vers 3 595 $ en fin d'après-midi sur MetalCharts (−1,2 %). Dollar ferme et prises de bénéfices dans un marché peu liquide accentuent le mouvement. Depuis janvier, l'or cède plus de 16 % : sa pire année depuis 2013.",
    "src": [
     [
      "MetalCharts",
@@ -803,6 +844,10 @@
     [
      "Reuters via Ghanamma (28/12)",
      "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
+    ],
+    [
+     "ANC Stock Investments (28/12)",
+     "https://ancstockinvestments.com/blog/2026/12/28/gold-price-falls-1-3-percent-fed-hike-bets/"
     ]
    ]
   },
