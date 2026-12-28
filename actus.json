@@ -1,370 +1,300 @@
 {
- "updatedAt": "2026-12-27T18:50:00",
+ "updatedAt": "2026-12-28T06:51:00",
  "news": [
   {
-   "id": "fr-credit-immo-dec-2026",
-   "zone": "france",
-   "cat": "Crédit",
-   "date": "2026-12-20",
-   "title": "Crédit immobilier : 3,80 % en moyenne sur 20 ans en décembre",
-   "summary": "Les taux des prêts immobiliers continuent de grimper légèrement en décembre, selon le courtier Pretto, sans flambée.",
-   "details": "Pretto relève des taux moyens de 3,59 % sur 15 ans, 3,80 % sur 20 ans et 3,91 % sur 25 ans en décembre. La hausse par rapport à novembre va de 0,03 à 0,06 point selon la durée. Les taux montent chaque trimestre depuis janvier. Le taux de l'OAT à 10 ans, qui avait dépassé 5 % en octobre, oscille entre 4,70 % et 4,90 %. La hausse des taux de la BCE du 17 décembre entretient la pression pour début 2027.",
-   "figures": [
-    "15 ans : 3,59 % · 20 ans : 3,80 % · 25 ans : 3,91 %",
-    "+0,03 à +0,06 point sur un mois",
-    "OAT 10 ans : entre 4,70 % et 4,90 %"
-   ],
-   "sources": [
-    {
-     "label": "Pretto (20/12)",
-     "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
-    }
-   ]
-  },
-  {
-   "id": "fr-bilan-2026-annee-noire",
+   "id": "fr-insee-conjoncture-dec-2026",
    "zone": "france",
    "cat": "Conjoncture",
-   "date": "2026-12-21",
-   "title": "Bilan 2026 : crise énergétique, taux longs record et recul du PIB pour l'économie française",
-   "summary": "Une dépêche AFP dresse le bilan d'une année difficile : PIB en baisse sur deux des trois premiers trimestres, inflation remontée jusqu'à 3,4 % en octobre et taux à 10 ans au plus haut depuis 2002.",
-   "details": "Selon ce bilan de fin d'année, l'activité a reculé de 0,1 % au premier trimestre 2026, stagné au deuxième puis baissé de 0,2 % au troisième, après une croissance de 0,9 % en 2025. La prévision de croissance annuelle a été divisée par plus de deux début décembre. L'inflation, à 0,3 % en janvier, est montée à 1,7 % en mars puis a culminé à 3,4 % en octobre, dans le sillage de la crise énergétique. Le gazole a dépassé 2,38 € le litre en avril et atteint 2,39 € en septembre. Côté financement de l'État, le taux d'emprunt à dix ans a touché 5,14 % fin octobre, un niveau inédit depuis 2002.",
+   "date": "2026-12-16",
+   "title": "Insee : croissance de 0,2 % en 2026 et inflation autour de 3 % jusqu'en février",
+   "summary": "Dans sa note de conjoncture de décembre, l'Insee voit une économie quasi à l'arrêt, une inflation qui reflue lentement et un chômage en hausse d'ici mi-2027.",
+   "details": "L'Insee estime la croissance du PIB à 0,2 % pour 2026, après 0,9 % en 2025. Après un recul de 0,2 % au 3e trimestre, l'activité rebondirait de 0,3 % au 4e, puis progresserait de 0,1 % par trimestre au premier semestre 2027. L'inflation, montée à 3,4 % en octobre puis redescendue à 2,8 % en novembre, resterait proche de 3 % jusqu'en février avant de revenir à 2,5 % en juin 2027. Le pouvoir d'achat reculerait de 0,1 % en 2026 et le chômage passerait de 8,2 % à 8,5 % d'ici juin 2027.",
    "figures": [
-    "PIB : −0,1 % au T1, 0 % au T2, −0,2 % au T3 2026",
-    "Inflation : pic à 3,4 % en octobre (0,3 % en janvier)",
-    "Taux à 10 ans : 5,14 % fin octobre, record depuis 2002",
-    "Gazole : jusqu'à 2,39 €/l en septembre"
+    "PIB 2026 : +0,2 % (après +0,9 % en 2025)",
+    "Inflation : 2,8 % en novembre, 2,5 % prévu en juin 2027",
+    "Chômage : 8,5 % attendu en juin 2027",
+    "Pouvoir d'achat 2026 : −0,1 %"
    ],
    "sources": [
     {
-     "label": "AFP via The Times of Israel (21/12/2026)",
-     "url": "https://fr.timesofisrael.com/crise-energetique-dette-et-recession-2026-annee-noire-pour-leconomie-francaise/amp/"
+     "label": "Insee – Note de conjoncture (16/12)",
+     "url": "https://www.insee.fr/fr/statistiques/fichier/9204521/ndc-dec-2026.pdf"
     }
    ]
   },
   {
-   "id": "fr-changements-janvier-2027",
+   "id": "fr-livret-a-fevrier-2027",
    "zone": "france",
-   "cat": "Budget des ménages",
-   "date": "2026-12-22",
-   "title": "1er janvier 2027 : retraites +1,8 %, gaz +3,9 %, timbre plus cher",
-   "summary": "Plusieurs changements touchent le budget des ménages au 1er janvier : revalorisation des pensions de base, hausse du prix repère du gaz et nouveaux tarifs postaux.",
-   "details": "Les retraites de base seront revalorisées de 1,8 %, selon la version finale du budget de la Sécurité sociale pour 2027. Le prix repère du gaz passe de 206,26 à 214,37 €/MWh, soit environ 12 € TTC de plus par facture en moyenne d'après Service-Public ; les offres à prix fixe ne bougent pas. La lettre verte de 20 g passe de 2,02 à 2,17 €. Le plafond de la Sécurité sociale augmente de 1,74 %, à 4 075 € par mois. Les chèques énergie seront envoyés à partir du 14 janvier, et le budget de MaPrimeRénov' recule de 30 %, à 1,8 milliard d'euros.",
+   "cat": "Épargne",
+   "date": "2026-12-11",
+   "title": "Livret A : la formule pointe vers 2,5 % ou 2,6 % au 1er février 2027",
+   "summary": "Avec une inflation confirmée à 2,8 % en novembre, le calcul réglementaire ferait remonter le Livret A, aujourd'hui à 1,7 %. Le taux sera fixé en janvier.",
+   "details": "L'Insee a confirmé le 11 décembre une inflation de 2,8 % sur un an en novembre (2,9 % en première estimation). Le Livret A et le LDDS rapportent 1,7 % et le LEP 2,5 % depuis le 1er août 2026, jusqu'au 31 janvier 2027. Appliquée aux derniers chiffres, la formule donnerait 2,5 % ou 2,6 % pour le Livret A et 3,0 % ou 3,1 % pour le LEP au 1er février. Il s'agit d'une projection : les chiffres de décembre ne sont pas encore connus et la décision officielle tombe en janvier.",
    "figures": [
-    "Retraites de base : +1,8 %",
-    "Prix repère du gaz : 214,37 €/MWh (+3,9 %)",
-    "Lettre verte 20 g : 2,17 € (contre 2,02 €)",
-    "MaPrimeRénov' : 1,8 Md€ (−30 %)"
+    "Livret A actuel : 1,7 % · LEP : 2,5 %",
+    "Projection au 1er février : 2,5–2,6 % (Livret A)",
+    "Projection LEP : 3,0–3,1 %",
+    "Inflation de novembre : 2,8 %"
    ],
    "sources": [
     {
-     "label": "MoneyVox (22/12)",
-     "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
+     "label": "Selectra (mis à jour le 11/12)",
+     "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
     }
    ]
   },
   {
-   "id": "gh-cedi-12-04-noel",
-   "zone": "ghana",
-   "cat": "Cédi",
-   "date": "2026-12-24",
-   "title": "Cédi : le dollar à 12,04 GH¢ au taux interbancaire la veille de Noël",
-   "summary": "Le cédi a continué de céder du terrain face au dollar en décembre ; dans les bureaux de change, le dollar se vendait 12,65 GH¢ le 24 décembre.",
-   "details": "Le 24 décembre, le taux interbancaire de la Banque du Ghana s'établissait à 12,03 GH¢ à l'achat et 12,04 GH¢ à la vente pour 1 $, à 12,85 GH¢ pour 1 € et à 15,35 GH¢ pour 1 £. Dans les bureaux de change, le dollar se vendait autour de 12,65 GH¢. La semaine du 14 au 21 décembre, le dollar était passé de 11,84 à 12,00 GH¢ au taux de vente interbancaire, soit une hausse de 1,35 %. Les 25 et 26 décembre sont fériés au Ghana.",
-   "figures": [
-    "1 $ = 12,03–12,04 GH¢ (BoG, 24/12)",
-    "1 € = 12,85 GH¢ · 1 £ = 15,35 GH¢",
-    "Bureaux de change : 1 $ ≈ 12,65 GH¢ à la vente"
-   ],
-   "sources": [
-    {
-     "label": "Modern Ghana (24/12)",
-     "url": "https://www.modernghana.com/news/1556478/cedi-trades-at-gh1265-on-forex-market-gh1204.html"
-    },
-    {
-     "label": "Ghana Business News (22/12)",
-     "url": "https://www.ghanabusinessnews.com/2026/12/22/cedi-weakens-against-dollar-steady-against-pound-euro/"
-    }
-   ]
-  },
-  {
-   "id": "gh-tbill-sous-souscrit",
-   "zone": "ghana",
-   "cat": "Dette",
+   "id": "fr-smic-pass-2027",
+   "zone": "france",
+   "cat": "Salaires",
    "date": "2026-12-21",
-   "title": "Bons du Trésor : l'État n'obtient que 48 % de son objectif et le réduit à 4,19 milliards de GH¢",
-   "summary": "L'adjudication du 18 décembre a attiré moins d'offres que prévu ; les rendements à court terme restent sous l'inflation.",
-   "details": "Lors de l'adjudication du 18 décembre, le Trésor ghanéen visait 5,41 milliards de GH¢. Il a reçu 3,92 milliards d'offres et en a accepté 2,58 milliards, soit environ 47,7 % de l'objectif. Le rendement moyen du bon à 91 jours est de 4,83 %, celui à 182 jours de 6,10 % et celui à 364 jours de 9,94 %. L'objectif de l'adjudication suivante a été abaissé à 4,19 milliards de GH¢. Avec une inflation de 5,4 % en novembre, le bon à 91 jours offre un rendement réel négatif.",
+   "title": "Paie 2027 : Smic à 12,51 € brut de l'heure et plafond de la Sécu relevé à 4 075 €",
+   "summary": "Le Smic a été revalorisé de 1,6 % au 1er décembre 2026. Au 1er janvier, le plafond mensuel de la Sécurité sociale passe de 4 005 € à 4 075 €.",
+   "details": "Depuis le 1er décembre 2026, le Smic horaire brut s'élève à 12,51 €, contre 12,31 € auparavant, soit 1 897,35 € brut par mois pour 35 heures. Au 21 décembre, aucune nouvelle revalorisation n'était annoncée pour le 1er janvier 2027. Le plafond de la Sécurité sociale, qui sert à calculer plusieurs cotisations et prestations, passe à 4 075 € par mois et 224 € par jour en 2027. Le plafond journalier d'utilisation des titres-restaurant reste à 25 €.",
    "figures": [
-    "Objectif : 5,41 Md GH¢ · accepté : 2,58 Md",
-    "91 jours : 4,83 % · 364 jours : 9,94 %",
+    "Smic : 12,51 € brut/heure (+1,6 %)",
+    "Smic mensuel brut : 1 897,35 €",
+    "Plafond Sécu 2027 : 4 075 €/mois",
+    "Titres-restaurant : 25 €/jour"
+   ],
+   "sources": [
+    {
+     "label": "RH Mag (21/12)",
+     "url": "https://rhmag.fr/2026/12/21/ce-qui-change-au-1er-janvier-2027/"
+    }
+   ]
+  },
+  {
+   "id": "gh-deficit-dette-2026",
+   "zone": "ghana",
+   "cat": "Budget",
+   "date": "2026-12-25",
+   "title": "Ghana : déficit public d'environ 1 % du PIB sur dix mois, bien sous l'objectif de 3 %",
+   "summary": "Le Ghana tient ses finances publiques : déficit limité, excédent primaire et remboursements de dette anticipés, mais 111 milliards de GH¢ d'échéances intérieures arrivent.",
+   "details": "Sur janvier–octobre 2026, le déficit budgétaire est estimé à environ 1 % du PIB, contre un objectif de 3 %, avec un excédent primaire de 1,24 % du PIB. Un eurobond de 700 millions de dollars a été remboursé par anticipation le 2 juillet, et un rachat de titres intérieurs a réglé 12,6 milliards de GH¢ en novembre. La dette publique atteignait 759,2 milliards de GH¢ fin octobre, soit 47,5 % du PIB. Fitch (B) et Moody's (B3) ont relevé la note du pays cette année. Environ 111 milliards de GH¢ de dette intérieure seront à rembourser sur les deux prochaines années.",
+   "figures": [
+    "Déficit janv.–oct. : ≈ 1 % du PIB (objectif 3 %)",
+    "Dette publique : 47,5 % du PIB fin octobre",
+    "Échéances intérieures : 111 Md GH¢ sur 2 ans",
     "Inflation de novembre : 5,4 %"
    ],
    "sources": [
     {
-     "label": "Rio Times (21/12)",
-     "url": "https://riotimesonline.com/ghana-treasury-bill-auction-undersubscribed-december-2026"
-    },
-    {
-     "label": "Ghanamma (18/12)",
-     "url": "https://www.ghanamma.com/2026/12/18/91-day-treasury-bill-rate-falls-below-inflation-at-4-76/"
+     "label": "GhanaWeb (25/12)",
+     "url": "https://ghanaweb.com/GhanaHomePage/business/Ghana-maintains-low-fiscal-deficit-pays-debts-ahead-of-schedule-2067531"
     }
    ]
   },
   {
-   "id": "gh-cocobod-benefice-8md",
+   "id": "gh-cedi-24-decembre",
+   "zone": "ghana",
+   "cat": "Cédi",
+   "date": "2026-12-24",
+   "title": "Cédi : 1 $ = 12,035 GH¢ et 1 € = 12,848 GH¢ au taux interbancaire avant Noël",
+   "summary": "Dernier taux de la Banque du Ghana avant les fêtes : le dollar se négocie autour de 12,03–12,04 GH¢ sur le marché interbancaire.",
+   "details": "Le 24 décembre, la Banque du Ghana affichait le dollar à 12,0290 GH¢ à l'achat et 12,0410 GH¢ à la vente, soit une moyenne de 12,035. L'euro ressortait à 12,848 GH¢ en moyenne et la livre sterling à 15,347 GH¢. Les banques commerciales et les bureaux de change pratiquent des taux différents, en général moins favorables. Le prochain taux officiel est attendu ce lundi après la pause de Noël.",
+   "figures": [
+    "USD : 12,0350 GH¢ (moyenne interbancaire)",
+    "EUR : 12,8481 GH¢",
+    "GBP : 15,3471 GH¢"
+   ],
+   "sources": [
+    {
+     "label": "Pulse Ghana (24/12)",
+     "url": "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
+    }
+   ]
+  },
+  {
+   "id": "gh-factures-electricite-eau",
+   "zone": "ghana",
+   "cat": "Prix",
+   "date": "2026-12-25",
+   "title": "Électricité : en janvier 2027, la facture des ménages sera environ 38 % au-dessus de mai 2025",
+   "summary": "Avec la hausse de 3,80 % prévue au 1er janvier, l'électricité aura nettement augmenté en moins de deux ans, malgré une inflation tombée à 5,4 %.",
+   "details": "Une tribune publiée sur GhanaWeb retrace les décisions tarifaires du régulateur PURC depuis mai 2025 : +14,75 % en mai 2025, +9,86 % en janvier 2026, une baisse en avril 2026, puis +3,49 % en juillet. Les hausses annoncées pour le 1er janvier 2027 sont de 3,80 % pour l'électricité et 2,35 % pour l'eau. Selon l'auteur, la facture d'électricité des ménages sera alors environ 38 % au-dessus de son niveau d'avant mai 2025, et celle d'eau environ 21 % au-dessus. L'inflation, elle, est tombée à 5,4 % en novembre.",
+   "figures": [
+    "1er janvier 2027 : électricité +3,80 %, eau +2,35 %",
+    "Électricité : ≈ +38 % vs avant mai 2025",
+    "Eau : ≈ +21 %",
+    "Inflation de novembre : 5,4 %"
+   ],
+   "sources": [
+    {
+     "label": "GhanaWeb – tribune (25/12)",
+     "url": "https://ghanaweb.com/GhanaHomePage/features/The-economy-is-good-so-why-are-our-bills-going-up-2067533"
+    }
+   ]
+  },
+  {
+   "id": "gh-cacao-recolte-2026-27",
    "zone": "ghana",
    "cat": "Cacao",
    "date": "2026-12-22",
-   "title": "COCOBOD affiche 8 milliards de GH¢ de bénéfice pour la campagne 2024/25",
-   "summary": "Les comptes déposés à la Bourse d'Accra montrent un net redressement de l'office du cacao, porté par des prix de vente bien plus élevés.",
-   "details": "Pour l'exercice clos le 30 septembre 2025, COCOBOD affiche un bénéfice net de 8,02 milliards de GH¢, contre une perte de 6,83 milliards un an plus tôt. Son chiffre d'affaires a bondi à 48,54 milliards de GH¢, contre 15,45 milliards. L'office a vendu 627 937 tonnes de cacao, en hausse de 37 %, à un prix moyen de 5 175 $ la tonne. Ses dettes financières ont reculé à 14,63 milliards de GH¢ et ses fonds propres sont redevenus positifs, à 5,31 milliards.",
+   "title": "Cacao : Afreximbank prévoit une récolte ghanéenne en baisse de 13 %, à 650 000 tonnes",
+   "summary": "Maladies et mauvaise météo pèseraient sur la campagne 2026/27 au Ghana comme en Côte d'Ivoire, alors qu'un fort El Niño menace.",
+   "details": "Dans son bulletin des matières premières de décembre, Afreximbank prévoit une production ghanéenne de 650 000 tonnes en 2026/27, contre 750 000 tonnes la campagne précédente. La récolte principale ivoirienne tomberait à environ 1,2 million de tonnes, contre 1,5 million. Le cacao cotait autour de 5 440 $ la tonne à New York lors de la rédaction du bulletin. Un épisode El Niño potentiellement parmi les plus forts depuis 70 ans menace les plantations, et le règlement européen contre la déforestation entre en vigueur le 30 décembre 2026.",
    "figures": [
-    "Bénéfice net : 8,02 Md GH¢ (perte de 6,83 Md avant)",
-    "Chiffre d'affaires : 48,54 Md GH¢",
-    "627 937 t vendues à 5 175 $/t en moyenne"
+    "Ghana 2026/27 : 650 000 t (−13 %)",
+    "Côte d'Ivoire : ≈ 1,2 Mt (contre 1,5 Mt)",
+    "Cacao à New York : ≈ 5 440 $/t",
+    "Règlement UE déforestation : 30/12/2026"
    ],
    "sources": [
     {
-     "label": "Ghanamma (22/12)",
-     "url": "https://www.ghanamma.com/2026/12/22/cocobod-profit-hits-gh%c2%a28bn-in-accounts-filed-with-gse/"
+     "label": "News Ghana (22/12)",
+     "url": "https://newsghana.com.gh/afreximbank-ghana-cocoa-crop-forecast/"
+    }
+   ]
+  },
+  {
+   "id": "gh-carburants-2027-comac",
+   "zone": "ghana",
+   "cat": "Carburants",
+   "date": "2026-12-18",
+   "title": "Carburants : le COMAC s'attend à de nouvelles baisses à la pompe en 2027",
+   "summary": "Le gazole a nettement baissé dans la 2e fenêtre de décembre ; l'essence est quasi stable. Le COMAC prévoit encore des baisses en 2027.",
+   "details": "Pour la période du 16 au 31 décembre, l'autorité NPA a fixé des prix planchers de 12,44 GH¢ le litre d'essence (+18 pesewas), 15,97 GH¢ pour le gazole (−1,15 GH¢) et 13,07 GH¢ le kilo de GPL. Le 16 décembre, Star Oil affichait l'essence à 12,77 GH¢ et le gazole à 16,97 GH¢. Le président du COMAC, Gabriel Kumi, anticipe de nouvelles baisses à l'entrée en 2027, sans avancer de chiffre. La dépréciation du cédi (12,07 GH¢ pour 1 $) a limité la baisse.",
+   "figures": [
+    "Plancher essence : 12,44 GH¢/L",
+    "Plancher gazole : 15,97 GH¢/L (−1,15)",
+    "GPL : 13,07 GH¢/kg",
+    "Star Oil : essence 12,77 · gazole 16,97 GH¢"
+   ],
+   "sources": [
+    {
+     "label": "Adom Online (18/12)",
+     "url": "https://www.adomonline.com/fuel-prices-to-fall-further-in-2027-comac-chairman/"
+    }
+   ]
+  },
+  {
+   "id": "ng-naira-reserves-dec",
+   "zone": "afrique",
+   "cat": "Nigeria",
+   "date": "2026-12-26",
+   "title": "Nigeria : le naira recule malgré les ventes de dollars de la banque centrale",
+   "summary": "Le naira a perdu environ 1,3 % en décembre et les réserves ont fondu d'environ 2 milliards de dollars en trois semaines.",
+   "details": "Le naira est passé de 1 382 à 1 399,50 pour 1 $ entre le 1er et le 21 décembre au taux officiel, après un plus bas de 1 405 le 15 décembre. Sur le marché parallèle, le dollar s'échangeait entre 1 530 et 1 540 nairas le 21 décembre. Les réserves brutes sont tombées de 53,49 à environ 51,50 milliards de dollars, alors que la banque centrale a augmenté ses ventes de dollars de 18 %, à 2,9 milliards en novembre. En cause : des importations en hausse de 21,5 % au 3e trimestre et des entrées de devises en baisse de 29 % en novembre.",
+   "figures": [
+    "Taux officiel : 1 399,50 ₦/$ le 21/12",
+    "Marché parallèle : 1 530–1 540 ₦/$",
+    "Réserves : ≈ 51,5 Md$ (contre 53,49)",
+    "Ventes de dollars de la CBN : 2,9 Md$ en novembre"
+   ],
+   "sources": [
+    {
+     "label": "Nairametrics (26/12)",
+     "url": "https://nairametrics.com/2026/12/26/why-the-naira-is-depreciating-despite-cbn-interventions/"
     },
     {
-     "label": "GhanaWeb (23/12)",
-     "url": "https://www.ghanaweb.com/GhanaHomePage/business//COCOBOD-bounces-back-with-GH-8-02-billion-profit-in-2025-2067299"
+     "label": "Legit.ng (24/12)",
+     "url": "https://www.legit.ng/business-economy/economy/1748465-cbn-crashes-usd-naira-records-second-december-gain-fx-trading-hits-highest-levels/"
     }
    ]
   },
   {
-   "id": "gh-goldbod-prix-fetes",
-   "zone": "ghana",
-   "cat": "Or",
-   "date": "2026-12-21",
-   "title": "GoldBod gèle ses prix d'achat de l'or pendant les fêtes",
-   "summary": "Le Ghana Gold Board applique un prix unique sur plusieurs jours fériés, en suivant le calendrier de la LBMA à Londres.",
-   "details": "Selon une note de GoldBod du 21 décembre, le prix du matin publié le 24 décembre s'applique aux achats d'or des 24, 25 et 28 décembre. Le prix du matin du 31 décembre vaudra aussi pour le 1er janvier. Les cotations normales du matin et de l'après-midi reprendront le lundi 4 janvier 2027. La LBMA ne publie pas de prix de référence les 25 et 28 décembre ni le 1er janvier.",
+   "id": "cedeao-eco-2027-2030",
+   "zone": "afrique",
+   "cat": "CEDEAO",
+   "date": "2026-12-14",
+   "title": "Monnaie ECO : la CEDEAO confirme un lancement progressif entre 2027 et 2030",
+   "summary": "Au sommet d'Abuja, les chefs d'État ont maintenu le calendrier de la monnaie unique ouest-africaine, en commençant par les huit pays de l'UEMOA.",
+   "details": "Réunis le 13 décembre à Abuja, les dirigeants de la CEDEAO ont réaffirmé un passage à l'ECO étalé sur 2027–2030, présenté comme réaliste et graduel. Les huit États de l'UEMOA, qui utilisent le franc CFA, basculeraient en premier. Les autres pays, dont le Ghana et le Nigeria, rejoindraient l'ECO au fur et à mesure qu'ils respectent les critères de convergence. La future Banque centrale ouest-africaine, un système de paiement commun et un fonds de stabilisation restent en préparation, sans date fixée.",
    "figures": [
-    "Prix du 24/12 appliqué les 24, 25 et 28 décembre",
-    "Prix du 31/12 appliqué aussi le 1er janvier",
-    "Reprise normale : 4 janvier 2027"
+    "Calendrier : 2027–2030",
+    "Premiers concernés : 8 pays de l'UEMOA",
+    "Sommet d'Abuja : 13 décembre 2026"
    ],
    "sources": [
     {
-     "label": "Citi Newsroom (22/12)",
-     "url": "https://www.citinewsroom.com/2026/12/goldbod-adjusts-gold-pricing-schedule-for-christmas-new-year-holidays/"
+     "label": "Sika Finance (14/12)",
+     "url": "https://www.sikafinance.com/marches/eco-la-cedeao-reaffirme-le-cap-dun-lancement-progressif-de-sa-monnaie-unique-entre-2027-et-2030_66328"
+    }
+   ]
+  },
+  {
+   "id": "bceao-taux-dec-2026",
+   "zone": "afrique",
+   "cat": "UEMOA",
+   "date": "2026-12-09",
+   "title": "BCEAO : taux directeur maintenu à 3 %, croissance de 6 % attendue en 2026 dans l'UEMOA",
+   "summary": "La banque centrale des huit pays du franc CFA d'Afrique de l'Ouest laisse ses taux inchangés, avec une inflation toujours basse.",
+   "details": "Lors de sa dernière réunion de l'année, le 2 décembre à Dakar, le Comité de politique monétaire de la BCEAO a maintenu son principal taux à 3 % et le guichet de prêt marginal à 5 %, niveaux en vigueur depuis le 16 mars 2026. La croissance de l'Union a atteint 5,8 % au 3e trimestre et est attendue à 6,0 % sur l'année, contre 6,5 % en 2025. L'inflation est remontée à 1,5 % au 3e trimestre et ressortirait à 1,1 % en moyenne en 2026, dans la cible de 1 à 3 %.",
+   "figures": [
+    "Taux directeur : 3,00 % (inchangé)",
+    "Croissance UEMOA 2026 : 6,0 %",
+    "Inflation moyenne 2026 : 1,1 %",
+    "Crédit à l'économie : +5,8 % fin septembre"
+   ],
+   "sources": [
+    {
+     "label": "Les Afriques (09/12)",
+     "url": "https://lesafriques.com/2026/12/bceao-maintient-taux-directeurs-3-5-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "id": "fed-hausse-janvier-minutes",
+   "zone": "monde",
+   "cat": "Fed",
+   "date": "2026-12-28",
+   "title": "Fed : les marchés misent à 85 % sur une hausse des taux en janvier, compte rendu attendu le 30",
+   "summary": "Après la hausse du 9 décembre, les investisseurs anticipent un nouveau relèvement fin janvier, alimenté par une inflation sous-jacente au plus haut depuis trois ans.",
+   "details": "La fourchette des taux de la Fed est de 4 % à 4,25 % depuis la hausse d'un quart de point du 9 décembre. Selon l'outil FedWatch du CME, le marché voyait le 28 décembre 85 % de chances d'une nouvelle hausse en janvier et 62,6 % de chances d'un relèvement cumulé d'un demi-point d'ici mars. L'indice PCE sous-jacent a atteint 3,4 % sur un an en novembre. Le compte rendu de la réunion de décembre, publié le 30 décembre, sera scruté.",
+   "figures": [
+    "Taux Fed : 4,00–4,25 %",
+    "Hausse en janvier : 85 % de probabilité",
+    "PCE sous-jacent : 3,4 % (novembre)",
+    "Compte rendu : 30 décembre"
+   ],
+   "sources": [
+    {
+     "label": "HK MoneyClub (28/12)",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/28/what-signals-will-fed-minutes-send-as-markets-bet-on-consecutive-rate-hikes-in-1q-2027/"
     },
     {
-     "label": "Rio Times (22/12)",
-     "url": "https://www.riotimesonline.com/ghana-goldbod-christmas-new-year-holiday-gold-price-notice/"
+     "label": "Reuters via Ghanamma (28/12)",
+     "url": "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
     }
    ]
   },
   {
-   "id": "gh-bog-priorites-2027",
-   "zone": "ghana",
-   "cat": "Banque du Ghana",
-   "date": "2026-12-21",
-   "title": "Banque du Ghana : cinq priorités annoncées pour 2027, dont la régulation des cryptoactifs",
-   "summary": "Le gouverneur Johnson Asiama a présenté les axes de la banque centrale pour 2027 : stabilité macroéconomique, solidité du secteur financier, finance numérique, technologie et gouvernance.",
-   "details": "Le gouverneur de la Banque du Ghana, Johnson Pandit Asiama, a détaillé ces orientations le 18 décembre lors du service d'action de grâce de l'institution à Accra. La banque entend poursuivre une politique monétaire prospective fondée sur les données pour garder les anticipations d'inflation ancrées. Elle prévoit une supervision plus étroite des banques (qualité des actifs, fonds propres, gouvernance, gestion des risques). Avec la SEC, elle doit mettre en œuvre la loi de 2025 sur les prestataires de services d'actifs virtuels (Act 1154), avec agrément et supervision de ces acteurs. Elle veut aussi renforcer l'analyse de données, l'intelligence artificielle et ses contrôles internes.",
-   "figures": [
-    "5 priorités pour 2027",
-    "Loi Act 1154 (2025) sur les actifs virtuels à mettre en œuvre avec la SEC",
-    "Annonce faite le 18/12/2026 à Accra"
-   ],
-   "sources": [
-    {
-     "label": "MyJoyOnline (21/12/2026)",
-     "url": "https://www.myjoyonline.com/bog-outlines-five-key-priorities-to-shape-ghanas-financial-and-economic-agenda-in-2027/"
-    }
-   ]
-  },
-  {
-   "id": "gh-purc-electricite-eau-2027",
-   "zone": "ghana",
-   "cat": "Prix / services publics",
-   "date": "2026-12-22",
-   "title": "Électricité +3,80 % et eau +2,35 % au Ghana à partir du 1er janvier 2027",
-   "summary": "Le régulateur PURC relève les tarifs du premier trimestre 2027, surtout à cause de la baisse du cédi.",
-   "details": "La Commission de régulation des services publics (PURC) a décidé le 22 décembre une hausse de 3,80 % de l'électricité et de 2,35 % de l'eau, applicable dès le 1er janvier 2027. Elle a revu son hypothèse de change de 11,5646 à 11,9760 GH¢ pour 1 $, soit une dépréciation de 3,56 %, et son hypothèse d'inflation de 4,97 % à 5,37 %. Selon le régulateur, le change explique environ 89 % du manque à gagner du secteur électrique. La légère baisse du coût du gaz (−2,01 %) a limité la hausse. Les tarifs n'avaient pas bougé au quatrième trimestre 2026.",
-   "figures": [
-    "Électricité : +3,80 % · eau : +2,35 % au 1er janvier 2027",
-    "Hypothèse de change : 11,9760 GH¢/$ (contre 11,5646)",
-    "Tranche sociale (0–30 kWh) : 93,35 pesewas/kWh (contre 89,93)"
-   ],
-   "sources": [
-    {
-     "label": "Rio Times (22/12)",
-     "url": "https://www.riotimesonline.com/ghana-purc-cedi-drives-january-electricity-tariff-rise"
-    },
-    {
-     "label": "Ghanamma (23/12)",
-     "url": "https://www.ghanamma.com/2026/12/23/another-utilities-hike-on-1-january-2027/"
-    }
-   ]
-  },
-  {
-   "id": "af-bceao-inflation-2-9",
-   "zone": "afrique",
-   "cat": "Inflation",
-   "date": "2026-12-21",
-   "title": "UEMOA : la BCEAO prévoit une inflation de 2,9 % sur un an en décembre",
-   "summary": "Les prix accélèrent en fin d'année dans l'Union monétaire ouest-africaine, mais l'inflation moyenne de 2026 resterait de 1,1 %.",
-   "details": "Dans sa note de conjoncture du 21 décembre, la BCEAO prévoit une inflation de 2,9 % sur un an en décembre 2026, après 2,4 % en octobre et 2,6 % attendus en novembre. Sur l'ensemble de 2026, la hausse moyenne des prix serait de 1,1 %, puis de 2,7 % en 2027. La banque centrale cite des difficultés d'approvisionnement en vivres, des carburants plus chers qui renchérissent le transport, et des pluies qui ont abîmé des récoltes.",
-   "figures": [
-    "Décembre 2026 : 2,9 % sur un an",
-    "Moyenne 2026 : 1,1 % · 2027 : 2,7 %",
-    "Octobre 2026 : 2,4 %"
-   ],
-   "sources": [
-    {
-     "label": "Afreeque (26/12)",
-     "url": "https://afreeque.com/fr/news/la-bceao-prevoit-2-9-d-inflation-en-decembre-1-1-sur-2026"
-    }
-   ]
-  },
-  {
-   "id": "af-senegal-fmi-2-1-milliards",
-   "zone": "afrique",
-   "cat": "FMI",
-   "date": "2026-12-21",
-   "title": "Sénégal : le FMI approuve un programme de 2,1 milliards de dollars sur 36 mois",
-   "summary": "Le conseil d'administration du FMI a validé une facilité élargie de crédit pour Dakar, avec un premier versement attendu avant fin 2026.",
-   "details": "Le 21 décembre, le FMI a approuvé un programme d'environ 2,1 milliards de dollars sur 36 mois en faveur du Sénégal. Un premier décaissement d'environ 371 millions de dollars (près de 227 milliards de FCFA) est attendu avant la fin de l'année. Le programme vise notamment l'assainissement des finances publiques, une gestion plus transparente et le retour à une dette soutenable. Le FMI a aussi accordé une dérogation pour les anciennes erreurs de déclaration de données financières.",
-   "figures": [
-    "Programme : ≈ 2,1 Md $ sur 36 mois",
-    "1er versement : ≈ 371 M$ (≈ 227 Md FCFA)",
-    "Approbation : 21 décembre 2026"
-   ],
-   "sources": [
-    {
-     "label": "Financial Afrik (22/12)",
-     "url": "https://www.financialafrik.com/2026/12/22/breaking-news-senegal-le-fmi-approuve-le-programme-de-21-milliards-de-dollars-sur-trois-ans/"
-    }
-   ]
-  },
-  {
-   "id": "af-senegal-ci-ecart-taux",
-   "zone": "afrique",
-   "cat": "Marchés",
-   "date": "2026-12-23",
-   "title": "UEMOA : le Sénégal emprunte à un an environ 4 points plus cher que la Côte d'Ivoire",
-   "summary": "Sur le marché régional de la dette, l'écart de taux entre Dakar et Abidjan s'est fortement creusé.",
-   "details": "Début décembre 2026, le rendement des titres à un an du Sénégal dépassait d'environ 400 points de base (4 points de pourcentage) celui de la Côte d'Ivoire. Au 4 décembre, les émissions brutes du Sénégal sur l'année atteignaient environ 12,9 % de son PIB. Ces titres ont été achetés surtout par des investisseurs du Sénégal (43,8 %), de Côte d'Ivoire (22,3 %) et du Togo (12,5 %).",
-   "figures": [
-    "Écart à un an : ≈ 400 points de base",
-    "Émissions brutes du Sénégal : ≈ 12,9 % du PIB",
-    "Investisseurs sénégalais : 43,8 % des achats"
-   ],
-   "sources": [
-    {
-     "label": "Dakaractu (23/12)",
-     "url": "https://www.dakaractu.com/Sur-le-marche-de-l-UEMOA-le-Senegal-emprunte-a-un-an-environ-quatre-points-plus-cher-que-la-Cote-d-Ivoire_a279552.html"
-    }
-   ]
-  },
-  {
-   "id": "naira-1403-decembre",
-   "zone": "afrique",
-   "cat": "Change",
-   "date": "2026-12-23",
-   "title": "Nigeria : le naira glisse à 1 403 pour 1 $, en recul de 21 nairas depuis début décembre",
-   "summary": "La monnaie nigériane s'affaiblit sur le marché officiel des changes alors que les réserves de change baissent.",
-   "details": "Le 22 décembre, le naira a terminé à 1 403 pour 1 $ sur le marché officiel (NFEM), contre 1 399,50 la veille. Depuis le 1er décembre, où il cotait 1 382, il a perdu 21 nairas, soit environ 1,5 %. Entre le 1er et le 10 décembre, les réserves de change brutes ont reculé d'environ 1,06 milliard de dollars.",
-   "figures": [
-    "1 $ = 1 403 nairas (22/12)",
-    "−21 nairas (≈ −1,5 %) depuis le 1er décembre",
-    "Réserves brutes : ≈ −1,06 Md $ du 1er au 10/12"
-   ],
-   "sources": [
-    {
-     "label": "Nairametrics (23/12)",
-     "url": "https://nairametrics.com/2026/12/23/naira-depreciates-to-n1403-as-currency-loses-n21-in-december/"
-    }
-   ]
-  },
-  {
-   "id": "mo-brent-90-80-ormuz",
+   "id": "petrole-brent-28-dec",
    "zone": "monde",
    "cat": "Pétrole",
-   "date": "2026-12-24",
-   "title": "Pétrole : le Brent à 90,80 $ à Noël, malgré de nouvelles attaques de navires près d'Ormuz",
-   "summary": "Le baril de Brent a fini la semaine en légère hausse ; les marchés pétroliers étaient fermés le 25 décembre.",
-   "details": "Jeudi 24 décembre, le Brent a gagné 0,7 % à 90,80 $ le baril, tandis que le WTI américain a reculé de 0,44 % à 80,93 $. Sur la semaine, le Brent progresse de 0,9 % et le WTI recule de 0,4 %. L'Organisation maritime internationale a recensé 183 incidents dans le détroit d'Ormuz au 24 décembre. Un pétrolier a été touché par un projectile au large d'Oman jeudi, et un méthanier qatari avait été visé plus tôt dans la semaine.",
+   "date": "2026-12-28",
+   "title": "Pétrole : le Brent remonte à 91,1 $ malgré la piste de pourparlers États-Unis–Iran",
+   "summary": "Les risques sur l'offre au Moyen-Orient l'emportent ce lundi matin sur l'espoir d'une négociation directe entre Washington et Téhéran.",
+   "details": "Lundi matin, le Brent gagnait 0,3 %, à 91,1 $ le baril, et le WTI 0,3 %, à 81,2 $. Les cours avaient d'abord reculé après des informations selon lesquelles Washington cherchait des discussions directes avec Téhéran, qui n'a pas répondu. De nouvelles attaques de pétroliers près d'Oman et les tensions entre l'Arabie saoudite et les Houthis soutiennent les prix. À l'inverse, la reprise des exportations du Golfe, la hausse des stocks américains et l'excédent d'offre attendu en 2027 limitent la hausse.",
    "figures": [
-    "Brent : 90,80 $ (+0,7 %) · WTI : 80,93 $ (−0,44 %)",
-    "Brent sur la semaine : +0,9 %",
-    "183 incidents maritimes à Ormuz (OMI)"
+    "Brent : 91,1 $ (+0,3 %)",
+    "WTI : 81,2 $ (+0,3 %)"
    ],
    "sources": [
     {
-     "label": "The National (25/12)",
-     "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+     "label": "HDFC Sky (28/12)",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
     }
    ]
   },
   {
-   "id": "mo-wall-street-noel-sp500",
-   "zone": "monde",
-   "cat": "Bourses",
-   "date": "2026-12-24",
-   "title": "Wall Street : le S&P 500 gagne 1,8 % sur la semaine de Noël, aidé par la trêve États-Unis–Chine",
-   "summary": "Deuxième semaine de hausse d'affilée pour les grands indices américains, sans retrouver le record d'octobre.",
-   "details": "Lors de la séance écourtée du 24 décembre, le S&P 500 a pris 0,71 % à 7 430,93 points, et le Dow Jones 0,86 % à 50 539,15. Sur la semaine, le S&P 500 progresse de 1,8 %, porté notamment par la prolongation de six mois, jusqu'au 10 juillet 2027, de la trêve commerciale entre Washington et Pékin. L'indice reste environ 5 % sous son record du 6 octobre. Le taux américain à 10 ans tourne autour de 5 %. Prochain rendez-vous : le compte rendu de la réunion de la Fed des 8 et 9 décembre, attendu le 30 décembre.",
-   "figures": [
-    "S&P 500 : 7 430,93 (+1,8 % sur la semaine)",
-    "Dow Jones : 50 539,15 · Nasdaq : 25 187,15",
-    "Taux US à 10 ans : environ 5,02 %"
-   ],
-   "sources": [
-    {
-     "label": "BBN Times (24/12)",
-     "url": "https://www.bbntimes.com/financial/s-p-500-rises-0-71-to-7-430-93-on-christmas-eve-as-us-china-truce-opens-the-santa-claus-rally-window"
-    },
-    {
-     "label": "Ouinex (27/12)",
-     "url": "https://ouinex.com/en/blog/forex-finance-news/markets-week-in-review-27-december-2026"
-    }
-   ]
-  },
-  {
-   "id": "mo-us-pce-novembre-3-4",
-   "zone": "monde",
-   "cat": "États-Unis",
-   "date": "2026-12-23",
-   "title": "États-Unis : l'inflation sous-jacente PCE grimpe à 3,4 %, plus haut depuis 2023",
-   "summary": "L'indice d'inflation préféré de la Fed ralentit en novembre, mais sa composante hors énergie et alimentation accélère.",
-   "details": "En novembre, l'indice des prix PCE a progressé de 3,8 % sur un an, après 3,9 % en octobre. Hors alimentation et énergie, la hausse atteint 3,4 %, contre 3,3 %, son plus haut niveau depuis novembre 2023. Les dépenses de consommation ont augmenté de 0,4 % sur le mois et les revenus de 0,3 %. La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre ; sa prochaine décision est attendue le 27 janvier.",
-   "figures": [
-    "PCE : 3,8 % sur un an (3,9 % en octobre)",
-    "PCE sous-jacent : 3,4 %, plus haut depuis 2023",
-    "Prochaine décision de la Fed : 27 janvier"
-   ],
-   "sources": [
-    {
-     "label": "Stock Analysis (23/12)",
-     "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
-    }
-   ]
-  },
-  {
-   "id": "mo-or-pire-annee-depuis-2013",
+   "id": "or-baisse-lundi-28-dec",
    "zone": "monde",
    "cat": "Or",
-   "date": "2026-12-24",
-   "title": "Or : vers sa plus forte baisse annuelle depuis 2013, plombé par les hausses de taux de la Fed",
-   "summary": "L'once d'or recule de plus de 15 % sur l'année et de 35 % depuis son record de fin janvier, les marchés anticipant de nouvelles hausses de taux aux États-Unis.",
-   "details": "Le 24 décembre, l'or au comptant gagnait 0,3 %, à 3 633,64 $ l'once, aidé par un dollar plus faible, mais restait en baisse de 0,6 % sur la semaine, en route pour un troisième repli hebdomadaire. Depuis le début de l'année, le métal perd plus de 15,7 %, sa pire performance annuelle depuis 2013, et il est 35,1 % sous son record de fin janvier (5 594,82 $). Les opérateurs estimaient à 85 % la probabilité d'une hausse de taux de 0,25 point par la Fed en janvier, et à environ 63 % celle d'une autre en mars. La banque Julius Baer prévoit malgré tout 4 300 $ dans trois mois.",
+   "date": "2026-12-28",
+   "title": "Or : chute de plus de 1 % lundi, sous 3 600 $, sur fond de hausse des taux attendue",
+   "summary": "L'once recule à la reprise des marchés après Noël et reste en route pour sa pire année depuis 2013.",
+   "details": "Lundi matin, l'or au comptant perdait 1,3 %, à 3 592,51 $ l'once, à 4 h 13 GMT, selon Reuters. Les paris sur une hausse des taux de la Fed en janvier, un dollar ferme et des prises de bénéfices dans un marché peu actif pèsent sur le métal. L'or a enchaîné trois semaines de baisse, perd plus de 13 % sur le trimestre et plus de 16 % depuis janvier. L'argent cédait 1,6 %, à 41,75 $.",
    "figures": [
-    "Or au comptant : 3 633,64 $/once (24/12, mi-séance)",
-    "Sur 2026 : −15,7 %",
-    "−35,1 % depuis le record de 5 594,82 $",
-    "Hausse de la Fed en janvier : 85 % de probabilité (CME FedWatch)"
+    "Or : 3 592,51 $ (−1,3 %) à 4 h 13 GMT",
+    "Depuis janvier : plus de −16 %",
+    "Argent : 41,75 $ (−1,6 %)"
    ],
    "sources": [
     {
-     "label": "Khaleej Times / Reuters (24/12)",
-     "url": "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
+     "label": "Reuters via Ghanamma (28/12)",
+     "url": "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
     },
     {
      "label": "MetalCharts",
@@ -373,74 +303,74 @@
    ]
   },
   {
-   "id": "co-soldes-hiver-2027",
+   "id": "bce-hausse-2-75",
+   "zone": "monde",
+   "cat": "BCE",
+   "date": "2026-12-18",
+   "title": "BCE : taux de dépôt relevé à 2,75 %, inflation prévue à 3,1 % en 2027",
+   "summary": "La BCE a relevé ses taux d'un quart de point le 17 décembre pour contrer une inflation encore à 3,7 % en novembre dans la zone euro.",
+   "details": "Le 17 décembre, la Banque centrale européenne a porté son taux de dépôt à 2,75 %, son taux de refinancement à 2,90 % et son taux de prêt marginal à 3,15 %. L'inflation de la zone euro a ralenti à 3,7 % en novembre, après 4 % en octobre, mais reste loin de l'objectif de 2 %. Les nouvelles projections tablent sur 3,1 % en 2027, 2,3 % en 2028 et 2,0 % en 2029. Ces hausses se répercutent sur les taux des crédits en France.",
+   "figures": [
+    "Taux de dépôt : 2,75 % (+0,25)",
+    "Inflation zone euro : 3,7 % en novembre",
+    "Projection 2027 : 3,1 %"
+   ],
+   "sources": [
+    {
+     "label": "Europe Business News (18/12)",
+     "url": "https://europe-business-news.com/18/12/2026/taux-bce-hausse-decembre-2026-taux-depot/"
+    }
+   ]
+  },
+  {
+   "id": "noel-depenses-europe-mastercard",
    "zone": "conso",
-   "cat": "Soldes",
+   "cat": "Fêtes",
+   "date": "2026-12-21",
+   "title": "Noël : +3,1 % de dépenses en France, +3,4 % en Europe selon Mastercard",
+   "summary": "Le Mastercard Economics Institute prévoit des dépenses des fêtes en hausse en Europe, portées par le Royaume-Uni et la Tchéquie ; la France est un peu sous la moyenne.",
+   "details": "Sur la période du 1er novembre au 26 décembre, les dépenses de consommation progresseraient de 3,4 % en moyenne dans neuf pays européens par rapport à 2025. Le Royaume-Uni et la Tchéquie mènent (+4,5 %), devant l'Espagne, la Hongrie et la Pologne (+4 %), tandis que l'Italie (+2,9 %) et l'Allemagne (+2,5 %) ferment la marche. En France, la hausse serait de 3,1 %, avec des ventes en ligne en progression d'environ 5 %. Ces chiffres ne tiennent pas compte de l'inflation.",
+   "figures": [
+    "Europe : +3,4 %",
+    "France : +3,1 % (en ligne ≈ +5 %)",
+    "Royaume-Uni et Tchéquie : +4,5 %",
+    "Allemagne : +2,5 %"
+   ],
+   "sources": [
+    {
+     "label": "Euronews (21/12)",
+     "url": "https://fr.euronews.com/2026/12/21/les-europeens-devraient-augmenter-leurs-depenses-de-noel-de-34-en-2026"
+    }
+   ]
+  },
+  {
+   "id": "noel-commerces-volumes-baisse",
+   "zone": "conso",
+   "cat": "Commerce",
    "date": "2026-12-23",
-   "title": "Soldes d'hiver 2027 : départ le 6 janvier, pour cinq semaines au lieu de quatre",
-   "summary": "Un arrêté du 22 décembre allonge exceptionnellement les soldes d'hiver d'une semaine, jusqu'au 9 février 2027.",
-   "details": "En France métropolitaine, les soldes d'hiver débuteront le mercredi 6 janvier 2027 à 8 h et se termineront le mardi 9 février. Elles dureront cinq semaines au lieu des quatre habituelles. La Meurthe-et-Moselle, la Meuse, la Moselle, les Vosges et la Guadeloupe démarrent dès le samedi 2 janvier. Saint-Pierre-et-Miquelon commencera le 20 janvier.",
+   "title": "Noël 2026 : ventes en grande distribution en baisse de 3,5 % en volume avant les fêtes",
+   "summary": "Le rebond de fin d'année n'est pas venu dans les magasins : la dernière enquête Circana avant Noël montre un net recul des ventes.",
+   "details": "Selon Circana, les ventes ont reculé de 3,5 % en volume et de 3,9 % en valeur lors de la dernière semaine mesurée avant Noël, après une petite hausse début décembre. Les produits frais coûtaient 9,5 % de plus en novembre qu'un an plus tôt. CCI France estime que les commerçants ont perdu 40 % de leur chiffre d'affaires le 19 décembre, jour de mobilisation contre la vie chère. En Auvergne-Rhône-Alpes, les ménages prévoyaient 549 € de budget pour les fêtes, plus qu'en 2025 mais moins qu'en 2024.",
    "figures": [
-    "Début : mercredi 6 janvier 2027 à 8 h",
-    "Fin : mardi 9 février 2027",
-    "Départ le 2 janvier en Lorraine (4 départements) et en Guadeloupe"
+    "Ventes : −3,5 % en volume, −3,9 % en valeur",
+    "Produits frais : +9,5 % sur un an",
+    "19 décembre : −40 % de chiffre d'affaires (CCI)"
    ],
    "sources": [
     {
-     "label": "Mediaterranee (23/12)",
-     "url": "https://www.mediaterranee.com/2332026-les-soldes-dhiver-2027-dureront-cinq-semaines-jusquau-9-fevrier.html"
-    }
-   ]
-  },
-  {
-   "id": "co-boxing-day-uk",
-   "zone": "conso",
-   "cat": "Royaume-Uni",
-   "date": "2026-12-24",
-   "title": "Royaume-Uni : les dépenses du Boxing Day attendues en baisse de 2,1 %",
-   "summary": "Les Britanniques devraient dépenser 3,73 milliards de livres le 26 décembre, selon une prévision du site VoucherCodes.",
-   "details": "VoucherCodes prévoit 3,73 milliards de livres de dépenses le jour du Boxing Day, en recul de 2,1 % sur un an, pour 22,9 millions d'acheteurs (15,1 millions en magasin, 7,8 millions en ligne). Entre Noël et la Saint-Sylvestre, les dépenses atteindraient 14,03 milliards de livres, en baisse de 0,8 %. Le panier moyen par foyer reculerait de près de 6 livres, à 474,72 livres. Ce sont des prévisions, pas des ventes constatées.",
-   "figures": [
-    "Boxing Day : 3,73 Md £ prévus (−2,1 %)",
-    "22,9 millions d'acheteurs attendus",
-    "Du 25 au 31 décembre : 14,03 Md £ (−0,8 %)"
-   ],
-   "sources": [
-    {
-     "label": "Business Matters (24/12)",
-     "url": "https://bmmagazine.co.uk/news/boxing-day-spending-2026-forecast-uk-retailers/"
-    }
-   ]
-  },
-  {
-   "id": "co-ventes-fetes-usa-5-7",
-   "zone": "conso",
-   "cat": "Fêtes de fin d'année",
-   "date": "2026-12-22",
-   "title": "États-Unis : ventes des fêtes en hausse de 5,7 %, tirées par l'électronique et le web",
-   "summary": "Entre le 1er novembre et le 20 décembre, les ventes au détail américaines hors automobile et carburant ont progressé de 5,7 % sur un an, selon Mastercard SpendingPulse.",
-   "details": "Le commerce en ligne a bondi de 13,7 %, contre 2,9 % pour les magasins physiques. L'électronique et les logiciels forment la catégorie la plus dynamique (+18,4 %), loin devant l'habillement (+3 %) et la bijouterie (+1 %) ; la restauration progresse de 6 %. Le mois de novembre a profité d'un Cyber Monday tombé ce mois-là (+6,6 %). Ces chiffres ne sont pas corrigés de l'inflation.",
-   "figures": [
-    "Ventes des fêtes : +5,7 % sur un an",
-    "En ligne : +13,7 % · magasins : +2,9 %",
-    "Électronique et logiciels : +18,4 %",
-    "Non corrigé de l'inflation"
-   ],
-   "sources": [
-    {
-     "label": "Business Wire – Mastercard (22/12)",
-     "url": "https://www.businesswire.com/news/home/20261222042301/en/Mastercard-SpendingPulse-U.S.-Holiday-Retail-Sales-Rise-5.7-Fueled-by-Strong-Tech-Spending"
+     "label": "Acteur éco (23/12)",
+     "url": "https://acteureco.fr/consommation-baisse-noel-2026-commerces-auvergne-rhone-alpes/"
     }
    ]
   }
  ],
  "gold": {
-  "asOf": "2026-12-25",
-  "spot": 3639.6,
-  "prevClose": 3636.86,
-  "weekAgo": 3655.01,
-  "monthAgo": 3581.41,
-  "yearAgo": 4479.53,
+  "asOf": "2026-12-28",
+  "spot": 3585.69,
+  "prevClose": 3639.6,
+  "weekAgo": 3620.03,
+  "monthAgo": 3654.4,
+  "yearAgo": 4523.58,
   "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
@@ -839,120 +769,116 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   "fx": {
-   "EUR": 0.9342,
+   "EUR": 0.935,
    "GHS": 12.035,
-   "XOF": 612.81
+   "XOF": 613.33
   },
-  "fxNote": "EUR/USD : 1,0704 le 25/12 (Rio Times) · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,03–12,04 GH¢ (Modern Ghana ; 25 et 26/12 fériés) · 1 € = 655,957 F CFA"
+  "fxNote": "EUR/USD : 1,0695 (BCE, 24/12) · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,035 GH¢ (25 et 26/12 fériés) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
-   "icon": "🎄",
-   "title": "L'or à 3 640 $ à Noël, en route pour une 3e semaine de baisse",
-   "text": "Le 25 décembre, dans un marché très calme, l'once a clôturé à 3 639,60 $ (MetalCharts), contre 3 636,86 $ la veille. Le 24, l'or reculait d'environ 0,6 % sur la semaine, sa troisième baisse hebdomadaire d'affilée. Il cote environ 35 % sous son record de fin janvier et a perdu près de 16 % depuis le début de l'année.",
+   "icon": "🏦",
+   "title": "La Fed devrait encore relever ses taux en janvier",
+   "text": "Après la hausse du 9 décembre (4–4,25 %), le marché voit 85 % de chances d'un nouveau tour de vis fin janvier. Des taux plus élevés rendent l'or, qui ne verse aucun intérêt, moins attractif. Le compte rendu de la Fed, publié le 30 décembre, peut faire bouger les cours.",
+   "src": [
+    [
+     "HK MoneyClub (28/12)",
+     "https://www.hkmoneyclub.com/en/2026/12/28/what-signals-will-fed-minutes-send-as-markets-bet-on-consecutive-rate-hikes-in-1q-2027/"
+    ],
+    [
+     "Reuters via Ghanamma (28/12)",
+     "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
+    ]
+   ]
+  },
+  {
+   "icon": "📉",
+   "title": "Lundi : l'once retombe sous 3 600 $ à la reprise",
+   "text": "Après une clôture à 3 639,60 $ le 25 décembre, l'or perdait 1,3 % lundi matin (3 592,51 $ à 4 h 13 GMT) et environ 1,5 % plus tard sur MetalCharts. Dollar ferme et prises de bénéfices dans un marché peu liquide accentuent le mouvement. Depuis janvier, l'or cède plus de 16 % : sa pire année depuis 2013.",
    "src": [
     [
      "MetalCharts",
      "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "Khaleej Times (24/12)",
-     "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
+     "Reuters via Ghanamma (28/12)",
+     "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
     ]
    ]
   },
   {
-   "icon": "🏦",
-   "title": "Les paris sur de nouvelles hausses de taux de la Fed pèsent",
-   "text": "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre. Les marchés voient environ 85 % de chances d'une nouvelle hausse en janvier et 63 % d'une autre en mars, et le rendement américain à 10 ans dépasse 5 %. Des taux plus élevés rendent l'or, qui ne rapporte pas d'intérêts, moins attractif.",
+   "icon": "💵",
+   "title": "Un dollar ferme rend l'or plus cher hors des États-Unis",
+   "text": "Comme l'or se négocie en dollars, un billet vert solide pèse sur la demande des acheteurs étrangers. En Inde, la baisse des prix attire toutefois des particuliers, tandis que la Chine reste calme avant ses fêtes.",
    "src": [
     [
-     "Khaleej Times (24/12)",
-     "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
+     "Reuters via Ghanamma (28/12)",
+     "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
+    ]
+   ]
+  },
+  {
+   "icon": "🌍",
+   "title": "Banques centrales et géopolitique, soutiens de fond",
+   "text": "Le scénario 2027 du World Gold Council, cité par VuFine, suppose des risques géopolitiques élevés et des achats des banques centrales supérieurs à leur moyenne décennale d'environ 700 tonnes par an. Les tensions au Moyen-Orient maintiennent aussi le pétrole au-dessus de 90 $.",
+   "src": [
+    [
+     "VuFine (28/12)",
+     "https://vufine.com/gold-price-today-december-28-2026/"
     ],
     [
-     "Rio Times (26/12)",
-     "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
-    ]
-   ]
-  },
-  {
-   "icon": "📈",
-   "title": "Une inflation sous-jacente américaine à 3,4 %",
-   "text": "L'indice PCE sous-jacent a atteint 3,4 % sur un an en novembre, son plus haut depuis 2023, même si l'inflation totale a ralenti à 3,8 %. Ces chiffres entretiennent les attentes de resserrement de la Fed.",
-   "src": [
-    [
-     "Stock Analysis (23/12)",
-     "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
-    ]
-   ]
-  },
-  {
-   "icon": "🛢️",
-   "title": "Tensions dans le détroit d'Ormuz",
-   "text": "Les attaques de navires se poursuivent près d'Ormuz (183 incidents recensés par l'OMI). Le Brent a fini à 90,80 $ le 24 décembre. Ces tensions soutiennent la demande de valeur refuge, mais un pétrole cher alimente aussi l'inflation et donc les hausses de taux.",
-   "src": [
-    [
-     "The National (25/12)",
-     "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
-    ]
-   ]
-  },
-  {
-   "icon": "🤝",
-   "title": "Trêve commerciale prolongée et dollar en léger repli",
-   "text": "La prolongation jusqu'au 10 juillet 2027 de la trêve commerciale entre Washington et Pékin a coïncidé avec un dollar en recul d'environ 0,3 % le 24 décembre, ce qui rend l'or un peu moins cher pour les acheteurs hors des États-Unis.",
-   "src": [
-    [
-     "Al Jazeera (24/12)",
-     "https://aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-    ],
-    [
-     "Khaleej Times (24/12)",
-     "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
+     "HDFC Sky (28/12)",
+     "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
     ]
    ]
   }
  ],
  "goldGhana": [
   {
-   "icon": "🗓️",
-   "title": "GoldBod fige ses prix d'achat pendant les fêtes",
-   "text": "Le prix du matin du 24 décembre s'applique aux achats des 24, 25 et 28 décembre, et celui du 31 décembre vaudra aussi le 1er janvier. Les cotations normales reprennent le 4 janvier 2027, en phase avec le calendrier de la LBMA.",
+   "icon": "🇬🇭",
+   "title": "L'or, premier pilier des exportations ghanéennes",
+   "text": "De janvier à août 2026, les recettes d'exportation d'or ont progressé de 33 %, à 14,9 milliards de dollars, soit environ deux tiers des exportations. Elles ont toutefois ralenti en juillet–août (−15 % sur un an), après la reprise des achats d'or domestique par GoldBod et la baisse des cours.",
    "src": [
     [
-     "Citi Newsroom (22/12)",
-     "https://www.citinewsroom.com/2026/12/goldbod-adjusts-gold-pricing-schedule-for-christmas-new-year-holidays/"
-    ],
-    [
-     "Rio Times (22/12)",
-     "https://www.riotimesonline.com/ghana-goldbod-christmas-new-year-holiday-gold-price-notice/"
+     "GhanaWeb (18/12)",
+     "https://www.ghanaweb.com/GhanaHomePage/business/Gold-has-carried-Ghana-through-the-oil-shock-the-harder-test-begins-now-2066607"
     ]
    ]
   },
   {
-   "icon": "📊",
-   "title": "Le cédi au-delà de 12 GH¢ pour 1 $",
-   "text": "Le taux interbancaire de la Banque du Ghana atteignait 12,03–12,04 GH¢ pour 1 $ le 24 décembre, contre 11,84 GH¢ le 14 décembre. Dans les bureaux de change, le dollar se vendait autour de 12,65 GH¢.",
+   "icon": "🏛️",
+   "title": "La Banque du Ghana détient 25,2 tonnes d'or",
+   "text": "Le stock d'or de la banque centrale est passé de 18,6 tonnes fin 2025 à 25,2 tonnes, pour environ 3,6 milliards de dollars, soit près d'un tiers des réserves brutes. Ces réserves atteignaient 12 milliards de dollars fin septembre, environ 4,5 mois d'importations.",
    "src": [
     [
-     "Modern Ghana (24/12)",
-     "https://www.modernghana.com/news/1556478/cedi-trades-at-gh1265-on-forex-market-gh1204.html"
-    ],
-    [
-     "Ghana Business News (22/12)",
-     "https://www.ghanabusinessnews.com/2026/12/22/cedi-weakens-against-dollar-steady-against-pound-euro/"
+     "GhanaWeb (18/12)",
+     "https://www.ghanaweb.com/GhanaHomePage/business/Gold-has-carried-Ghana-through-the-oil-shock-the-harder-test-begins-now-2066607"
     ]
    ]
   },
   {
-   "icon": "💵",
-   "title": "Les ventes de dollars de GoldBod contestées",
-   "text": "L'ancien ministre Mohammed Amin Adam reproche à GoldBod de vendre aux banques des dollars issus de l'or à un taux qu'il fixe lui-même, sous le marché, ce qui créerait un troisième taux de change. Le 7 décembre, l'écart entre bureaux de change (12,55 GH¢) et interbancaire (11,82 GH¢) atteignait 6,2 %. GoldBod, la Banque du Ghana et le FMI n'avaient pas répondu publiquement au 11 décembre.",
+   "icon": "💱",
+   "title": "GoldBod, principal fournisseur de dollars aux banques",
+   "text": "Depuis octobre, GoldBod a remplacé les enchères de devises de la Banque du Ghana. En décembre, il avait déjà vendu 370 millions de dollars aux banques au 9 décembre pour soutenir le cédi, qui s'échangeait à 12,035 GH¢ pour 1 $ le 24 décembre.",
    "src": [
     [
-     "Rio Times (11/12)",
-     "https://www.riotimesonline.com/ghana-goldbod-dollar-sales-imf-adam"
+     "3News (09/12)",
+     "https://3news.com/business/goldbod-120m-dollar-sales-banks-cedi"
+    ],
+    [
+     "Pulse Ghana (24/12)",
+     "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
+    ]
+   ]
+  },
+  {
+   "icon": "⛏️",
+   "title": "Orpaillage : des milliards de recettes, peu pour réparer les dégâts",
+   "text": "L'or artisanal vendu via GoldBod a rapporté environ 12 milliards de dollars de janvier à septembre 2026. Mais le budget 2027 ne consacre que 0,52 % des dépenses aux ministères des Ressources naturelles et de l'Environnement, alors que l'orpaillage illégal a dégradé forêts, rivières et plus de 100 000 acres de cacao.",
+   "src": [
+    [
+     "Citi Newsroom (02/12)",
+     "https://www.citinewsroom.com/2026/12/ghana-earns-billions-from-gold-it-spends-pesewas-on-the-damage/"
     ]
    ]
   }
@@ -963,125 +889,147 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   [
-   "Khaleej Times (24/12)",
-   "https://www.khaleejtimes.com/business/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns"
+   "MetalCharts 2025 (cours d'il y a un an)",
+   "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
-   "Rio Times (26/12)",
-   "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+   "Reuters via Ghanamma (28/12)",
+   "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
   ],
   [
-   "Modern Ghana – taux BoG du 24/12",
-   "https://www.modernghana.com/news/1556478/cedi-trades-at-gh1265-on-forex-market-gh1204.html"
+   "VuFine (28/12)",
+   "https://vufine.com/gold-price-today-december-28-2026/"
   ],
   [
-   "Citi Newsroom – prix GoldBod des fêtes",
-   "https://www.citinewsroom.com/2026/12/goldbod-adjusts-gold-pricing-schedule-for-christmas-new-year-holidays/"
+   "HK MoneyClub – Fed (28/12)",
+   "https://www.hkmoneyclub.com/en/2026/12/28/what-signals-will-fed-minutes-send-as-markets-bet-on-consecutive-rate-hikes-in-1q-2027/"
   ],
   [
-   "Rio Times – ventes de dollars de GoldBod",
-   "https://www.riotimesonline.com/ghana-goldbod-dollar-sales-imf-adam"
+   "BCE via Pound Sterling Live – EUR/USD",
+   "https://www.poundsterlinglive.com/data/currencies/eur-pairs/EURUSD-exchange-rate/history/2026"
   ],
   [
-   "The National – pétrole du 24/12",
-   "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+   "Pulse Ghana – taux BoG du 24/12",
+   "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
   ],
   [
-   "Stock Analysis – PCE de novembre",
-   "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+   "GhanaWeb – or et réserves (18/12)",
+   "https://www.ghanaweb.com/GhanaHomePage/business/Gold-has-carried-Ghana-through-the-oil-shock-the-harder-test-begins-now-2066607"
+  ],
+  [
+   "3News – ventes de dollars de GoldBod",
+   "https://3news.com/business/goldbod-120m-dollar-sales-banks-cedi"
+  ],
+  [
+   "Citi Newsroom – orpaillage",
+   "https://www.citinewsroom.com/2026/12/ghana-earns-billions-from-gold-it-spends-pesewas-on-the-damage/"
+  ],
+  [
+   "HDFC Sky – pétrole (28/12)",
+   "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
   ]
  ],
  "coinPremiums": {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-28",
   "items": {
    "nap20": {
     "buy": [
-     -1.4,
-     2.8
-    ],
-    "sell": [
-     -5.3,
-     -1.4
-    ]
-   },
-   "vreneli": {
-    "buy": [
-     2.3,
-     5.0
-    ],
-    "sell": [
-     -5.3,
-     2.3
-    ]
-   },
-   "pesos50": {
-    "buy": [
-     -2.3,
+     -0.9,
      3.0
     ],
     "sell": [
-     -3.0,
-     -2.3
-    ]
-   },
-   "usd20": {
-    "buy": [
-     -1.9,
-     4.5
-    ],
-    "sell": [
-     -3.1,
-     -1.9
-    ]
-   },
-   "souv": {
-    "buy": [
-     0.6,
-     6.0
-    ],
-    "sell": [
-     -3.2,
-     0.6
-    ]
-   },
-   "kru1": {
-    "buy": [
-     3.8,
-     4.6
-    ],
-    "sell": [
-     -3.0,
-     4.6
+     -2.3,
+     -0.9
     ]
    },
    "nap10": {
     "buy": [
-     14.3,
-     18.2
+     12.6,
+     18.0
     ],
     "sell": [
-     -6.1,
-     14.3
+     -4.7,
+     12.6
+    ]
+   },
+   "vreneli": {
+    "buy": [
+     3.7,
+     5.0
+    ],
+    "sell": [
+     -2.3,
+     3.7
     ]
    },
    "unionlatine": {
     "buy": [
-     1.7,
-     8.1
+     3.1,
+     8.0
     ],
     "sell": [
-     -5.3,
-     1.7
+     -3.9,
+     3.1
     ]
    },
-   "usd5": {
+   "tunisie20": {
     "buy": [
-     10.0,
-     10.5
+     7.1,
+     7.1
     ],
     "sell": [
-     -2.8,
-     10.5
+     -4.7,
+     -4.7
+    ]
+   },
+   "souv": {
+    "buy": [
+     3.2,
+     6.0
+    ],
+    "sell": [
+     -3.0,
+     3.2
+    ]
+   },
+   "demisouv": {
+    "buy": [
+     5.2,
+     7.0
+    ],
+    "sell": [
+     -1.8,
+     5.2
+    ]
+   },
+   "kru1": {
+    "buy": [
+     3.0,
+     5.2
+    ],
+    "sell": [
+     -3.0,
+     5.2
+    ]
+   },
+   "pesos50": {
+    "buy": [
+     2.0,
+     3.5
+    ],
+    "sell": [
+     -3.0,
+     2.0
+    ]
+   },
+   "usd20": {
+    "buy": [
+     1.0,
+     4.5
+    ],
+    "sell": [
+     -1.9,
+     1.0
     ]
    },
    "usd10": {
@@ -1090,48 +1038,38 @@
      5.5
     ],
     "sell": [
-     -3.1,
-     -3.1
+     -1.9,
+     -1.9
+    ]
+   },
+   "usd5": {
+    "buy": [
+     10.0,
+     12.0
+    ],
+    "sell": [
+     -1.3,
+     12.0
     ]
    },
    "florins10": {
     "buy": [
-     4.9,
+     4.1,
      6.1
     ],
     "sell": [
-     -3.1,
-     4.9
-    ]
-   },
-   "tunisie20": {
-    "buy": [
-     7.0,
-     7.0
-    ],
-    "sell": [
-     -6.1,
-     -6.1
+     -3.0,
+     4.1
     ]
    },
    "mark20": {
     "buy": [
-     1.3,
-     5.0
+     2.7,
+     5.1
     ],
     "sell": [
-     -3.4,
-     1.3
-    ]
-   },
-   "demisouv": {
-    "buy": [
-     3.8,
-     7.1
-    ],
-    "sell": [
-     -3.2,
-     3.8
+     -2.0,
+     2.7
     ]
    }
   },
