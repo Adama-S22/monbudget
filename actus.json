@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T06:55:00",
+ "updatedAt": "2026-12-29T19:05:00",
  "news": [
   {
    "id": "fr-budget-2027-conseil-constit",
@@ -154,23 +154,23 @@
    ]
   },
   {
-   "id": "gh-deficit-dette-2026",
+   "id": "gh-liquidite-noel-2026",
    "zone": "ghana",
-   "cat": "Budget",
-   "date": "2026-12-25",
-   "title": "Ghana : déficit public d'environ 1 % du PIB sur dix mois, bien sous l'objectif de 3 %",
-   "summary": "Le Ghana tient ses finances publiques : déficit limité, excédent primaire et remboursements de dette anticipés, mais 111 milliards de GH¢ d'échéances intérieures arrivent.",
-   "details": "Sur janvier–octobre 2026, le déficit budgétaire est estimé à environ 1 % du PIB, contre un objectif de 3 %, avec un excédent primaire de 1,24 % du PIB. Un eurobond de 700 millions de dollars a été remboursé par anticipation le 2 juillet, et un rachat de titres intérieurs a réglé 12,6 milliards de GH¢ en novembre. La dette publique atteignait 759,2 milliards de GH¢ fin octobre, soit 47,5 % du PIB. Fitch (B) et Moody's (B3) ont relevé la note du pays cette année. Environ 111 milliards de GH¢ de dette intérieure seront à rembourser sur les deux prochaines années.",
+   "cat": "Conjoncture",
+   "date": "2026-12-28",
+   "title": "Ghana : beaucoup d'argent en circulation, mais des commerçants à la peine pour Noël",
+   "summary": "La masse monétaire progresse de plus de 20 % sur un an, mais les revenus réels des ménages reculent et les marchés tournent au ralenti pendant les fêtes.",
+   "details": "Selon l'Accra Street Journal, la masse monétaire au sens large (M2+) a augmenté de 20,5 % sur un an, à 423,4 milliards de GH¢ en octobre, d'après les données de la Banque du Ghana. Plusieurs denrées de base ont baissé en novembre sur un an (maïs −28,1 %, riz local −12,9 %), mais la tomate fraîche a presque doublé. L'inflation était de 5,4 % en novembre, tirée par les services (11,6 %) et les transports (14,4 %). Fitch Solutions prévoit une baisse du revenu disponible réel des ménages de 1,4 % en 2026 et de 3,1 % en 2027. Le taux directeur a été abaissé à 11 % en novembre.",
    "figures": [
-    "Déficit janv.–oct. : ≈ 1 % du PIB (objectif 3 %)",
-    "Dette publique : 47,5 % du PIB fin octobre",
-    "Échéances intérieures : 111 Md GH¢ sur 2 ans",
-    "Inflation de novembre : 5,4 %"
+    "M2+ : 423,4 Md GH¢ (+20,5 % sur un an, octobre)",
+    "Inflation de novembre : 5,4 % (services 11,6 %)",
+    "Revenu réel des ménages : −1,4 % en 2026 (prévision Fitch)",
+    "Taux directeur : 11 %"
    ],
    "sources": [
     {
-     "label": "GhanaWeb (25/12)",
-     "url": "https://ghanaweb.com/GhanaHomePage/business/Ghana-maintains-low-fiscal-deficit-pays-debts-ahead-of-schedule-2067531"
+     "label": "Accra Street Journal (28/12)",
+     "url": "https://accrastreetjournal.com/2026/12/28/ghanas-christmas-liquidity-paradox/"
     }
    ]
   },
@@ -202,7 +202,7 @@
    "date": "2026-12-24",
    "title": "Cédi : 1 $ = 11,93 GH¢ et 1 € = 12,77 GH¢ au dernier taux interbancaire de la Banque du Ghana",
    "summary": "Le taux de référence publié par la Banque du Ghana le 24 décembre reste le dernier disponible après la pause des fêtes ; le cédi a perdu du terrain face au dollar en décembre.",
-   "details": "Sur la page officielle de la Banque du Ghana, le dollar s'échangeait le 24 décembre à 11,9240 GH¢ à l'achat et 11,9360 GH¢ à la vente, soit 11,93 en moyenne ; l'euro ressortait à 12,7727 GH¢. Selon l'agence GNA, du 14 au 21 décembre, le taux de vente du dollar est passé de 11,84 à 12,00 GH¢, une hausse de 1,35 %, tandis que l'euro et la livre bougeaient à peine. Les banques et bureaux de change appliquent des taux différents, en général moins favorables. Sur l'année 2026, 3News chiffrait mi-décembre la baisse du cédi face au dollar à 12,7 %, après un bond de 40,7 % en 2025.",
+   "details": "Sur la page officielle de la Banque du Ghana, le dollar s'échangeait le 24 décembre à 11,9240 GH¢ à l'achat et 11,9360 GH¢ à la vente, soit 11,93 en moyenne ; l'euro ressortait à 12,7727 GH¢. Selon l'agence GNA, du 14 au 21 décembre, le taux de vente du dollar est passé de 11,84 à 12,00 GH¢, une hausse de 1,35 %, tandis que l'euro et la livre bougeaient à peine. Les banques et bureaux de change appliquent des taux différents, en général moins favorables. Sur l'année 2026, 3News chiffrait mi-décembre la baisse du cédi face au dollar à 12,7 %, après un bond de 40,7 % en 2025. Le député Gideon Boako estime que plus de 16 milliards de dollars ont été injectés sur le marché des changes en 2026, dont 3,3 milliards vendus aux banques par GoldBod d'août à décembre, sans empêcher la baisse ; la Banque du Ghana affirme suivre un cadre d'intervention publié.",
    "figures": [
     "USD : 11,93 GH¢ (moyenne interbancaire, 24/12)",
     "EUR : 12,77 GH¢",
@@ -220,6 +220,10 @@
     {
      "label": "3News (15/12)",
      "url": "https://3news.com/immersive/cedi-dollar-2026"
+    },
+    {
+     "label": "3News (24/12)",
+     "url": "https://3news.com/business/economy/boako-cedi-16bn-dollars-gold"
     }
    ]
   },
@@ -270,26 +274,6 @@
    ]
   },
   {
-   "id": "cedeao-eco-2027-2030",
-   "zone": "afrique",
-   "cat": "CEDEAO",
-   "date": "2026-12-14",
-   "title": "Monnaie ECO : la CEDEAO confirme un lancement progressif entre 2027 et 2030",
-   "summary": "Au sommet d'Abuja, les chefs d'État ont maintenu le calendrier de la monnaie unique ouest-africaine, en commençant par les huit pays de l'UEMOA.",
-   "details": "Réunis le 13 décembre à Abuja, les dirigeants de la CEDEAO ont réaffirmé un passage à l'ECO étalé sur 2027–2030, présenté comme réaliste et graduel. Les huit États de l'UEMOA, qui utilisent le franc CFA, basculeraient en premier. Les autres pays, dont le Ghana et le Nigeria, rejoindraient l'ECO au fur et à mesure qu'ils respectent les critères de convergence. La future Banque centrale ouest-africaine, un système de paiement commun et un fonds de stabilisation restent en préparation, sans date fixée.",
-   "figures": [
-    "Calendrier : 2027–2030",
-    "Premiers concernés : 8 pays de l'UEMOA",
-    "Sommet d'Abuja : 13 décembre 2026"
-   ],
-   "sources": [
-    {
-     "label": "Sika Finance (14/12)",
-     "url": "https://www.sikafinance.com/marches/eco-la-cedeao-reaffirme-le-cap-dun-lancement-progressif-de-sa-monnaie-unique-entre-2027-et-2030_66328"
-    }
-   ]
-  },
-  {
    "id": "fed-hausse-janvier-minutes",
    "zone": "monde",
    "cat": "Fed",
@@ -315,26 +299,27 @@
    ]
   },
   {
-   "id": "or-baisse-lundi-28-dec",
+   "id": "or-mardi-29-dec",
    "zone": "monde",
    "cat": "Or",
-   "date": "2026-12-28",
-   "title": "Or : chute de plus de 1 % lundi, sous 3 600 $, sur fond de hausse des taux attendue",
-   "summary": "L'once recule à la reprise des marchés après Noël et reste en route pour sa pire année depuis 2013.",
-   "details": "Lundi matin, l'or au comptant perdait 1,3 %, à 3 592,51 $ l'once, à 4 h 13 GMT, selon Reuters. Les paris sur une hausse des taux de la Fed en janvier, un dollar ferme et des prises de bénéfices dans un marché peu actif pèsent sur le métal. L'or a enchaîné trois semaines de baisse, perd plus de 13 % sur le trimestre et plus de 16 % depuis janvier. L'argent cédait 1,6 %, à 41,75 $.",
+   "date": "2026-12-29",
+   "title": "Or : rebond avorté mardi, l'once retombe vers 3 587 $ avant le compte rendu de la Fed",
+   "summary": "Le métal a d'abord profité d'achats à bon compte après sa chute de lundi, puis a rendu ses gains face à un dollar ferme et à des rendements élevés.",
+   "details": "Mardi matin, l'or au comptant gagnait 0,7 %, à 3 616,28 $ l'once vers 6 h 22 GMT, porté par des acheteurs de fin d'année. Le mouvement s'est inversé dans la journée : vers 14 h GMT, l'once était quasi stable à 3 587,25 $. Le marché attribue 82 % de chances à une hausse des taux de la Fed en janvier, ce qui pèse sur un actif sans rendement. Le compte rendu de la dernière réunion de la Fed est attendu mercredi 30 décembre. L'or perd plus de 16 % sur l'année, sa pire performance annuelle depuis 2013.",
    "figures": [
-    "Or : 3 592,51 $ (−1,3 %) à 4 h 13 GMT",
-    "Depuis janvier : plus de −16 %",
-    "Argent : 41,75 $ (−1,6 %)"
+    "Or : 3 587,25 $ vers 14 h GMT (quasi stable)",
+    "Plus haut du matin : 3 616,28 $ (+0,7 %)",
+    "Probabilité d'une hausse de la Fed en janvier : 82 %",
+    "Depuis janvier : plus de −16 %"
    ],
    "sources": [
     {
-     "label": "Reuters via Ghanamma (28/12)",
-     "url": "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
+     "label": "Reuters via Asharq Al-Awsat (29/12)",
+     "url": "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
     },
     {
-     "label": "MetalCharts",
-     "url": "https://metalcharts.org/xauusd-historical-data/2026"
+     "label": "Profile News (29/12)",
+     "url": "https://profilenews.com/en/gold-and-oil-prices-december-29-2026"
     }
    ]
   },
@@ -450,7 +435,7 @@
  ],
  "gold": {
   "asOf": "2026-12-29",
-  "spot": 3609.27,
+  "spot": 3587.25,
   "prevClose": 3590.87,
   "weekAgo": 3596.25,
   "monthAgo": 3654.4,
@@ -867,8 +852,12 @@
   {
    "icon": "🏦",
    "title": "La Fed devrait encore relever ses taux en janvier",
-   "text": "Après la hausse du 9 décembre (4–4,25 %), le marché voit 85 % de chances d'un nouveau tour de vis fin janvier. Des taux plus élevés rendent l'or, qui ne verse aucun intérêt, moins attractif. Le compte rendu de la Fed, publié le 30 décembre, peut faire bouger les cours.",
+   "text": "Après la hausse du 9 décembre (4–4,25 %), le marché voyait le 29 décembre 82 % de chances d'un nouveau tour de vis fin janvier. Des taux plus élevés rendent l'or, qui ne verse aucun intérêt, moins attractif. Le compte rendu de la Fed, publié le 30 décembre, peut faire bouger les cours.",
    "src": [
+    [
+     "Reuters via Asharq Al-Awsat (29/12)",
+     "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
+    ],
     [
      "HK MoneyClub (28/12)",
      "https://www.hkmoneyclub.com/en/2026/12/28/what-signals-will-fed-minutes-send-as-markets-bet-on-consecutive-rate-hikes-in-1q-2027/"
@@ -1015,6 +1004,10 @@
   [
    "Banque du Ghana – taux interbancaires",
    "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
+  ],
+  [
+   "Reuters via Asharq Al-Awsat (29/12)",
+   "https://english.aawsat.com/business/5358002-gold-rises-bargain-hunting-fed-minutes-focus"
   ]
  ],
  "coinPremiums": {
