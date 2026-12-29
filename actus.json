@@ -1,45 +1,28 @@
 {
- "updatedAt": "2026-12-28T18:58:00",
+ "updatedAt": "2026-12-29T06:55:00",
  "news": [
   {
-   "id": "fr-insee-conjoncture-dec-2026",
+   "id": "fr-budget-2027-conseil-constit",
    "zone": "france",
-   "cat": "Conjoncture",
-   "date": "2026-12-16",
-   "title": "Insee : croissance de 0,2 % en 2026 et inflation autour de 3 % jusqu'en février",
-   "summary": "Dans sa note de conjoncture de décembre, l'Insee voit une économie quasi à l'arrêt, une inflation qui reflue lentement et un chômage en hausse d'ici mi-2027.",
-   "details": "L'Insee estime la croissance du PIB à 0,2 % pour 2026, après 0,9 % en 2025. Après un recul de 0,2 % au 3e trimestre, l'activité rebondirait de 0,3 % au 4e, puis progresserait de 0,1 % par trimestre au premier semestre 2027. L'inflation, montée à 3,4 % en octobre puis redescendue à 2,8 % en novembre, resterait proche de 3 % jusqu'en février avant de revenir à 2,5 % en juin 2027. Le pouvoir d'achat reculerait de 0,1 % en 2026 et le chômage passerait de 8,2 % à 8,5 % d'ici juin 2027.",
+   "cat": "Budget",
+   "date": "2026-12-25",
+   "title": "Budget 2027 : adopté le 18 décembre, il attend le feu vert du Conseil constitutionnel",
+   "summary": "Les lois de finances et de financement de la Sécurité sociale pour 2027 sont votées mais pas encore promulguées ; le Conseil constitutionnel doit se prononcer avant la fin de l'année.",
+   "details": "Le Parlement a définitivement adopté le budget de l'État et celui de la Sécurité sociale le 18 décembre au soir, après le rejet des dernières motions de censure liées au 49.3. Les deux textes ont été transmis au Conseil constitutionnel : six saisines visent la loi de finances, dont une du Premier ministre lui-même, surtout pour des dispositions rétroactives, et trois la loi de Sécurité sociale. Pour s'appliquer dès le 1er janvier 2027, la loi de finances doit paraître au Journal officiel avant le 31 décembre. Parmi les mesures contestées : le plafonnement à 1 000 € de l'abattement de 10 % sur les pensions de retraite.",
    "figures": [
-    "PIB 2026 : +0,2 % (après +0,9 % en 2025)",
-    "Inflation : 2,8 % en novembre, 2,5 % prévu en juin 2027",
-    "Chômage : 8,5 % attendu en juin 2027",
-    "Pouvoir d'achat 2026 : −0,1 %"
+    "Adoption définitive : 18 décembre 2026",
+    "Saisines : 6 (budget de l'État) et 3 (Sécurité sociale)",
+    "Publication nécessaire avant le 31 décembre",
+    "Abattement retraites plafonné à 1 000 €"
    ],
    "sources": [
     {
-     "label": "Insee – Note de conjoncture (16/12)",
-     "url": "https://www.insee.fr/fr/statistiques/fichier/9204521/ndc-dec-2026.pdf"
-    }
-   ]
-  },
-  {
-   "id": "fr-livret-a-fevrier-2027",
-   "zone": "france",
-   "cat": "Épargne",
-   "date": "2026-12-11",
-   "title": "Livret A : la formule pointe vers 2,5 % ou 2,6 % au 1er février 2027",
-   "summary": "Avec une inflation confirmée à 2,8 % en novembre, le calcul réglementaire ferait remonter le Livret A, aujourd'hui à 1,7 %. Le taux sera fixé en janvier.",
-   "details": "L'Insee a confirmé le 11 décembre une inflation de 2,8 % sur un an en novembre (2,9 % en première estimation). Le Livret A et le LDDS rapportent 1,7 % et le LEP 2,5 % depuis le 1er août 2026, jusqu'au 31 janvier 2027. Appliquée aux derniers chiffres, la formule donnerait 2,5 % ou 2,6 % pour le Livret A et 3,0 % ou 3,1 % pour le LEP au 1er février. Il s'agit d'une projection : les chiffres de décembre ne sont pas encore connus et la décision officielle tombe en janvier.",
-   "figures": [
-    "Livret A actuel : 1,7 % · LEP : 2,5 %",
-    "Projection au 1er février : 2,5–2,6 % (Livret A)",
-    "Projection LEP : 3,0–3,1 %",
-    "Inflation de novembre : 2,8 %"
-   ],
-   "sources": [
+     "label": "Stéphane Larue (25/12)",
+     "url": "https://stephanelarue.com/budget-2027-au-25-decembre-aucune-des-deux-lois-n-est-encore-en-vigueur/"
+    },
     {
-     "label": "Selectra (mis à jour le 11/12)",
-     "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
+     "label": "Légifiscal (18/12)",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
     }
    ]
   },
@@ -65,22 +48,108 @@
    ]
   },
   {
-   "id": "fr-impots-prelevement-28-dec",
+   "id": "fr-1er-janvier-2027-hausses",
    "zone": "france",
-   "cat": "Impôts",
-   "date": "2026-12-28",
-   "title": "Impôts : dernier prélèvement du solde de l'impôt sur le revenu 2025 ce 28 décembre",
-   "summary": "Les foyers qui devaient plus de 300 € au titre de 2025 voient passer le quatrième et dernier prélèvement de leur solde ; certains redevables de taxes locales sont aussi débités.",
-   "details": "Quand le solde de l'impôt 2025 dépassait 300 €, il a été étalé sur quatre prélèvements : septembre, octobre, novembre et le 28 décembre. En dessous de ce seuil, il a été prélevé en une fois. À partir du 28 décembre, l'administration peut aussi débiter certains propriétaires de résidences secondaires (taxe d'habitation) et les redevables de la taxe sur les logements vacants qui ont choisi le paiement en ligne, avec une échéance fixée au 20 décembre. Un rejet bancaire peut entraîner des pénalités ; l'échéancier se consulte dans l'espace particulier du site des impôts.",
+   "cat": "Consommation",
+   "date": "2026-12-21",
+   "title": "1er janvier 2027 : timbre, gaz et assurances augmentent, le malus auto se durcit",
+   "summary": "Plusieurs hausses de prix entrent en vigueur au Nouvel An : timbres, prix repère du gaz, primes d'assurance, et un malus écologique plus sévère.",
+   "details": "Le prix repère du gaz progresse de 3,9 %, soit environ 12 € de plus par facture en moyenne pour les contrats indexés. Les primes d'assurance santé, habitation et auto augmentent de 3 à 7 %. Le timbre vert passe de 1,52 € à 1,67 € et les colis augmentent de 4,1 % en moyenne. Pour les voitures neuves, le malus écologique démarre à 103 g de CO2/km au lieu de 108, avec un plafond porté à 90 000 €. Les titres-restaurant restent utilisables en supermarché, dans la limite de 25 € par jour.",
    "figures": [
-    "Seuil d'étalement : solde supérieur à 300 €",
-    "4 prélèvements : septembre, octobre, novembre, 28 décembre",
-    "Taxes locales : date limite du 20 décembre"
+    "Gaz (prix repère) : +3,9 %",
+    "Assurances : +3 à +7 %",
+    "Timbre vert : 1,67 € (contre 1,52 €)",
+    "Malus : dès 103 g CO2/km, plafond 90 000 €"
    ],
    "sources": [
     {
-     "label": "L'Express via Orange Actu (25/12)",
-     "url": "https://actu.orange.fr/france/impots-attention-au-prelevement-du-28-decembre-l-express-via-6medias-CNT000002uj5Ou.html"
+     "label": "Ouest-France (21/12)",
+     "url": "https://www.ouest-france.fr/economie/consommation/hausse-du-prix-des-assurances-malus-ecologique-prix-du-timbre-loyers-impayes-quest-ce-qui-change-a-partir-du-1er-janvier-cb440a5c-f7c1-11f1-a42a-9e0dd52ecb90"
+    }
+   ]
+  },
+  {
+   "id": "fr-livret-a-fevrier-2027",
+   "zone": "france",
+   "cat": "Épargne",
+   "date": "2026-12-11",
+   "title": "Livret A : la formule pointe vers 2,5 % ou 2,6 % au 1er février 2027",
+   "summary": "Avec une inflation confirmée à 2,8 % en novembre, le calcul réglementaire ferait remonter le Livret A, aujourd'hui à 1,7 %. Le taux sera fixé en janvier.",
+   "details": "L'Insee a confirmé le 11 décembre une inflation de 2,8 % sur un an en novembre (2,9 % en première estimation). Le Livret A et le LDDS rapportent 1,7 % et le LEP 2,5 % depuis le 1er août 2026, jusqu'au 31 janvier 2027. Appliquée aux derniers chiffres, la formule donnerait 2,5 % ou 2,6 % pour le Livret A et 3,0 % ou 3,1 % pour le LEP au 1er février. Il s'agit d'une projection : les chiffres de décembre ne sont pas encore connus et la décision officielle tombe en janvier.",
+   "figures": [
+    "Livret A actuel : 1,7 % · LEP : 2,5 %",
+    "Projection au 1er février : 2,5–2,6 % (Livret A)",
+    "Projection LEP : 3,0–3,1 %",
+    "Inflation de novembre : 2,8 %"
+   ],
+   "sources": [
+    {
+     "label": "Selectra (mis à jour le 11/12)",
+     "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
+    }
+   ]
+  },
+  {
+   "id": "gh-banques-creances-douteuses",
+   "zone": "ghana",
+   "cat": "Banques",
+   "date": "2026-12-28",
+   "title": "Banques ghanéennes : les créances douteuses tombent à 13,1 % des prêts",
+   "summary": "Selon le bulletin aux investisseurs de la Banque du Ghana, le secteur bancaire se renforce : moins de prêts non remboursés, plus de dépôts et des taux de crédit en baisse.",
+   "details": "Fin octobre 2026, la part des prêts non performants est descendue à 13,1 %, contre 19,5 % un an plus tôt ; hors catégorie « pertes », elle n'est que de 3,3 %. Le ratio de solvabilité atteint 18,5 %, au-dessus du minimum réglementaire de 13 %. L'actif total des banques s'élève à 512,9 milliards de GH¢ (+21,2 % sur un an), les dépôts progressent de 22,5 % et les prêts de 36,7 %. Le taux débiteur moyen est tombé à 15,79 % en octobre, et le taux de référence du Ghana est à 8,77 % en décembre. Une échéance d'eurobond de 590 millions de dollars tombe en janvier 2027.",
+   "figures": [
+    "Prêts non performants : 13,1 % (19,5 % un an avant)",
+    "Solvabilité : 18,5 % (minimum 13 %)",
+    "Taux débiteur moyen : 15,79 % en octobre",
+    "Taux de référence du Ghana : 8,77 % en décembre"
+   ],
+   "sources": [
+    {
+     "label": "MyJoyOnline (28/12)",
+     "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/"
+    }
+   ]
+  },
+  {
+   "id": "gh-cacao-90-pourcent-cours",
+   "zone": "ghana",
+   "cat": "Cacao",
+   "date": "2026-12-28",
+   "title": "Cacao : la chute des cours mondiaux, « plus gros choc économique » de 2026 pour le gouvernement",
+   "summary": "Le ministre de la Communication reconnaît que la baisse des prix du cacao a forcé une révision du prix payé aux planteurs, désormais fixé à 90 % du cours mondial.",
+   "details": "Invité d'une émission télévisée, le ministre chargé de la Communication gouvernementale, Felix Kwakye Ofosu, a qualifié l'effondrement des prix mondiaux du cacao de plus gros choc économique subi par le gouvernement cette année. Il explique que le prix au producteur fixé en début de campagne a été maintenu jusqu'à ce que la baisse rende une révision inévitable, sur la base de modèles présentés par le ministre des Finances et le directeur du COCOBOD. Les planteurs recevront désormais 90 % du cours mondial en vigueur. Il a reconnu une décision difficile.",
+   "figures": [
+    "Prix aux planteurs : 90 % du cours mondial"
+   ],
+   "sources": [
+    {
+     "label": "Citi Newsroom (28/12)",
+     "url": "https://www.citinewsroom.com/2026/12/cocoa-price-slump-biggest-shock-to-government-in-2026-kwakye-ofosu/"
+    }
+   ]
+  },
+  {
+   "id": "gh-salaire-minimum-2027-tuc",
+   "zone": "ghana",
+   "cat": "Salaires",
+   "date": "2026-12-26",
+   "title": "Salaire minimum à 25,04 GH¢ par jour au 1er janvier, mais le TUC juge la reprise peu visible pour les ménages",
+   "summary": "Croissance de 6,9 % et inflation à 5,4 % : le principal syndicat salue les chiffres mais doute qu'ils améliorent le niveau de vie.",
+   "details": "Le salaire minimum journalier passera de 21,77 GH¢ à 25,04 GH¢ le 1er janvier 2027, et les fonctionnaires bénéficient d'un ajustement de 9 % du salaire de base. Réuni à Kasoa les 21 et 22 décembre, le Trades Union Congress se félicite de la croissance (6,9 % au 3e trimestre), du recul de l'inflation (5,4 % en novembre) et de la stabilité du change. Il s'inquiète toutefois de la faiblesse de la demande intérieure, du coût du logement et du manque d'emplois décents, surtout pour les femmes et les jeunes. Le budget 2027 a été voté le 18 décembre.",
+   "figures": [
+    "Salaire minimum : 25,04 GH¢/jour (contre 21,77)",
+    "Fonction publique : +9 % du salaire de base",
+    "Croissance T3 2026 : 6,9 %",
+    "Inflation novembre : 5,4 %"
+   ],
+   "sources": [
+    {
+     "label": "NewsGhana (26/12)",
+     "url": "https://newsghana.com.gh/tuc-warns-ghanas-economic-recovery-is-not-reaching-households/"
+    },
+    {
+     "label": "Citi Newsroom (21/12)",
+     "url": "https://www.citinewsroom.com/2026/12/did-the-2026-economic-gains-translate-into-better-business-and-household-fortunes/"
     }
    ]
   },
@@ -106,26 +175,6 @@
    ]
   },
   {
-   "id": "gh-cedi-24-decembre",
-   "zone": "ghana",
-   "cat": "Cédi",
-   "date": "2026-12-24",
-   "title": "Cédi : 1 $ = 12,035 GH¢ et 1 € = 12,848 GH¢ au taux interbancaire avant Noël",
-   "summary": "Dernier taux de la Banque du Ghana avant les fêtes : le dollar se négocie autour de 12,03–12,04 GH¢ sur le marché interbancaire.",
-   "details": "Le 24 décembre, la Banque du Ghana affichait le dollar à 12,0290 GH¢ à l'achat et 12,0410 GH¢ à la vente, soit une moyenne de 12,035. L'euro ressortait à 12,848 GH¢ en moyenne et la livre sterling à 15,347 GH¢. Les banques commerciales et les bureaux de change pratiquent des taux différents, en général moins favorables. Le prochain taux officiel est attendu ce lundi après la pause de Noël.",
-   "figures": [
-    "USD : 12,0350 GH¢ (moyenne interbancaire)",
-    "EUR : 12,8481 GH¢",
-    "GBP : 15,3471 GH¢"
-   ],
-   "sources": [
-    {
-     "label": "Pulse Ghana (24/12)",
-     "url": "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
-    }
-   ]
-  },
-  {
    "id": "gh-factures-electricite-eau",
    "zone": "ghana",
    "cat": "Prix",
@@ -147,65 +196,51 @@
    ]
   },
   {
-   "id": "gh-cacao-recolte-2026-27",
+   "id": "gh-cedi-bog-24-dec",
    "zone": "ghana",
-   "cat": "Cacao",
-   "date": "2026-12-22",
-   "title": "Cacao : Afreximbank prévoit une récolte ghanéenne en baisse de 13 %, à 650 000 tonnes",
-   "summary": "Maladies et mauvaise météo pèseraient sur la campagne 2026/27 au Ghana comme en Côte d'Ivoire, alors qu'un fort El Niño menace.",
-   "details": "Dans son bulletin des matières premières de décembre, Afreximbank prévoit une production ghanéenne de 650 000 tonnes en 2026/27, contre 750 000 tonnes la campagne précédente. La récolte principale ivoirienne tomberait à environ 1,2 million de tonnes, contre 1,5 million. Le cacao cotait autour de 5 440 $ la tonne à New York lors de la rédaction du bulletin. Un épisode El Niño potentiellement parmi les plus forts depuis 70 ans menace les plantations, et le règlement européen contre la déforestation entre en vigueur le 30 décembre 2026.",
+   "cat": "Cédi",
+   "date": "2026-12-24",
+   "title": "Cédi : 1 $ = 11,93 GH¢ et 1 € = 12,77 GH¢ au dernier taux interbancaire de la Banque du Ghana",
+   "summary": "Le taux de référence publié par la Banque du Ghana le 24 décembre reste le dernier disponible après la pause des fêtes ; le cédi a perdu du terrain face au dollar en décembre.",
+   "details": "Sur la page officielle de la Banque du Ghana, le dollar s'échangeait le 24 décembre à 11,9240 GH¢ à l'achat et 11,9360 GH¢ à la vente, soit 11,93 en moyenne ; l'euro ressortait à 12,7727 GH¢. Selon l'agence GNA, du 14 au 21 décembre, le taux de vente du dollar est passé de 11,84 à 12,00 GH¢, une hausse de 1,35 %, tandis que l'euro et la livre bougeaient à peine. Les banques et bureaux de change appliquent des taux différents, en général moins favorables. Sur l'année 2026, 3News chiffrait mi-décembre la baisse du cédi face au dollar à 12,7 %, après un bond de 40,7 % en 2025.",
    "figures": [
-    "Ghana 2026/27 : 650 000 t (−13 %)",
-    "Côte d'Ivoire : ≈ 1,2 Mt (contre 1,5 Mt)",
-    "Cacao à New York : ≈ 5 440 $/t",
-    "Règlement UE déforestation : 30/12/2026"
+    "USD : 11,93 GH¢ (moyenne interbancaire, 24/12)",
+    "EUR : 12,77 GH¢",
+    "Baisse du cédi face au dollar en 2026 : 12,7 % (au 14/12)"
    ],
    "sources": [
     {
-     "label": "News Ghana (22/12)",
-     "url": "https://newsghana.com.gh/afreximbank-ghana-cocoa-crop-forecast/"
+     "label": "Banque du Ghana (24/12)",
+     "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
+    },
+    {
+     "label": "GNA (21/12)",
+     "url": "https://gna.org.gh/2026/12/cedi-weakens-against-dollar-steady-against-pound-euro/"
+    },
+    {
+     "label": "3News (15/12)",
+     "url": "https://3news.com/immersive/cedi-dollar-2026"
     }
    ]
   },
   {
-   "id": "gh-carburants-2027-comac",
-   "zone": "ghana",
-   "cat": "Carburants",
-   "date": "2026-12-18",
-   "title": "Carburants : le COMAC s'attend à de nouvelles baisses à la pompe en 2027",
-   "summary": "Le gazole a nettement baissé dans la 2e fenêtre de décembre ; l'essence est quasi stable. Le COMAC prévoit encore des baisses en 2027.",
-   "details": "Pour la période du 16 au 31 décembre, l'autorité NPA a fixé des prix planchers de 12,44 GH¢ le litre d'essence (+18 pesewas), 15,97 GH¢ pour le gazole (−1,15 GH¢) et 13,07 GH¢ le kilo de GPL. Le 16 décembre, Star Oil affichait l'essence à 12,77 GH¢ et le gazole à 16,97 GH¢. Le président du COMAC, Gabriel Kumi, anticipe de nouvelles baisses à l'entrée en 2027, sans avancer de chiffre. La dépréciation du cédi (12,07 GH¢ pour 1 $) a limité la baisse.",
-   "figures": [
-    "Plancher essence : 12,44 GH¢/L",
-    "Plancher gazole : 15,97 GH¢/L (−1,15)",
-    "GPL : 13,07 GH¢/kg",
-    "Star Oil : essence 12,77 · gazole 16,97 GH¢"
-   ],
-   "sources": [
-    {
-     "label": "Adom Online (18/12)",
-     "url": "https://www.adomonline.com/fuel-prices-to-fall-further-in-2027-comac-chairman/"
-    }
-   ]
-  },
-  {
-   "id": "gh-banques-creances-douteuses",
-   "zone": "ghana",
-   "cat": "Banques",
+   "id": "ng-bourse-naira-noel",
+   "zone": "afrique",
+   "cat": "Nigeria",
    "date": "2026-12-28",
-   "title": "Banques ghanéennes : les créances douteuses tombent à 13,1 % des prêts",
-   "summary": "Selon le bulletin aux investisseurs de la Banque du Ghana, le secteur bancaire se renforce : moins de prêts non remboursés, plus de dépôts et des taux de crédit en baisse.",
-   "details": "Fin octobre 2026, la part des prêts non performants est descendue à 13,1 %, contre 19,5 % un an plus tôt ; hors catégorie « pertes », elle n'est que de 3,3 %. Le ratio de solvabilité atteint 18,5 %, au-dessus du minimum réglementaire de 13 %. L'actif total des banques s'élève à 512,9 milliards de GH¢ (+21,2 % sur un an), les dépôts progressent de 22,5 % et les prêts de 36,7 %. Le taux débiteur moyen est tombé à 15,79 % en octobre, et le taux de référence du Ghana est à 8,77 % en décembre. Une échéance d'eurobond de 590 millions de dollars tombe en janvier 2027.",
+   "title": "Nigeria : la Bourse de Lagos rebondit avant Noël, le naira se raffermit à 1 396,50 ₦ pour 1 $",
+   "summary": "L'indice NGX gagne 3,59 % sur la semaine écourtée et met fin à cinq semaines de baisse ; il reste en hausse de plus de 50 % depuis janvier.",
+   "details": "Sur les quatre séances jusqu'au 24 décembre, l'indice NGX All Share a progressé de 3,59 %, à 233 915,52 points. Il recule encore de 4,72 % sur décembre mais affiche +50,32 % depuis le début de l'année. Le naira a clôturé la veille de Noël à 1 396,50 ₦ pour un dollar sur le marché officiel (+0,26 %, deuxième hausse d'affilée) et autour de 1 500 ₦ dans les bureaux de change. L'indice de confiance des entreprises de la banque centrale est monté à 11,6 en décembre, contre 8,5.",
    "figures": [
-    "Prêts non performants : 13,1 % (19,5 % un an avant)",
-    "Solvabilité : 18,5 % (minimum 13 %)",
-    "Taux débiteur moyen : 15,79 % en octobre",
-    "Taux de référence du Ghana : 8,77 % en décembre"
+    "NGX : 233 915,52 pts (+3,59 % sur la semaine)",
+    "NGX depuis janvier : +50,32 %",
+    "Naira officiel : 1 396,50 ₦/$",
+    "Bureaux de change : 1 500 ₦/$"
    ],
    "sources": [
     {
-     "label": "MyJoyOnline (28/12)",
-     "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/"
+     "label": "Proshare (28/12)",
+     "url": "https://www.proshare.co/articles/nigeria-in-1min-economic-business-and-financial-market-headlines-281226"
     }
    ]
   },
@@ -255,27 +290,6 @@
    ]
   },
   {
-   "id": "bceao-taux-dec-2026",
-   "zone": "afrique",
-   "cat": "UEMOA",
-   "date": "2026-12-09",
-   "title": "BCEAO : taux directeur maintenu à 3 %, croissance de 6 % attendue en 2026 dans l'UEMOA",
-   "summary": "La banque centrale des huit pays du franc CFA d'Afrique de l'Ouest laisse ses taux inchangés, avec une inflation toujours basse.",
-   "details": "Lors de sa dernière réunion de l'année, le 2 décembre à Dakar, le Comité de politique monétaire de la BCEAO a maintenu son principal taux à 3 % et le guichet de prêt marginal à 5 %, niveaux en vigueur depuis le 16 mars 2026. La croissance de l'Union a atteint 5,8 % au 3e trimestre et est attendue à 6,0 % sur l'année, contre 6,5 % en 2025. L'inflation est remontée à 1,5 % au 3e trimestre et ressortirait à 1,1 % en moyenne en 2026, dans la cible de 1 à 3 %.",
-   "figures": [
-    "Taux directeur : 3,00 % (inchangé)",
-    "Croissance UEMOA 2026 : 6,0 %",
-    "Inflation moyenne 2026 : 1,1 %",
-    "Crédit à l'économie : +5,8 % fin septembre"
-   ],
-   "sources": [
-    {
-     "label": "Les Afriques (09/12)",
-     "url": "https://lesafriques.com/2026/12/bceao-maintient-taux-directeurs-3-5-decembre-2026/"
-    }
-   ]
-  },
-  {
    "id": "fed-hausse-janvier-minutes",
    "zone": "monde",
    "cat": "Fed",
@@ -297,25 +311,6 @@
     {
      "label": "Reuters via Ghanamma (28/12)",
      "url": "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
-    }
-   ]
-  },
-  {
-   "id": "petrole-brent-28-dec",
-   "zone": "monde",
-   "cat": "Pétrole",
-   "date": "2026-12-28",
-   "title": "Pétrole : le Brent remonte à 91,1 $ malgré la piste de pourparlers États-Unis–Iran",
-   "summary": "Les risques sur l'offre au Moyen-Orient l'emportent ce lundi matin sur l'espoir d'une négociation directe entre Washington et Téhéran.",
-   "details": "Lundi matin, le Brent gagnait 0,3 %, à 91,1 $ le baril, et le WTI 0,3 %, à 81,2 $. Les cours avaient d'abord reculé après des informations selon lesquelles Washington cherchait des discussions directes avec Téhéran, qui n'a pas répondu. De nouvelles attaques de pétroliers près d'Oman et les tensions entre l'Arabie saoudite et les Houthis soutiennent les prix. À l'inverse, la reprise des exportations du Golfe, la hausse des stocks américains et l'excédent d'offre attendu en 2027 limitent la hausse.",
-   "figures": [
-    "Brent : 91,1 $ (+0,3 %)",
-    "WTI : 81,2 $ (+0,3 %)"
-   ],
-   "sources": [
-    {
-     "label": "HDFC Sky (28/12)",
-     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
     }
    ]
   },
@@ -344,6 +339,34 @@
    ]
   },
   {
+   "id": "petrole-cuba-28-dec",
+   "zone": "monde",
+   "cat": "Pétrole",
+   "date": "2026-12-28",
+   "title": "Pétrole : le Brent clôture à 90,15 $, la frappe américaine sur La Havane n'a eu qu'un effet passager",
+   "summary": "Le baril a brièvement bondi après le bombardement d'installations militaires à Cuba, avant de reculer, les regards restant tournés vers l'Iran et le détroit d'Ormuz.",
+   "details": "Lundi, des avions américains ont bombardé des installations militaires à La Havane, faisant un blessé ; Cuba a dénoncé une agression, condamnée aussi par la Russie, la Chine, le Brésil et le Mexique. Le pétrole a d'abord grimpé puis s'est replié, Cuba n'étant pas un fournisseur important. Le Brent a terminé en baisse de 0,7 %, à 90,15 $ le baril. L'Iran refuse de négocier sans levée des sanctions et du blocus naval, et de nouvelles attaques de pétroliers ont été signalées près d'Ormuz. Les réserves stratégiques américaines sont tombées à 255,7 millions de barils, au plus bas depuis 1982.",
+   "figures": [
+    "Brent : 90,15 $ (−0,7 %) à la clôture du 28/12",
+    "WTI : environ 79,9 $ (−1,3 %) en séance",
+    "Réserve stratégique US : 255,7 M de barils"
+   ],
+   "sources": [
+    {
+     "label": "Reuters via Euronext (28/12)",
+     "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+     "label": "GV Wire (28/12)",
+     "url": "https://gvwire.com/2026/12/28/oil-prices-edge-lower-shaking-off-us-strike-on-cuba/"
+    },
+    {
+     "label": "Eastern Herald (28/12)",
+     "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/"
+    }
+   ]
+  },
+  {
    "id": "bce-hausse-2-75",
    "zone": "monde",
    "cat": "BCE",
@@ -360,6 +383,46 @@
     {
      "label": "Europe Business News (18/12)",
      "url": "https://europe-business-news.com/18/12/2026/taux-bce-hausse-decembre-2026-taux-depot/"
+    }
+   ]
+  },
+  {
+   "id": "noel-commerces-volumes-baisse",
+   "zone": "conso",
+   "cat": "Commerce",
+   "date": "2026-12-23",
+   "title": "Noël 2026 : ventes en grande distribution en baisse de 3,5 % en volume avant les fêtes",
+   "summary": "Le rebond de fin d'année n'est pas venu dans les magasins : la dernière enquête Circana avant Noël montre un net recul des ventes.",
+   "details": "Selon Circana, les ventes ont reculé de 3,5 % en volume et de 3,9 % en valeur lors de la dernière semaine mesurée avant Noël, après une petite hausse début décembre. Les produits frais coûtaient 9,5 % de plus en novembre qu'un an plus tôt. CCI France estime que les commerçants ont perdu 40 % de leur chiffre d'affaires le 19 décembre, jour de mobilisation contre la vie chère. En Auvergne-Rhône-Alpes, les ménages prévoyaient 549 € de budget pour les fêtes, plus qu'en 2025 mais moins qu'en 2024.",
+   "figures": [
+    "Ventes : −3,5 % en volume, −3,9 % en valeur",
+    "Produits frais : +9,5 % sur un an",
+    "19 décembre : −40 % de chiffre d'affaires (CCI)"
+   ],
+   "sources": [
+    {
+     "label": "Acteur éco (23/12)",
+     "url": "https://acteureco.fr/consommation-baisse-noel-2026-commerces-auvergne-rhone-alpes/"
+    }
+   ]
+  },
+  {
+   "id": "soldes-hiver-2027",
+   "zone": "conso",
+   "cat": "Soldes",
+   "date": "2026-12-22",
+   "title": "Soldes d'hiver 2027 : coup d'envoi le mercredi 6 janvier dans la plupart des départements",
+   "summary": "Les soldes démarrent le 6 janvier à 8 h et pourraient durer cinq semaines au lieu de quatre, une semaine supplémentaire ayant été annoncée par le Premier ministre.",
+   "details": "Dans la majorité de la métropole, les soldes d'hiver commencent le mercredi 6 janvier 2027 à 8 h. Le Premier ministre a annoncé une semaine de plus pour soutenir les commerçants touchés par les mouvements sociaux, ce qui porterait la fin au mardi 9 février ; selon MoneyVox, le décret n'était pas encore signé le 22 décembre. En Meurthe-et-Moselle, Meuse, Moselle, dans les Vosges et en Guadeloupe, ils débutent dès le 2 janvier. Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et La Réunion ont leur propre calendrier.",
+   "figures": [
+    "Début : mercredi 6 janvier 2027, 8 h",
+    "Fin prévue : 9 février (5 semaines, sous réserve du décret)",
+    "Est de la France et Guadeloupe : dès le 2 janvier"
+   ],
+   "sources": [
+    {
+     "label": "MoneyVox (22/12)",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111839/carte-soldes-hiver-2027-top-depart-le-2-janvier-ou-le-6-janvier-voici-les-dates-pour-votre-departement"
     }
    ]
   },
@@ -383,35 +446,15 @@
      "url": "https://fr.euronews.com/2026/12/21/les-europeens-devraient-augmenter-leurs-depenses-de-noel-de-34-en-2026"
     }
    ]
-  },
-  {
-   "id": "noel-commerces-volumes-baisse",
-   "zone": "conso",
-   "cat": "Commerce",
-   "date": "2026-12-23",
-   "title": "Noël 2026 : ventes en grande distribution en baisse de 3,5 % en volume avant les fêtes",
-   "summary": "Le rebond de fin d'année n'est pas venu dans les magasins : la dernière enquête Circana avant Noël montre un net recul des ventes.",
-   "details": "Selon Circana, les ventes ont reculé de 3,5 % en volume et de 3,9 % en valeur lors de la dernière semaine mesurée avant Noël, après une petite hausse début décembre. Les produits frais coûtaient 9,5 % de plus en novembre qu'un an plus tôt. CCI France estime que les commerçants ont perdu 40 % de leur chiffre d'affaires le 19 décembre, jour de mobilisation contre la vie chère. En Auvergne-Rhône-Alpes, les ménages prévoyaient 549 € de budget pour les fêtes, plus qu'en 2025 mais moins qu'en 2024.",
-   "figures": [
-    "Ventes : −3,5 % en volume, −3,9 % en valeur",
-    "Produits frais : +9,5 % sur un an",
-    "19 décembre : −40 % de chiffre d'affaires (CCI)"
-   ],
-   "sources": [
-    {
-     "label": "Acteur éco (23/12)",
-     "url": "https://acteureco.fr/consommation-baisse-noel-2026-commerces-auvergne-rhone-alpes/"
-    }
-   ]
   }
  ],
  "gold": {
-  "asOf": "2026-12-28",
-  "spot": 3595.43,
-  "prevClose": 3639.6,
-  "weekAgo": 3620.03,
+  "asOf": "2026-12-29",
+  "spot": 3609.27,
+  "prevClose": 3590.87,
+  "weekAgo": 3596.25,
   "monthAgo": 3654.4,
-  "yearAgo": 4523.58,
+  "yearAgo": 4337.37,
   "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
@@ -803,6 +846,10 @@
    [
     "2026-12-24",
     3636.86
+   ],
+   [
+    "2026-12-28",
+    3590.87
    ]
   ],
   "dailySource": [
@@ -810,11 +857,11 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   "fx": {
-   "EUR": 0.935,
-   "GHS": 12.035,
-   "XOF": 613.33
+   "EUR": 0.9366,
+   "GHS": 11.93,
+   "XOF": 614.36
   },
-  "fxNote": "EUR/USD : 1,0695 (BCE, 24/12) · Banque du Ghana, interbancaire du 24/12 : 1 $ = 12,035 GH¢ (25 et 28/12 fériés au Ghana) · 1 € = 655,957 F CFA"
+  "fxNote": "EUR/USD : 1,0677 (BCE, 28/12) · Banque du Ghana, interbancaire du 24/12 (dernier publié) : 1 $ = 11,93 GH¢ · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
@@ -834,20 +881,20 @@
   },
   {
    "icon": "📉",
-   "title": "Lundi : l'once retombe sous 3 600 $ à la reprise",
-   "text": "Après une clôture à 3 639,60 $ le 25 décembre, l'or perdait 1,3 % lundi matin (3 592,51 $ à 4 h 13 GMT) et s'échangeait encore vers 3 595 $ en fin d'après-midi sur MetalCharts (−1,2 %). Dollar ferme et prises de bénéfices dans un marché peu liquide accentuent le mouvement. Depuis janvier, l'or cède plus de 16 % : sa pire année depuis 2013.",
+   "title": "L'once termine lundi à 3 590,87 $ et se reprend mardi matin",
+   "text": "Selon MetalCharts, l'or a clôturé lundi 28 décembre à 3 590,87 $ l'once, contre 3 639,60 $ le 25, dans un marché peu actif d'après Reuters. Mardi matin, il remontait vers 3 609 $ (+0,5 %). La frappe américaine sur La Havane n'a guère soutenu le métal. Plus bas sur 52 semaines : 3 520,57 $ (20 novembre).",
    "src": [
     [
      "MetalCharts",
-     "https://metalcharts.org/xauusd-historical-data/2026"
+     "https://metalcharts.org/xauusd-historical-data"
     ],
     [
      "Reuters via Ghanamma (28/12)",
      "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
     ],
     [
-     "ANC Stock Investments (28/12)",
-     "https://ancstockinvestments.com/blog/2026/12/28/gold-price-falls-1-3-percent-fed-hike-bets/"
+     "Reuters via Euronext (28/12)",
+     "https://live.euronext.com/en/financial-news/oil-prices-settle-lower-shaking-us-strike-cuba"
     ]
    ]
   },
@@ -950,14 +997,6 @@
    "https://www.hkmoneyclub.com/en/2026/12/28/what-signals-will-fed-minutes-send-as-markets-bet-on-consecutive-rate-hikes-in-1q-2027/"
   ],
   [
-   "BCE via Pound Sterling Live – EUR/USD",
-   "https://www.poundsterlinglive.com/data/currencies/eur-pairs/EURUSD-exchange-rate/history/2026"
-  ],
-  [
-   "Pulse Ghana – taux BoG du 24/12",
-   "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
-  ],
-  [
    "GhanaWeb – or et réserves (18/12)",
    "https://www.ghanaweb.com/GhanaHomePage/business/Gold-has-carried-Ghana-through-the-oil-shock-the-harder-test-begins-now-2066607"
   ],
@@ -970,8 +1009,12 @@
    "https://www.citinewsroom.com/2026/12/ghana-earns-billions-from-gold-it-spends-pesewas-on-the-damage/"
   ],
   [
-   "HDFC Sky – pétrole (28/12)",
-   "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
+   "BCE – taux de référence (28/12)",
+   "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  ],
+  [
+   "Banque du Ghana – taux interbancaires",
+   "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
   ]
  ],
  "coinPremiums": {
