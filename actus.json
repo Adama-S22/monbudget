@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-30T18:58:00",
+ "updatedAt": "2026-12-31T06:49:43",
  "news": [
+  {
+   "id": "cac40-bilan-2026",
+   "zone": "france",
+   "cat": "Bourse",
+   "date": "2026-12-30",
+   "title": "CAC 40 : autour de 8 400 points, Paris finit 2026 en queue des grandes Bourses européennes",
+   "summary": "Le CAC 40 gagne environ 3 % sur l'année, loin du Stoxx 600 (+11 %) et du DAX (+7,5 %), plombé par le luxe, Stellantis et l'incertitude budgétaire.",
+   "details": "L'indice parisien évoluait autour de 8 400 points fin décembre, contre 8 149,50 points fin 2025, soit une hausse d'environ 3 % selon XTB. C'est la plus faible progression parmi les grands indices européens. Les plus fortes baisses de l'année concernent Stellantis (environ −69 %), Kering (−50 %), Hermès (−43 %) et LVMH (−42 %), selon Zonebourse. À l'inverse, STMicroelectronics (environ +88 %), Eurofins (+51 %) et TotalEnergies (+45 %) sont en tête. XTB cite aussi la dette publique, supérieure à 119 % du PIB, et la présidentielle d'avril 2027 comme sources d'inquiétude.",
+   "figures": [
+    "CAC 40 : ≈ 8 405 points le 30/12 (8 149,50 fin 2025)",
+    "2026 : ≈ +3 % contre +11 % pour le Stoxx Europe 600",
+    "Stellantis ≈ −69 % · STMicroelectronics ≈ +88 %"
+   ],
+   "sources": [
+    {
+     "label": "Zonebourse via Boursorama (30/12/2026)",
+     "url": "https://www.boursorama.com/bourse/actualites/les-gagnants-et-les-perdants-du-cac-40-en-2026-333f3dd540380d2ebeb96bf6541b4629"
+    },
+    {
+     "label": "XTB (28/12/2026)",
+     "url": "https://www.xtb.com/fr/analyses-marches/cac-40-lanterne-rouge-europe-2026"
+    }
+   ]
+  },
   {
    "id": "fr-budget-2027-conseil-constit",
    "zone": "france",
@@ -65,6 +89,35 @@
     {
      "label": "Ouest-France (21/12)",
      "url": "https://www.ouest-france.fr/economie/consommation/hausse-du-prix-des-assurances-malus-ecologique-prix-du-timbre-loyers-impayes-quest-ce-qui-change-a-partir-du-1er-janvier-cb440a5c-f7c1-11f1-a42a-9e0dd52ecb90"
+    }
+   ]
+  },
+  {
+   "id": "cedi-chute-30-dec",
+   "zone": "ghana",
+   "cat": "Cédi",
+   "date": "2026-12-30",
+   "title": "Cédi : le dollar bondit de 26 pesewas à 12,02 GH¢, plus forte hausse en un jour depuis janvier 2023",
+   "summary": "Au lendemain de son meilleur jour depuis août, le cédi a rechuté mercredi : la Banque du Ghana affichait 12,02 GH¢ pour 1 $, soit une baisse d'environ 13,1 % du cédi depuis janvier.",
+   "details": "Selon le taux de référence de la Banque du Ghana relayé par 3News, le dollar est passé de 11,76 GH¢ mardi 29 décembre à 12,02 GH¢ mercredi 30, une hausse de 26,4 pesewas. L'euro est monté à 12,74 GH¢ et la livre à 15,27 GH¢. Dans les banques, le dollar se vendait entre 12,10 et 12,30 GH¢. Le cédi a perdu 13,1 % face au dollar depuis le début de l'année. Le 2 janvier, l'État doit rembourser une échéance d'eurobond de 590 millions de dollars ; le ministre des Finances avait annoncé en novembre vouloir la régler d'avance, ce qui n'est pas confirmé par les articles consultés.",
+   "figures": [
+    "1 $ = 12,02 GH¢ (BoG, 30/12) contre 11,76 GH¢ le 29/12",
+    "1 € = 12,74 GH¢ (BoG, 30/12)",
+    "Cédi : −13,1 % face au dollar depuis janvier",
+    "Eurobond de 590 M$ à rembourser le 2 janvier 2027"
+   ],
+   "sources": [
+    {
+     "label": "3News (30/12/2026)",
+     "url": "https://3news.com/business/economy/dollar-biggest-rise-since-january-2023-cedi"
+    },
+    {
+     "label": "3News – hausse du 29/12 (30/12/2026)",
+     "url": "https://3news.com/business/ghana-cedi-rises-1-5-percent-goldbod-increases"
+    },
+    {
+     "label": "News Ghana (18/12/2026)",
+     "url": "https://newsghana.com.gh/ghana-eurobond-bill-january-2027/"
     }
    ]
   },
@@ -154,26 +207,6 @@
    ]
   },
   {
-   "id": "gh-cedi-rebond-29-dec",
-   "zone": "ghana",
-   "cat": "Cédi",
-   "date": "2026-12-30",
-   "title": "Cédi : plus forte hausse en quatre mois, à 11,81 GH¢ pour 1 $, grâce aux ventes de dollars de GoldBod",
-   "summary": "Le cédi a gagné 1,5 % face au dollar lundi 29 décembre, sa meilleure séance depuis le 13 août, alors que GoldBod a augmenté ses ventes de dollars.",
-   "details": "D'après GhanaWeb, qui cite des données Bloomberg, le cédi s'échangeait à 11,8105 GH¢ pour un dollar à 16 h 05 le 29 décembre à Accra, en hausse de 1,5 %. Il s'agit de sa plus forte progression quotidienne depuis le 13 août 2026. Ce rebond intervient alors que l'agence publique de l'or GoldBod a accru ses ventes de dollars aux banques. Les bureaux de change et les banques appliquent toutefois leurs propres taux, souvent moins favorables. Le dernier taux interbancaire de la Banque du Ghana, publié le 24 décembre, était de 11,93 GH¢.",
-   "figures": [
-    "1 $ = 11,8105 GH¢ (29/12, 16 h 05)",
-    "Hausse du jour : +1,5 %",
-    "Meilleure séance depuis le 13/08/2026"
-   ],
-   "sources": [
-    {
-     "label": "GhanaWeb (30/12)",
-     "url": "https://www.ghanaweb.com/GhanaHomePage/business/Ghana-cedi-records-biggest-daily-gain-in-four-months-as-GoldBod-increases-dollar-sales-2068114"
-    }
-   ]
-  },
-  {
    "id": "gh-goldbod-prix-fetes",
    "zone": "ghana",
    "cat": "Or / GoldBod",
@@ -189,6 +222,25 @@
     {
      "label": "Citi Newsroom (22/12)",
      "url": "https://www.citinewsroom.com/2026/12/goldbod-adjusts-gold-pricing-schedule-for-christmas-new-year-holidays/"
+    }
+   ]
+  },
+  {
+   "id": "naira-fin-2026",
+   "zone": "afrique",
+   "cat": "Nigeria",
+   "date": "2026-12-30",
+   "title": "Nigeria : le naira termine 2026 vers 1 390 ₦ pour 1 $, plus fort qu'en janvier",
+   "summary": "Le taux officiel était de 1 390 ₦ pour 1 $ le 29 décembre, contre 1 431 ₦ le 2 janvier, mais le marché parallèle reste vers 1 500 ₦.",
+   "details": "D'après Legit.ng, le naira s'échangeait à 1 390 ₦ pour un dollar sur le marché officiel (NFEM) le 29 décembre, contre 1 431 ₦ à l'ouverture de l'année : la monnaie nigériane s'est donc légèrement appréciée sur 2026. Elle a toutefois reculé en décembre, après 1 382 ₦ en début de mois. Sur le marché parallèle, le dollar coûtait entre 1 495 et 1 510 ₦, soit un écart d'environ 7 %. Le même article note que le shilling ougandais est tombé à son plus bas depuis 1993.",
+   "figures": [
+    "1 $ = 1 390 ₦ (officiel, 29/12) contre 1 431 ₦ le 2 janvier",
+    "Marché parallèle : 1 495 à 1 510 ₦ pour 1 $"
+   ],
+   "sources": [
+    {
+     "label": "Legit.ng (30/12/2026)",
+     "url": "https://legit.ng/business-economy/economy/1749305-naira-posts-gains-list-performing-african-currencies-2026-emerges"
     }
    ]
   },
@@ -214,26 +266,6 @@
    ]
   },
   {
-   "id": "ng-naira-1390-reserves",
-   "zone": "afrique",
-   "cat": "Nigeria",
-   "date": "2026-12-29",
-   "title": "Nigeria : le naira remonte à 1 390 ₦ pour 1 $, mais les réserves passent sous 51 Md$",
-   "summary": "Le naira a clôturé mardi à 1 390 ₦ pour 1 $ sur le marché officiel, son meilleur niveau en trois semaines. Les réserves de change ont toutefois fondu de 2,55 Md$ en décembre.",
-   "details": "Selon Nairametrics, la monnaie nigériane a gagné 0,47 % mardi 29 décembre, passant de 1 396,50 à 1 390 ₦ pour 1 $, son niveau le plus fort depuis le 8 décembre. Elle reste un peu en dessous de son niveau du 1er décembre (1 382 ₦). Le volume d'échanges interbancaires a progressé à près de 340 M$. En revanche, les réserves de change de la banque centrale ont reculé de 2,55 Md$ en 17 séances de décembre, à 50,94 Md$, contre environ 45 Md$ fin 2025.",
-   "figures": [
-    "Naira : 1 390 ₦/$ (+0,47 %) le 29/12",
-    "Plus bas de décembre : 1 405 ₦/$ (15/12)",
-    "Réserves : 50,94 Md$ (−2,55 Md$ en décembre)"
-   ],
-   "sources": [
-    {
-     "label": "Nairametrics (30/12)",
-     "url": "https://nairametrics.com/2026/12/30/naira-hits-three-week-high-of-n1390-as-late-december-rally-holds/"
-    }
-   ]
-  },
-  {
    "id": "sn-ci-ecart-taux-uemoa",
    "zone": "afrique",
    "cat": "UEMOA",
@@ -254,126 +286,130 @@
    ]
   },
   {
-   "id": "ci-emprunt-110-mds-oat",
-   "zone": "afrique",
-   "cat": "UEMOA / Dette",
-   "date": "2026-12-23",
-   "title": "Côte d'Ivoire : 110 milliards de F CFA retenus sur le marché de l'UEMOA, à 3, 5 et 7 ans",
-   "summary": "Lors de son adjudication du 22 décembre, le Trésor ivoirien a reçu près de 170 milliards de F CFA d'offres pour 100 milliards demandés.",
-   "details": "Selon Le Jecos, la Côte d'Ivoire a sollicité 100 milliards de F CFA le 22 décembre et reçu 169,917 milliards de soumissions, soit un taux de couverture de 154,47 %. Elle a retenu 110 milliards en obligations à 3, 5 et 7 ans. Le rendement moyen pondéré atteint 6,14 % à 3 ans, 7,12 % à 5 ans et 7,16 % à 7 ans. Le titre de l'article évoque 113,399 milliards levés, un chiffre que le corps du texte ne détaille pas.",
+   "id": "or-rebond-31-dec",
+   "zone": "monde",
+   "cat": "Or",
+   "date": "2026-12-31",
+   "title": "Or : rebond vers 3 575 $ le dernier jour de 2026, après un plus bas d'un mois près de 3 500 $",
+   "summary": "L'once a touché les environs de 3 500 $ jeudi en Asie avant de remonter de plus de 1 %. Sur l'année, la baisse atteint environ 18 %, la pire depuis 2013.",
+   "details": "Selon MetalCharts, l'or a clôturé mercredi 30 décembre à 3 521,12 $ l'once (−0,6 %), après le compte rendu de la Fed. Jeudi matin, il est tombé près de 3 500 $, son plus bas depuis le 25 novembre, puis a rebondi vers 3 575 $ quand le dollar a marqué une pause, dans des volumes de fin d'année réduits, d'après FXStreet. L'once a perdu environ 18 % sur 2026 et reste près de 40 % sous son record de janvier.",
    "figures": [
-    "Montant demandé : 100 Md F CFA",
-    "Offres : 169,917 Md F CFA (couverture 154,47 %)",
-    "Retenu : 110 Md F CFA",
-    "Rendement à 7 ans : 7,16 %"
+    "Clôture du 30/12 : 3 521,12 $ (MetalCharts)",
+    "31/12 au matin : ≈ 3 575 $ (+1,5 %)",
+    "2026 : ≈ −18 %, pire année depuis 2013"
    ],
    "sources": [
     {
-     "label": "Le Jecos (23/12)",
-     "url": "https://www.lejecos.com/La-Cote-d-Ivoire-leve-113-milliards-de-FCFA-sur-le-marche-financier-de-l-UEMOA_a32087.html"
+     "label": "MetalCharts",
+     "url": "https://metalcharts.org/xauusd-historical-data"
+    },
+    {
+     "label": "FXStreet (31/12/2026)",
+     "url": "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
+    },
+    {
+     "label": "FXStreet – analyse (31/12/2026)",
+     "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
     }
    ]
   },
   {
-   "id": "fed-minutes-30-dec",
+   "id": "euro-dollar-1-06",
+   "zone": "monde",
+   "cat": "Changes",
+   "date": "2026-12-31",
+   "title": "L'euro stagne vers 1,06 $, au plus bas de 2026, après le compte rendu de la Fed",
+   "summary": "La perspective de nouvelles hausses de taux américaines soutient le dollar ; l'euro finit sa pire année depuis 2015, en baisse d'environ 9,5 %.",
+   "details": "L'euro est tombé mercredi vers 1,062 $, un nouveau plus bas pour 2026, puis se stabilisait autour de 1,060 $ jeudi matin en Asie, selon FXStreet. La BCE a pourtant relevé son taux de dépôt à 2,75 % en décembre, mais la Fed paraît plus déterminée à monter ses taux. Pour un épargnant en zone euro ou en zone franc CFA, un euro faible renchérit les achats en dollars, comme l'or ou le pétrole.",
+   "figures": [
+    "EUR/USD ≈ 1,060 le 31/12 au matin",
+    "Euro ≈ −9,5 % face au dollar en 2026",
+    "Taux de dépôt de la BCE : 2,75 %"
+   ],
+   "sources": [
+    {
+     "label": "FXStreet (31/12/2026)",
+     "url": "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
+    },
+    {
+     "label": "Admirals (30/12/2026)",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/eur-usd-2026-low-fomc-minutes"
+    }
+   ]
+  },
+  {
+   "id": "fed-compte-rendu-decembre",
    "zone": "monde",
    "cat": "Fed",
    "date": "2026-12-30",
-   "title": "Fed : le compte rendu de décembre publié ce mercredi à 19 h GMT, une hausse en janvier jugée probable",
-   "summary": "Les marchés attendent le compte rendu de la réunion du 9 décembre, où la Fed a relevé ses taux à 4–4,25 %. Ils estiment à environ 80 % la probabilité d'un nouveau relèvement fin janvier.",
-   "details": "Le 9 décembre, la Réserve fédérale américaine a relevé sa fourchette de taux d'un quart de point, à l'unanimité, pour la porter à 4,00–4,25 %. Ses projections médianes tablent sur un taux de 4,6 % fin 2027, soit deux hausses supplémentaires. L'inflation sous-jacente (PCE) atteignait 3,4 % sur un an en novembre, loin de l'objectif de 2 %. Le compte rendu de cette réunion paraît mercredi 30 décembre à 14 h, heure de New York (19 h GMT, donc 19 h à Accra). Selon les données CME citées par FXStreet, les investisseurs voient environ 84 % de chances d'une hausse le 27 janvier et 62 % pour mars.",
+   "title": "Fed : presque tous les responsables veulent de nouvelles hausses de taux en 2027",
+   "summary": "Le compte rendu de la réunion des 8-9 décembre montre une Fed inquiète de l'inflation ; quelques membres envisageaient même une hausse d'un demi-point.",
+   "details": "La Fed a relevé son taux d'un quart de point, à 4–4,25 %, à l'unanimité le 9 décembre. Selon le compte rendu publié mercredi, presque tous les responsables jugent que d'autres hausses seront nécessaires en 2027, car l'inflation reste élevée et la croissance résiste. Quelques-uns auraient préféré un demi-point dès décembre, et certains n'excluent pas des hausses plus fortes si l'inflation ne recule pas. L'indicateur d'inflation préféré de la Fed atteignait 3,8 % sur un an en novembre (3,4 % hors énergie et alimentation). Selon FXStreet, le marché voyait environ 85 % de chances d'une hausse en janvier.",
    "figures": [
-    "Taux Fed : 4,00–4,25 % depuis le 9/12",
-    "Projection fin 2027 : 4,6 %",
-    "PCE sous-jacent : 3,4 % (novembre)",
-    "Hausse en janvier : ≈ 84 % (CME FedWatch)"
+    "Taux de la Fed : 4–4,25 % depuis le 9 décembre",
+    "Inflation (indice PCE) : 3,8 % en novembre, 3,4 % hors énergie et alimentation",
+    "≈ 85 % de chances d'une hausse en janvier (CME FedWatch, selon FXStreet)"
    ],
    "sources": [
     {
-     "label": "Admirals (28/12)",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+     "label": "Axios (30/12/2026)",
+     "url": "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
     },
     {
-     "label": "FXStreet via Mitrade (30/12)",
-     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSDUSDOLLARF-202612300942"
+     "label": "FXStreet (31/12/2026)",
+     "url": "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
     },
     {
-     "label": "FinScans (30/12)",
-     "url": "https://finscans.com/fr/news/2026/12/30/eurusd-glisse-a-10625-alors-que-lusd-atteint-un-plus-haut"
+     "label": "FXStreet – or (31/12/2026)",
+     "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
     }
    ]
   },
   {
-   "id": "or-30-dec-soir-3525",
-   "zone": "monde",
-   "cat": "Or",
-   "date": "2026-12-30",
-   "title": "Or : l'once retombe vers 3 525 $ mercredi soir, en route vers une perte d'environ 17 % sur 2026",
-   "summary": "Après un léger rebond le matin, l'or a de nouveau reculé mercredi, pénalisé par un dollar fort et des taux américains à 10 ans au-dessus de 5 %, juste avant le compte rendu de la Fed.",
-   "details": "Mercredi matin, RTTNews donnait l'once au comptant en hausse de 0,2 % vers 3 550 $, après une chute de 2,6 % sur les deux séances précédentes. En fin d'après-midi, FXStreet la situait vers 3 525 $, en baisse d'environ 0,45 % sur la journée. Le métal reste pénalisé par l'indice du dollar, au-dessus de 107, et par des rendements américains à 10 ans supérieurs à 5 %. Les marchés évaluent à 82 % la probabilité d'une hausse des taux de la Fed le 27 janvier. Sur l'année, l'or s'achemine vers un recul proche de 17 %, et il a perdu près de 35 % depuis son sommet proche de 5 600 $.",
-   "figures": [
-    "Or vers 3 525 $ (≈ −0,45 % sur la journée, 30/12 vers 17 h 30 GMT)",
-    "Clôture du 29/12 : 3 542,38 $",
-    "Hausse de la Fed en janvier : 82 % de probabilité (CME FedWatch)",
-    "Baisse sur 2026 : près de 17 %"
-   ],
-   "sources": [
-    {
-     "label": "FXStreet (30/12)",
-     "url": "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733"
-    },
-    {
-     "label": "RTTNews (30/12)",
-     "url": "https://www.rttnews.com/story.aspx?Id=3726037"
-    },
-    {
-     "label": "MetalCharts",
-     "url": "https://metalcharts.org/xauusd-historical-data/2026"
-    }
-   ]
-  },
-  {
-   "id": "petrole-30-dec-stocks-us",
+   "id": "petrole-brent-87-dollars",
    "zone": "monde",
    "cat": "Pétrole",
    "date": "2026-12-30",
-   "title": "Pétrole : le Brent recule vers 85 $ après une forte hausse des stocks américains",
-   "summary": "Les cours du brut perdaient plus de 2 % mercredi, après l'annonce d'une hausse inattendue de 8,5 millions de barils des stocks de pétrole aux États-Unis.",
-   "details": "Selon ActionForex, le Brent se négociait vers 85,13 $ le baril mercredi à la mi-journée, et le WTI américain vers 76,83 $, tous deux en repli de plus de 2 %. La veille, le Brent cotait encore au-dessus de 89 $. Le recul fait suite à une augmentation des stocks de brut américains de 8,5 millions de barils, bien plus forte que prévu. Un pétrole moins cher peut, à terme, alléger la facture des carburants importés, notamment pour le Ghana et les pays de l'UEMOA.",
+   "title": "Pétrole : le Brent chute de 2,6 % à 87 $ après une hausse surprise des stocks américains",
+   "summary": "Le Brent a clôturé mercredi à 87,03 $ le baril et le WTI à 76,36 $. Malgré ce recul, le Brent gagne encore environ 43 % sur 2026.",
+   "details": "Les stocks commerciaux de brut aux États-Unis ont augmenté de 5 millions de barils la semaine du 25 décembre, alors que les analystes attendaient une baisse, selon l'agence américaine EIA citée par Reuters. Cette nouvelle a pesé davantage que les attaques revendiquées par les Houthis contre des installations saoudiennes. Le Brent a perdu 2,34 $ et le WTI 2,57 $. Les deux références restent en route vers leur plus forte hausse annuelle depuis 2021, après la flambée liée à la guerre contre l'Iran. Des analystes anticipent une offre supérieure à la demande en 2027.",
    "figures": [
-    "Brent : ≈ 85,13 $ (> −2 %)",
-    "WTI : ≈ 76,83 $",
-    "Stocks US : +8,5 millions de barils"
+    "Brent : 87,03 $ (−2,6 %) · WTI : 76,36 $ (−3,3 %) le 30/12",
+    "Stocks US : +5 millions de barils, à 428,3 millions",
+    "2026 : Brent ≈ +43 %, WTI ≈ +33 %"
    ],
    "sources": [
     {
-     "label": "ActionForex (30/12)",
-     "url": "https://www.actionforex.com/action-insight/market-overview/665456-yen-jumps-on-intervention-nerves-oil-slides-and-dollar-holds-firm-ahead-of-fed-minutes/"
+     "label": "Reuters via The Nation (30/12/2026)",
+     "url": "https://www.nationthailand.com/news/world/40075254"
+    },
+    {
+     "label": "Invezz (30/12/2026)",
+     "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
     }
    ]
   },
   {
-   "id": "euro-1-06-fed",
-   "zone": "monde",
-   "cat": "Change",
-   "date": "2026-12-30",
-   "title": "L'euro glisse vers 1,061 $, le dollar s'approche de 107 avant le compte rendu de la Fed",
-   "summary": "La monnaie unique a poursuivi son repli mercredi, à son plus bas de l'année, face à un dollar porté par les paris sur une hausse des taux américains en janvier.",
-   "details": "Mercredi matin, FXEmpire relevait l'euro à 1,0621 $, puis ActionForex le situait vers 1,0608 $ à la mi-journée, avec un indice du dollar proche de 106,91. Le rendement des emprunts d'État américains à 10 ans tournait autour de 5,07 %. Les marchés attribuaient environ 85 % de chances à une hausse des taux de la Fed en janvier. Pour le franc CFA, arrimé à l'euro, un euro faible signifie un dollar plus cher : environ 618 F CFA pour 1 $.",
+   "id": "ces-2027-las-vegas",
+   "zone": "conso",
+   "cat": "High-tech",
+   "date": "2026-12-28",
+   "title": "CES 2027 du 6 au 9 janvier à Las Vegas : robots domestiques, IA locale et très grands téléviseurs",
+   "summary": "Le grand salon de l'électronique fête ses 60 ans avec environ 4 000 exposants ; robots compagnons, lunettes connectées et puces d'IA sont attendus.",
+   "details": "Selon We Demain, le CES se tient du 6 au 9 janvier 2027 et réunit environ 4 000 exposants. Parmi les nouveautés citées : le robot humanoïde Galbot ET1, primé dans la catégorie robotique, un oreiller connecté qui suit le sommeil, la recharge bidirectionnelle des voitures électriques et des lunettes connectées en couleur de moins de 40 g. Engadget attend de nouvelles puces Intel Core Ultra Series 4, un téléviseur MicroRGB de 116 pouces chez LG et des écrans MiniLED plus grands chez Samsung et TCL. Lenovo tiendra un grand événement le 6 janvier.",
    "figures": [
-    "EUR/USD : ≈ 1,0608 (30/12, mi-journée)",
-    "Indice du dollar : ≈ 106,91",
-    "Taux US à 10 ans : ≈ 5,07 %",
-    "1 $ ≈ 618 F CFA"
+    "Du 6 au 9 janvier 2027, Las Vegas",
+    "≈ 4 000 exposants",
+    "LG : téléviseur MicroRGB de 116 pouces attendu"
    ],
    "sources": [
     {
-     "label": "ActionForex (30/12)",
-     "url": "https://www.actionforex.com/action-insight/market-overview/665456-yen-jumps-on-intervention-nerves-oil-slides-and-dollar-holds-firm-ahead-of-fed-minutes/"
+     "label": "We Demain (28/12/2026)",
+     "url": "https://www.wedemain.fr/societe-de-demain/nouvelles-technologies/ces-2027-sept-innovations-qui-pourraient-changer-notre-quotidien-dici-a-2030-1164279"
     },
     {
-     "label": "FXEmpire (30/12)",
-     "url": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-presses-106-84-before-fed-minutes-eur-usd-gbp-usd-slide-1656282"
+     "label": "Engadget (17/12/2026)",
+     "url": "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/"
     }
    ]
   },
@@ -419,12 +455,12 @@
   }
  ],
  "gold": {
-  "asOf": "2026-12-30",
-  "spot": 3525.0,
-  "prevClose": 3542.38,
-  "weekAgo": 3610.49,
-  "monthAgo": 3626.54,
-  "yearAgo": 4346.71,
+  "asOf": "2026-12-31",
+  "spot": 3574.76,
+  "prevClose": 3521.12,
+  "weekAgo": 3636.86,
+  "monthAgo": 3630.81,
+  "yearAgo": 4311.27,
   "low52": 3520.57,
   "ath": 5589.38,
   "athDate": "2026-01-28",
@@ -824,6 +860,10 @@
    [
     "2026-12-29",
     3542.38
+   ],
+   [
+    "2026-12-30",
+    3521.12
    ]
   ],
   "dailySource": [
@@ -831,67 +871,67 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   "fx": {
-   "EUR": 0.9427,
-   "GHS": 11.81,
-   "XOF": 618.36
+   "EUR": 0.9434,
+   "GHS": 12.02,
+   "XOF": 618.83
   },
-  "fxNote": "EUR/USD : ≈ 1,0608 (ActionForex, 30/12 mi-journée) · USD/GHS : 11,8105 (Bloomberg via GhanaWeb, 29/12 16 h 05) · 1 € = 655,957 F CFA"
+  "fxNote": "EUR/USD : ≈ 1,060 (FXStreet, 31/12 00 h 42 UTC) · USD/GHS : 12,02 (Banque du Ghana via 3News, 30/12) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
    "icon": "🏦",
-   "title": "La Fed devrait encore relever ses taux en janvier",
-   "text": "Après la hausse du 9 décembre (4–4,25 %), le marché voit environ 82 % de chances d'un nouveau tour de vis le 27 janvier. Des taux plus élevés rendent l'or, qui ne verse aucun intérêt, moins attractif. Le compte rendu de la Fed paraît ce mercredi 30 décembre à 19 h GMT.",
+   "title": "La Fed prévoit encore des hausses de taux en 2027",
+   "text": "Selon le compte rendu de la réunion de décembre publié le 30, presque tous les responsables de la Fed jugent de nouvelles hausses nécessaires en 2027, et certains n'excluent pas des pas d'un demi-point. Le marché voyait environ 85 % de chances d'une hausse en janvier. Des taux plus élevés rendent l'or, qui ne verse aucun intérêt, moins attractif.",
    "src": [
     [
-     "FXStreet (30/12)",
-     "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733"
+     "Axios (30/12)",
+     "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
     ],
     [
-     "Admirals (28/12)",
-     "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+     "FXStreet (31/12)",
+     "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
     ]
    ]
   },
   {
-   "icon": "📉",
-   "title": "Vers 3 525 $ mercredi soir, en route vers la pire année depuis 2013",
-   "text": "Selon MetalCharts, l'or a clôturé mardi 29 décembre à 3 542,38 $ l'once (−1,35 %). Après un léger rebond le matin (≈ 3 550 $ selon RTTNews), FXStreet le donnait vers 3 525 $ mercredi en fin d'après-midi (≈ −0,45 %). Le métal s'achemine vers une perte proche de 17 % sur 2026. Plus bas sur 52 semaines en clôture : 3 520,57 $.",
+   "icon": "📈",
+   "title": "Rebond vers 3 575 $ le 31 décembre, après un plus bas d'un mois",
+   "text": "Selon MetalCharts, l'or a clôturé le 30 décembre à 3 521,12 $ l'once (−0,6 %). Jeudi, il est tombé près de 3 500 $, au plus bas depuis le 25 novembre, puis est remonté vers 3 575 $ (+1,5 %) quand le dollar a marqué une pause, d'après FXStreet. Sur 2026, la baisse avoisine 18 %, la plus forte depuis 2013.",
    "src": [
     [
      "MetalCharts",
-     "https://metalcharts.org/xauusd-historical-data/2026"
+     "https://metalcharts.org/xauusd-historical-data"
     ],
     [
-     "FXStreet (30/12)",
-     "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733"
-    ],
-    [
-     "RTTNews (30/12)",
-     "https://www.rttnews.com/story.aspx?Id=3726037"
+     "FXStreet (31/12)",
+     "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
     ]
    ]
   },
   {
    "icon": "💵",
-   "title": "Dollar proche de 107 et taux longs au-dessus de 5 %",
-   "text": "Comme l'or se négocie en dollars, un billet vert fort le rend plus cher pour les acheteurs étrangers. Mercredi, l'indice du dollar approchait 107 et le rendement américain à 10 ans tournait autour de 5,07 %. L'euro est tombé vers 1,061 $.",
+   "title": "Dollar au plus haut depuis 21 mois et taux longs au-dessus de 5 %",
+   "text": "L'indice du dollar se tenait juste au-dessus de 107 et le rendement américain à 10 ans dépassait 5 %, selon FXStreet. Comme l'or se négocie en dollars, un billet vert fort le rend plus cher pour les autres acheteurs. L'euro est tombé vers 1,06 $, son plus bas de l'année.",
    "src": [
     [
-     "ActionForex (30/12)",
-     "https://www.actionforex.com/action-insight/market-overview/665456-yen-jumps-on-intervention-nerves-oil-slides-and-dollar-holds-firm-ahead-of-fed-minutes/"
+     "FXStreet (31/12)",
+     "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
     ],
     [
-     "FXStreet (30/12)",
-     "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733"
+     "FXStreet – euro (31/12)",
+     "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
     ]
    ]
   },
   {
    "icon": "🌍",
-   "title": "Banques centrales et géopolitique, soutiens de fond",
-   "text": "Le scénario 2027 du World Gold Council, cité par VuFine, suppose des risques géopolitiques élevés et des achats des banques centrales supérieurs à leur moyenne décennale d'environ 700 tonnes par an.",
+   "title": "Tensions au Moyen-Orient, soutien ponctuel",
+   "text": "FXStreet mentionne d'éventuelles nouvelles frappes américaines contre l'Iran, des attaques de pétroliers près du détroit d'Ormuz et des combats entre Houthis et Arabie saoudite. Ces tensions profitent pour l'instant surtout au dollar comme valeur refuge. Le scénario 2027 du World Gold Council, cité par VuFine, suppose des achats des banques centrales au-dessus de leur moyenne d'environ 700 tonnes par an.",
    "src": [
+    [
+     "FXStreet (31/12)",
+     "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
+    ],
     [
      "VuFine (28/12)",
      "https://vufine.com/gold-price-today-december-28-2026/"
@@ -925,15 +965,15 @@
   {
    "icon": "💱",
    "title": "GoldBod, principal fournisseur de dollars aux banques",
-   "text": "Depuis octobre, GoldBod a remplacé les enchères de devises de la Banque du Ghana. En décembre, il avait déjà vendu 370 millions de dollars aux banques au 9 décembre pour soutenir le cédi, qui s'échangeait à 12,035 GH¢ pour 1 $ le 24 décembre.",
+   "text": "GoldBod vend aux banques, via sa plateforme GoFX, les dollars tirés de l'or artisanal, en principe le mardi et le jeudi. L'or a rapporté 20,92 milliards de dollars de janvier à octobre, 69 % des exportations de biens. Malgré ces ventes, le dollar a bondi de 11,76 à 12,02 GH¢ le 30 décembre, selon la Banque du Ghana.",
    "src": [
+    [
+     "3News (30/12)",
+     "https://3news.com/business/economy/dollar-biggest-rise-since-january-2023-cedi"
+    ],
     [
      "3News (09/12)",
      "https://3news.com/business/goldbod-120m-dollar-sales-banks-cedi"
-    ],
-    [
-     "Pulse Ghana (24/12)",
-     "https://www.pulse.com.gh/story/ghana-cedi-dollar-rate-bog-december-24-2026122409201723466"
     ]
    ]
   },
@@ -959,40 +999,44 @@
    "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
-   "Reuters via Ghanamma (28/12)",
-   "https://www.ghanamma.com/2026/12/28/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-2/"
+   "FXStreet – or (31/12)",
+   "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
   ],
   [
-   "VuFine (28/12)",
-   "https://vufine.com/gold-price-today-december-28-2026/"
+   "FXStreet – analyse (31/12)",
+   "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
+  ],
+  [
+   "USAGOLD – contrôle de la clôture",
+   "https://usagold.com/daily-gold-price-history"
+  ],
+  [
+   "Axios – compte rendu de la Fed (30/12)",
+   "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
+  ],
+  [
+   "FXStreet – euro (31/12)",
+   "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
+  ],
+  [
+   "3News – taux Banque du Ghana (30/12)",
+   "https://3news.com/business/economy/dollar-biggest-rise-since-january-2023-cedi"
   ],
   [
    "GhanaWeb – or et réserves (18/12)",
    "https://www.ghanaweb.com/GhanaHomePage/business/Gold-has-carried-Ghana-through-the-oil-shock-the-harder-test-begins-now-2066607"
   ],
   [
-   "3News – ventes de dollars de GoldBod",
-   "https://3news.com/business/goldbod-120m-dollar-sales-banks-cedi"
-  ],
-  [
    "Citi Newsroom – orpaillage",
    "https://www.citinewsroom.com/2026/12/ghana-earns-billions-from-gold-it-spends-pesewas-on-the-damage/"
   ],
   [
+   "VuFine (28/12)",
+   "https://vufine.com/gold-price-today-december-28-2026/"
+  ],
+  [
    "Banque du Ghana – taux interbancaires",
    "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
-  ],
-  [
-   "FXStreet – or (30/12)",
-   "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733"
-  ],
-  [
-   "ActionForex – dollar, euro (30/12)",
-   "https://www.actionforex.com/action-insight/market-overview/665456-yen-jumps-on-intervention-nerves-oil-slides-and-dollar-holds-firm-ahead-of-fed-minutes/"
-  ],
-  [
-   "GhanaWeb – cédi (30/12)",
-   "https://www.ghanaweb.com/GhanaHomePage/business/Ghana-cedi-records-biggest-daily-gain-in-four-months-as-GoldBod-increases-dollar-sales-2068114"
   ]
  ],
  "coinPremiums": {
