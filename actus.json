@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T06:49:43",
+ "updatedAt": "2026-12-31T18:47:11",
  "news": [
   {
    "id": "cac40-bilan-2026",
@@ -93,31 +93,51 @@
    ]
   },
   {
-   "id": "cedi-chute-30-dec",
+   "id": "cedi-fin-2026-12-03",
    "zone": "ghana",
    "cat": "Cédi",
-   "date": "2026-12-30",
-   "title": "Cédi : le dollar bondit de 26 pesewas à 12,02 GH¢, plus forte hausse en un jour depuis janvier 2023",
-   "summary": "Au lendemain de son meilleur jour depuis août, le cédi a rechuté mercredi : la Banque du Ghana affichait 12,02 GH¢ pour 1 $, soit une baisse d'environ 13,1 % du cédi depuis janvier.",
-   "details": "Selon le taux de référence de la Banque du Ghana relayé par 3News, le dollar est passé de 11,76 GH¢ mardi 29 décembre à 12,02 GH¢ mercredi 30, une hausse de 26,4 pesewas. L'euro est monté à 12,74 GH¢ et la livre à 15,27 GH¢. Dans les banques, le dollar se vendait entre 12,10 et 12,30 GH¢. Le cédi a perdu 13,1 % face au dollar depuis le début de l'année. Le 2 janvier, l'État doit rembourser une échéance d'eurobond de 590 millions de dollars ; le ministre des Finances avait annoncé en novembre vouloir la régler d'avance, ce qui n'est pas confirmé par les articles consultés.",
+   "date": "2026-12-31",
+   "title": "Le cédi termine 2026 à environ 12,03 GH¢ pour 1 $ sur le marché interbancaire",
+   "summary": "Le dernier jour de l'année, le dollar valait environ 12,03 GH¢ entre banques et 12,64 GH¢ dans les bureaux de change, sous l'effet de la demande saisonnière.",
+   "details": "D'après Citi Newsroom, l'euro s'échangeait vers 12,74 GH¢ et la livre vers 15,28 GH¢ sur le marché interbancaire le 31 décembre ; en bureau de change, il fallait environ 13,70 GH¢ pour 1 € et 16,35 GH¢ pour 1 £. La pression vient des paiements de fin d'année, des importateurs qui règlent leurs factures et des voyages des ménages. La Banque du Ghana intervient pour fournir des dollars au marché. Le cédi avait fini 2025 à 10,45 GH¢ pour 1 $.",
    "figures": [
-    "1 $ = 12,02 GH¢ (BoG, 30/12) contre 11,76 GH¢ le 29/12",
-    "1 € = 12,74 GH¢ (BoG, 30/12)",
-    "Cédi : −13,1 % face au dollar depuis janvier",
-    "Eurobond de 590 M$ à rembourser le 2 janvier 2027"
+    "Interbancaire : ≈ 12,03 GH¢ / $ ; 12,74 GH¢ / €",
+    "Bureaux de change : ≈ 12,64 GH¢ / $ ; 13,70 GH¢ / €",
+    "Fin 2025 : 10,45 GH¢ / $"
    ],
    "sources": [
     {
-     "label": "3News (30/12/2026)",
-     "url": "https://3news.com/business/economy/dollar-biggest-rise-since-january-2023-cedi"
+     "label": "Citi Newsroom (31/12/2026)",
+     "url": "https://www.citinewsroom.com/2026/12/cedi-ends-2026-at-gh%C2%A212-03-to-dollar-on-interbank-market-as-seasonal-demand-persists/"
     },
     {
-     "label": "3News – hausse du 29/12 (30/12/2026)",
-     "url": "https://3news.com/business/ghana-cedi-rises-1-5-percent-goldbod-increases"
+     "label": "YEN.com.gh (24/09/2026)",
+     "url": "https://yen.com.gh/business-economy/money/312496-ghana-cedi-depreciation-widens-95-dollar-2026/"
+    }
+   ]
+  },
+  {
+   "id": "gh-bilan-2026-fondamentaux",
+   "zone": "ghana",
+   "cat": "Conjoncture",
+   "date": "2026-12-31",
+   "title": "Bilan 2026 : inflation à 5,4 %, croissance de 6,9 %, mais réserves en baisse",
+   "summary": "Selon le bulletin investisseurs de novembre de la Banque du Ghana, l'inflation est sous la cible et les taux des prêts reculent ; les réserves et la dette évoluent moins bien.",
+   "details": "L'inflation est tombée à 5,4 % en novembre, sous la fourchette cible de 6 à 10 % de la Banque du Ghana. Le PIB a progressé de 6,9 % au 3e trimestre, porté par les services (+9 %). Le taux moyen des prêts bancaires est passé de 20,58 % en janvier à 15,79 % en octobre. En revanche, les réserves brutes ont reculé de 13,8 à 11,9 milliards $ entre fin 2025 et octobre (4,4 mois d'importations), et la dette publique atteint 47,5 % du PIB.",
+   "figures": [
+    "Inflation (nov.) : 5,4 %",
+    "PIB T3 2026 : +6,9 %",
+    "Taux moyen des prêts : 15,79 % (oct.)",
+    "Réserves : 11,9 Md$ (oct.)"
+   ],
+   "sources": [
+    {
+     "label": "Ghana Business News / GNA (31/12/2026)",
+     "url": "https://www.ghanabusinessnews.com/2026/12/31/ghana-ends-2026-with-stronger-economic-fundamentals/"
     },
     {
-     "label": "News Ghana (18/12/2026)",
-     "url": "https://newsghana.com.gh/ghana-eurobond-bill-january-2027/"
+     "label": "3News",
+     "url": "https://3news.com/business/ghana-economy-grows-q3-2026"
     }
    ]
   },
@@ -186,27 +206,6 @@
    ]
   },
   {
-   "id": "gh-factures-electricite-eau",
-   "zone": "ghana",
-   "cat": "Prix",
-   "date": "2026-12-25",
-   "title": "Électricité : en janvier 2027, la facture des ménages sera environ 38 % au-dessus de mai 2025",
-   "summary": "Avec la hausse de 3,80 % prévue au 1er janvier, l'électricité aura nettement augmenté en moins de deux ans, malgré une inflation tombée à 5,4 %.",
-   "details": "Une tribune publiée sur GhanaWeb retrace les décisions tarifaires du régulateur PURC depuis mai 2025 : +14,75 % en mai 2025, +9,86 % en janvier 2026, une baisse en avril 2026, puis +3,49 % en juillet. Les hausses annoncées pour le 1er janvier 2027 sont de 3,80 % pour l'électricité et 2,35 % pour l'eau. Selon l'auteur, la facture d'électricité des ménages sera alors environ 38 % au-dessus de son niveau d'avant mai 2025, et celle d'eau environ 21 % au-dessus. L'inflation, elle, est tombée à 5,4 % en novembre.",
-   "figures": [
-    "1er janvier 2027 : électricité +3,80 %, eau +2,35 %",
-    "Électricité : ≈ +38 % vs avant mai 2025",
-    "Eau : ≈ +21 %",
-    "Inflation de novembre : 5,4 %"
-   ],
-   "sources": [
-    {
-     "label": "GhanaWeb – tribune (25/12)",
-     "url": "https://ghanaweb.com/GhanaHomePage/features/The-economy-is-good-so-why-are-our-bills-going-up-2067533"
-    }
-   ]
-  },
-  {
    "id": "gh-goldbod-prix-fetes",
    "zone": "ghana",
    "cat": "Or / GoldBod",
@@ -245,27 +244,6 @@
    ]
   },
   {
-   "id": "ng-bourse-naira-noel",
-   "zone": "afrique",
-   "cat": "Nigeria",
-   "date": "2026-12-28",
-   "title": "Nigeria : la Bourse de Lagos rebondit avant Noël, le naira se raffermit à 1 396,50 ₦ pour 1 $",
-   "summary": "L'indice NGX gagne 3,59 % sur la semaine écourtée et met fin à cinq semaines de baisse ; il reste en hausse de plus de 50 % depuis janvier.",
-   "details": "Sur les quatre séances jusqu'au 24 décembre, l'indice NGX All Share a progressé de 3,59 %, à 233 915,52 points. Il recule encore de 4,72 % sur décembre mais affiche +50,32 % depuis le début de l'année. Le naira a clôturé la veille de Noël à 1 396,50 ₦ pour un dollar sur le marché officiel (+0,26 %, deuxième hausse d'affilée) et autour de 1 500 ₦ dans les bureaux de change. L'indice de confiance des entreprises de la banque centrale est monté à 11,6 en décembre, contre 8,5.",
-   "figures": [
-    "NGX : 233 915,52 pts (+3,59 % sur la semaine)",
-    "NGX depuis janvier : +50,32 %",
-    "Naira officiel : 1 396,50 ₦/$",
-    "Bureaux de change : 1 500 ₦/$"
-   ],
-   "sources": [
-    {
-     "label": "Proshare (28/12)",
-     "url": "https://www.proshare.co/articles/nigeria-in-1min-economic-business-and-financial-market-headlines-281226"
-    }
-   ]
-  },
-  {
    "id": "sn-ci-ecart-taux-uemoa",
    "zone": "afrique",
    "cat": "UEMOA",
@@ -290,26 +268,30 @@
    "zone": "monde",
    "cat": "Or",
    "date": "2026-12-31",
-   "title": "Or : rebond vers 3 575 $ le dernier jour de 2026, après un plus bas d'un mois près de 3 500 $",
-   "summary": "L'once a touché les environs de 3 500 $ jeudi en Asie avant de remonter de plus de 1 %. Sur l'année, la baisse atteint environ 18 %, la pire depuis 2013.",
-   "details": "Selon MetalCharts, l'or a clôturé mercredi 30 décembre à 3 521,12 $ l'once (−0,6 %), après le compte rendu de la Fed. Jeudi matin, il est tombé près de 3 500 $, son plus bas depuis le 25 novembre, puis a rebondi vers 3 575 $ quand le dollar a marqué une pause, dans des volumes de fin d'année réduits, d'après FXStreet. L'once a perdu environ 18 % sur 2026 et reste près de 40 % sous son record de janvier.",
+   "title": "Or : l'once finit 2026 vers 3 570 $, en baisse d'environ 18 % sur l'année",
+   "summary": "Après un plus bas d'un mois près de 3 500 $, l'or a regagné plus de 1 % jeudi. 2026 reste sa pire année depuis 2013.",
+   "details": "Selon MetalCharts, l'or avait clôturé mercredi 30 décembre à 3 521,12 $ l'once, au lendemain du compte rendu de la Fed. Jeudi, il a rebondi : Kitco l'affichait vers 3 571 $ à 16 h 23 UTC, en hausse de 1,3 %. Sur un an, le recul avoisine 18 % (Yahoo Finance donne 4 320 $ il y a un an), sa plus forte baisse annuelle depuis 2013. En cause : deux hausses de taux de la Fed en 2026, d'autres annoncées pour 2027, et un dollar plus fort.",
    "figures": [
     "Clôture du 30/12 : 3 521,12 $ (MetalCharts)",
-    "31/12 au matin : ≈ 3 575 $ (+1,5 %)",
+    "31/12, 16 h 23 UTC : ≈ 3 571 $ (+1,3 %, Kitco)",
     "2026 : ≈ −18 %, pire année depuis 2013"
    ],
    "sources": [
     {
      "label": "MetalCharts",
-     "url": "https://metalcharts.org/xauusd-historical-data"
+     "url": "https://metalcharts.org/xauusd-historical-data/2026"
     },
     {
-     "label": "FXStreet (31/12/2026)",
-     "url": "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
+     "label": "Kitco (31/12/2026)",
+     "url": "https://www.kitco.com/price/precious-metals"
     },
     {
-     "label": "FXStreet – analyse (31/12/2026)",
-     "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
+     "label": "Yahoo Finance (31/12/2026)",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html"
+    },
+    {
+     "label": "NationPress (31/12/2026)",
+     "url": "https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes"
     }
    ]
   },
@@ -456,7 +438,7 @@
  ],
  "gold": {
   "asOf": "2026-12-31",
-  "spot": 3574.76,
+  "spot": 3571.9,
   "prevClose": 3521.12,
   "weekAgo": 3636.86,
   "monthAgo": 3630.81,
@@ -872,10 +854,10 @@
   ],
   "fx": {
    "EUR": 0.9434,
-   "GHS": 12.02,
+   "GHS": 12.03,
    "XOF": 618.83
   },
-  "fxNote": "EUR/USD : ≈ 1,060 (FXStreet, 31/12 00 h 42 UTC) · USD/GHS : 12,02 (Banque du Ghana via 3News, 30/12) · 1 € = 655,957 F CFA"
+  "fxNote": "EUR/USD : ≈ 1,060 (FXStreet, 31/12 00 h 42 UTC) · USD/GHS : 12,03 (interbancaire, Citi Newsroom, 31/12) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
@@ -1019,10 +1001,6 @@
    "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
   ],
   [
-   "3News – taux Banque du Ghana (30/12)",
-   "https://3news.com/business/economy/dollar-biggest-rise-since-january-2023-cedi"
-  ],
-  [
    "GhanaWeb – or et réserves (18/12)",
    "https://www.ghanaweb.com/GhanaHomePage/business/Gold-has-carried-Ghana-through-the-oil-shock-the-harder-test-begins-now-2066607"
   ],
@@ -1031,12 +1009,16 @@
    "https://www.citinewsroom.com/2026/12/ghana-earns-billions-from-gold-it-spends-pesewas-on-the-damage/"
   ],
   [
-   "VuFine (28/12)",
-   "https://vufine.com/gold-price-today-december-28-2026/"
-  ],
-  [
    "Banque du Ghana – taux interbancaires",
    "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
+  ],
+  [
+   "Kitco – cours spot (31/12)",
+   "https://www.kitco.com/price/precious-metals"
+  ],
+  [
+   "Citi Newsroom – cédi (31/12)",
+   "https://www.citinewsroom.com/2026/12/cedi-ends-2026-at-gh%C2%A212-03-to-dollar-on-interbank-market-as-seasonal-demand-persists/"
   ]
  ],
  "coinPremiums": {
