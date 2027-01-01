@@ -1,6 +1,31 @@
 {
- "updatedAt": "2026-12-31T18:47:11",
+ "updatedAt": "2027-01-01T06:48:39",
  "news": [
+  {
+   "id": "fr-1er-janvier-2027-changements",
+   "zone": "france",
+   "cat": "Consommation",
+   "date": "2026-12-31",
+   "title": "1er janvier 2027 : timbre à 1,67 €, Navigo plus cher, taxe attentat relevée et nouvelles règles sur les loyers impayés",
+   "summary": "Le Nouvel An apporte une série de hausses de tarifs (courrier, transports franciliens, assurance, tabac) et plusieurs changements pour les salariés, retraités et locataires.",
+   "details": "La lettre verte passe de 1,52 € à 1,67 € et la lettre recommandée de 6,11 € à 6,47 €. En Île-de-France, les tarifs augmentent de 2,8 % en moyenne : le passe Navigo mensuel coûte 93,40 € et le ticket 2,60 €. La contribution « attentat » prélevée sur chaque contrat d'assurance de biens grimpe de 6,50 € à 8,50 € par an. Pour les locataires touchant une aide au logement, l'impayé n'est constaté qu'au-delà de 450 € de dette ou de trois mois sans paiement, et l'aide est maintenue. Le Livret A reste rémunéré à 1,7 % au moins jusqu'au 31 janvier.",
+   "figures": [
+    "Lettre verte : 1,67 € (contre 1,52 €)",
+    "Navigo mois : 93,40 € (+2,8 % en moyenne)",
+    "Taxe attentat : 8,50 € par contrat (contre 6,50 €)",
+    "Livret A : 1,7 % jusqu'au 31 janvier"
+   ],
+   "sources": [
+    {
+     "label": "Selectra (31/12/2026)",
+     "url": "https://selectra.info/finance/actualites/marche/1er-janvier-2027-ce-qui-change-argent-liste"
+    },
+    {
+     "label": "Ouest-France (21/12/2026)",
+     "url": "https://www.ouest-france.fr/economie/consommation/hausse-du-prix-des-assurances-malus-ecologique-prix-du-timbre-loyers-impayes-quest-ce-qui-change-a-partir-du-1er-janvier-cb440a5c-f7c1-11f1-a42a-9e0dd52ecb90"
+    }
+   ]
+  },
   {
    "id": "cac40-bilan-2026",
    "zone": "france",
@@ -72,27 +97,6 @@
    ]
   },
   {
-   "id": "fr-1er-janvier-2027-hausses",
-   "zone": "france",
-   "cat": "Consommation",
-   "date": "2026-12-21",
-   "title": "1er janvier 2027 : timbre, gaz et assurances augmentent, le malus auto se durcit",
-   "summary": "Plusieurs hausses de prix entrent en vigueur au Nouvel An : timbres, prix repère du gaz, primes d'assurance, et un malus écologique plus sévère.",
-   "details": "Le prix repère du gaz progresse de 3,9 %, soit environ 12 € de plus par facture en moyenne pour les contrats indexés. Les primes d'assurance santé, habitation et auto augmentent de 3 à 7 %. Le timbre vert passe de 1,52 € à 1,67 € et les colis augmentent de 4,1 % en moyenne. Pour les voitures neuves, le malus écologique démarre à 103 g de CO2/km au lieu de 108, avec un plafond porté à 90 000 €. Les titres-restaurant restent utilisables en supermarché, dans la limite de 25 € par jour.",
-   "figures": [
-    "Gaz (prix repère) : +3,9 %",
-    "Assurances : +3 à +7 %",
-    "Timbre vert : 1,67 € (contre 1,52 €)",
-    "Malus : dès 103 g CO2/km, plafond 90 000 €"
-   ],
-   "sources": [
-    {
-     "label": "Ouest-France (21/12)",
-     "url": "https://www.ouest-france.fr/economie/consommation/hausse-du-prix-des-assurances-malus-ecologique-prix-du-timbre-loyers-impayes-quest-ce-qui-change-a-partir-du-1er-janvier-cb440a5c-f7c1-11f1-a42a-9e0dd52ecb90"
-    }
-   ]
-  },
-  {
    "id": "cedi-fin-2026-12-03",
    "zone": "ghana",
    "cat": "Cédi",
@@ -142,41 +146,26 @@
    ]
   },
   {
-   "id": "gh-banques-creances-douteuses",
+   "id": "gh-carburants-prix-plancher",
    "zone": "ghana",
-   "cat": "Banques",
-   "date": "2026-12-28",
-   "title": "Banques ghanéennes : les créances douteuses tombent à 13,1 % des prêts",
-   "summary": "Selon le bulletin aux investisseurs de la Banque du Ghana, le secteur bancaire se renforce : moins de prêts non remboursés, plus de dépôts et des taux de crédit en baisse.",
-   "details": "Fin octobre 2026, la part des prêts non performants est descendue à 13,1 %, contre 19,5 % un an plus tôt ; hors catégorie « pertes », elle n'est que de 3,3 %. Le ratio de solvabilité atteint 18,5 %, au-dessus du minimum réglementaire de 13 %. L'actif total des banques s'élève à 512,9 milliards de GH¢ (+21,2 % sur un an), les dépôts progressent de 22,5 % et les prêts de 36,7 %. Le taux débiteur moyen est tombé à 15,79 % en octobre, et le taux de référence du Ghana est à 8,77 % en décembre. Une échéance d'eurobond de 590 millions de dollars tombe en janvier 2027.",
+   "cat": "Carburants",
+   "date": "2026-12-30",
+   "title": "Carburants : prix planchers en baisse du 1er au 15 janvier, diesel −5,2 %",
+   "summary": "L'autorité pétrolière NPA abaisse les prix minimums du diesel et de l'essence pour la première quinzaine de janvier ; le gaz de cuisine ne bouge pas.",
+   "details": "Le prix plancher du diesel recule de 83 pesewas, à 15,14 GH¢ le litre, et celui de l'essence de 20 pesewas, à 12,24 GH¢. Le GPL reste à 13,07 GH¢ le kilo. Il s'agit de prix minimums de vente, pas des prix à la pompe. Selon le directeur de la NPA cité par Benin Web TV, sans la faiblesse du cédi, la baisse aurait pu atteindre environ 7 %. Prochaine révision le 16 janvier.",
    "figures": [
-    "Prêts non performants : 13,1 % (19,5 % un an avant)",
-    "Solvabilité : 18,5 % (minimum 13 %)",
-    "Taux débiteur moyen : 15,79 % en octobre",
-    "Taux de référence du Ghana : 8,77 % en décembre"
+    "Diesel : 15,14 GH¢/l (−5,2 %)",
+    "Essence : 12,24 GH¢/l (−1,6 %)",
+    "GPL : 13,07 GH¢/kg (inchangé)"
    ],
    "sources": [
     {
-     "label": "MyJoyOnline (28/12)",
-     "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/"
-    }
-   ]
-  },
-  {
-   "id": "gh-cacao-90-pourcent-cours",
-   "zone": "ghana",
-   "cat": "Cacao",
-   "date": "2026-12-28",
-   "title": "Cacao : la chute des cours mondiaux, « plus gros choc économique » de 2026 pour le gouvernement",
-   "summary": "Le ministre de la Communication reconnaît que la baisse des prix du cacao a forcé une révision du prix payé aux planteurs, désormais fixé à 90 % du cours mondial.",
-   "details": "Invité d'une émission télévisée, le ministre chargé de la Communication gouvernementale, Felix Kwakye Ofosu, a qualifié l'effondrement des prix mondiaux du cacao de plus gros choc économique subi par le gouvernement cette année. Il explique que le prix au producteur fixé en début de campagne a été maintenu jusqu'à ce que la baisse rende une révision inévitable, sur la base de modèles présentés par le ministre des Finances et le directeur du COCOBOD. Les planteurs recevront désormais 90 % du cours mondial en vigueur. Il a reconnu une décision difficile.",
-   "figures": [
-    "Prix aux planteurs : 90 % du cours mondial"
-   ],
-   "sources": [
+     "label": "The Rio Times (30/12/2026)",
+     "url": "https://www.riotimesonline.com/ghana-npa-cuts-fuel-price-floor-january-2027-window/"
+    },
     {
-     "label": "Citi Newsroom (28/12)",
-     "url": "https://www.citinewsroom.com/2026/12/cocoa-price-slump-biggest-shock-to-government-in-2026-kwakye-ofosu/"
+     "label": "Benin Web TV (30/12/2026)",
+     "url": "https://beninwebtv.com/ghana-cedi-baisse-prix-diesel-janvier-2027/"
     }
    ]
   },
@@ -225,6 +214,30 @@
    ]
   },
   {
+   "id": "gh-electricite-eau-janvier",
+   "zone": "ghana",
+   "cat": "Prix",
+   "date": "2026-12-22",
+   "title": "Électricité +3,80 % et eau +2,35 % dès le 1er janvier, surtout à cause du cédi",
+   "summary": "Le régulateur PURC relève les tarifs de l'électricité et de l'eau pour le premier trimestre 2027, en invoquant d'abord la baisse du cédi face au dollar.",
+   "details": "Les nouveaux tarifs s'appliquent depuis le 1er janvier 2027 et valent pour le premier trimestre. Pour ses calculs, la PURC a retenu un taux de 11,976 GH¢ pour 1 $, contre 11,5646 lors de l'ajustement précédent, soit une dépréciation de 3,56 %. Selon The Rio Times, le change explique environ 89 % de l'écart de coûts à couvrir dans l'électricité (environ 206 millions de GH¢ sur 230). Pour l'eau, le change pèse 55 % et le coût de l'électricité 40 %.",
+   "figures": [
+    "Électricité : +3,80 % · Eau : +2,35 %",
+    "Taux retenu : 11,976 GH¢/$ (contre 11,5646)",
+    "Change ≈ 89 % de l'écart de coûts de l'électricité"
+   ],
+   "sources": [
+    {
+     "label": "The Chronicle (22/12/2026)",
+     "url": "https://thechronicle.com.gh/electricity-water-tariffs-go-up-in-january-2027/"
+    },
+    {
+     "label": "The Rio Times (22/12/2026)",
+     "url": "https://www.riotimesonline.com/ghana-purc-cedi-drives-january-electricity-tariff-rise"
+    }
+   ]
+  },
+  {
    "id": "naira-fin-2026",
    "zone": "afrique",
    "cat": "Nigeria",
@@ -240,6 +253,26 @@
     {
      "label": "Legit.ng (30/12/2026)",
      "url": "https://legit.ng/business-economy/economy/1749305-naira-posts-gains-list-performing-african-currencies-2026-emerges"
+    }
+   ]
+  },
+  {
+   "id": "ng-entreprises-optimistes-2027",
+   "zone": "afrique",
+   "cat": "Nigeria",
+   "date": "2026-12-30",
+   "title": "Nigeria : les entreprises s'attendent à plus d'activité en 2027, mais pas encore à embaucher",
+   "summary": "L'enquête de la Banque centrale du Nigeria montre une confiance en hausse en décembre, avec des intentions d'embauche encore négatives pour janvier.",
+   "details": "Menée du 7 au 11 décembre auprès de 1 900 entreprises, l'enquête de la CBN donne un indice d'activité attendue de 26,8 points pour janvier, 30,9 à trois mois et 36,2 à six mois. La confiance générale progresse à 11,6 points, contre 8,5 en novembre. En revanche, l'indice de l'emploi est de −4,2 points pour janvier et ne redevient positif qu'à plus long terme. Le secteur électricité, gaz et eau est le plus optimiste.",
+   "figures": [
+    "Activité attendue : 26,8 pts (janvier), 36,2 pts (6 mois)",
+    "Confiance des entreprises : 11,6 pts (8,5 en novembre)",
+    "Emploi : −4,2 pts en janvier"
+   ],
+   "sources": [
+    {
+     "label": "Afreeque (30/12/2026)",
+     "url": "https://afreeque.com/fr/news/les-entreprises-nigerianes-anticipent-une-hausse-de-leur-activite-en-2027"
     }
    ]
   },
@@ -264,17 +297,17 @@
    ]
   },
   {
-   "id": "or-rebond-31-dec",
+   "id": "or-bilan-2026",
    "zone": "monde",
    "cat": "Or",
    "date": "2026-12-31",
-   "title": "Or : l'once finit 2026 vers 3 570 $, en baisse d'environ 18 % sur l'année",
-   "summary": "Après un plus bas d'un mois près de 3 500 $, l'or a regagné plus de 1 % jeudi. 2026 reste sa pire année depuis 2013.",
-   "details": "Selon MetalCharts, l'or avait clôturé mercredi 30 décembre à 3 521,12 $ l'once, au lendemain du compte rendu de la Fed. Jeudi, il a rebondi : Kitco l'affichait vers 3 571 $ à 16 h 23 UTC, en hausse de 1,3 %. Sur un an, le recul avoisine 18 % (Yahoo Finance donne 4 320 $ il y a un an), sa plus forte baisse annuelle depuis 2013. En cause : deux hausses de taux de la Fed en 2026, d'autres annoncées pour 2027, et un dollar plus fort.",
+   "title": "Or : l'once clôture 2026 à 3 576,69 $, en baisse d'environ 17 % sur l'année",
+   "summary": "Rebond de 1,6 % le dernier jour de l'année, mais 2026 reste la pire année de l'or depuis 2013, plombée par les hausses de taux de la Fed et un dollar fort.",
+   "details": "Selon MetalCharts, l'or a clôturé le 31 décembre à 3 576,69 $ l'once, contre 3 521,12 $ la veille. The Rio Times relève une hausse de 1,59 % à 3 577 $, portée par des achats à bon compte et un regain de tensions au Moyen-Orient. Le contrat à terme Comex a fini à 3 596,70 $, soit −17,14 % sur l'année selon El Fondo. Le métal reste loin de son sommet de fin janvier. Les marchés sont fermés ce 1er janvier.",
    "figures": [
-    "Clôture du 30/12 : 3 521,12 $ (MetalCharts)",
-    "31/12, 16 h 23 UTC : ≈ 3 571 $ (+1,3 %, Kitco)",
-    "2026 : ≈ −18 %, pire année depuis 2013"
+    "Clôture du 31/12 : 3 576,69 $ (+1,6 %, MetalCharts)",
+    "2026 : ≈ −17 %, pire année depuis 2013",
+    "Comex février : 3 596,70 $ (−17,14 % sur l'année)"
    ],
    "sources": [
     {
@@ -282,40 +315,60 @@
      "url": "https://metalcharts.org/xauusd-historical-data/2026"
     },
     {
-     "label": "Kitco (31/12/2026)",
-     "url": "https://www.kitco.com/price/precious-metals"
+     "label": "The Rio Times (31/12/2026)",
+     "url": "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/"
     },
     {
-     "label": "Yahoo Finance (31/12/2026)",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html"
-    },
-    {
-     "label": "NationPress (31/12/2026)",
-     "url": "https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes"
+     "label": "El Fondo (01/01/2027)",
+     "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
     }
    ]
   },
   {
-   "id": "euro-dollar-1-06",
+   "id": "euro-dollar-fin-2026",
    "zone": "monde",
    "cat": "Changes",
    "date": "2026-12-31",
-   "title": "L'euro stagne vers 1,06 $, au plus bas de 2026, après le compte rendu de la Fed",
-   "summary": "La perspective de nouvelles hausses de taux américaines soutient le dollar ; l'euro finit sa pire année depuis 2015, en baisse d'environ 9,5 %.",
-   "details": "L'euro est tombé mercredi vers 1,062 $, un nouveau plus bas pour 2026, puis se stabilisait autour de 1,060 $ jeudi matin en Asie, selon FXStreet. La BCE a pourtant relevé son taux de dépôt à 2,75 % en décembre, mais la Fed paraît plus déterminée à monter ses taux. Pour un épargnant en zone euro ou en zone franc CFA, un euro faible renchérit les achats en dollars, comme l'or ou le pétrole.",
+   "title": "L'euro finit 2026 vers 1,0585 $, sa pire année depuis 2015",
+   "summary": "Le taux de référence de la BCE du 31 décembre fixe l'euro à 1,0585 $. La monnaie unique a perdu près de 10 % face au dollar en un an.",
+   "details": "La BCE a publié un taux de référence de 1,0585 $ pour 1 € le 31 décembre. La veille, l'euro était tombé à 1,0606 $, au plus bas depuis environ 22 mois, selon Demócrata. Sur l'année, la baisse avoisine 9,6 %, la plus forte depuis 2015, et l'euro est plus de 12 % sous son sommet du 27 janvier (1,2075 $). Des analystes cités estiment que la BCE a fini de monter ses taux alors que la Fed devrait encore les relever en 2027. Un euro faible renchérit les achats en dollars, comme l'or ou le pétrole, pour la zone euro et la zone franc CFA.",
    "figures": [
-    "EUR/USD ≈ 1,060 le 31/12 au matin",
-    "Euro ≈ −9,5 % face au dollar en 2026",
-    "Taux de dépôt de la BCE : 2,75 %"
+    "Référence BCE 31/12 : 1 € = 1,0585 $",
+    "Euro ≈ −9,6 % face au dollar en 2026",
+    "Sommet 2026 : 1,2075 $ (27 janvier)"
    ],
    "sources": [
     {
-     "label": "FXStreet (31/12/2026)",
-     "url": "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
+     "label": "BCE (31/12/2026)",
+     "url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
     },
     {
-     "label": "Admirals (30/12/2026)",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/eur-usd-2026-low-fomc-minutes"
+     "label": "Demócrata (30/12/2026)",
+     "url": "https://www.democrata.es/en/economy/the-dollar-reaches-its-highest-level-in-22-months-against-the-euro-at-the-close-of-2026/"
+    }
+   ]
+  },
+  {
+   "id": "petrole-flambee-31-dec",
+   "zone": "monde",
+   "cat": "Pétrole",
+   "date": "2026-12-31",
+   "title": "Pétrole : bond de 6 % le 31 décembre sur fond de menaces de frappes contre l'Iran",
+   "summary": "Le Brent a dépassé 89 $ le baril le dernier jour de l'année. Il termine 2026 sur sa plus forte hausse annuelle depuis 2021, autour de +43 à +47 %.",
+   "details": "Selon Mansfield Energy, le Brent gagnait 6,1 % à 89,46 $ et le WTI 6,2 % à 81,12 $ jeudi matin (heure de New York). En cause : des informations du New York Times sur de possibles nouvelles frappes américaines contre l'Iran, des pétroliers touchés par des mines dans le détroit d'Ormuz et des attaques houthies contre l'Arabie saoudite. La faible activité des fêtes a amplifié le mouvement. Pour 2027, la plupart des prévisionnistes anticipent toutefois des prix plus bas et un excédent d'offre : l'EIA table sur un Brent moyen d'environ 85 $.",
+   "figures": [
+    "Brent : 89,46 $ (+6,1 %) · WTI : 81,12 $ (+6,2 %) le 31/12 au matin",
+    "2026 : Brent ≈ +43 à +47 %",
+    "Prévision EIA 2027 : Brent ≈ 85 $ en moyenne"
+   ],
+   "sources": [
+    {
+     "label": "Mansfield Energy (31/12/2026)",
+     "url": "https://mansfield.energy/2026/12/31/oil-prices-jump-6-on-the-final-day-of-2026/"
+    },
+    {
+     "label": "Eastern Herald (31/12/2026)",
+     "url": "https://easternherald.com/2026/12/31/oil-ends-2026-with-its-biggest-annual-gain-in-five-years-as-traders-brace-for-a-2027-glut/"
     }
    ]
   },
@@ -344,30 +397,6 @@
     {
      "label": "FXStreet – or (31/12/2026)",
      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
-    }
-   ]
-  },
-  {
-   "id": "petrole-brent-87-dollars",
-   "zone": "monde",
-   "cat": "Pétrole",
-   "date": "2026-12-30",
-   "title": "Pétrole : le Brent chute de 2,6 % à 87 $ après une hausse surprise des stocks américains",
-   "summary": "Le Brent a clôturé mercredi à 87,03 $ le baril et le WTI à 76,36 $. Malgré ce recul, le Brent gagne encore environ 43 % sur 2026.",
-   "details": "Les stocks commerciaux de brut aux États-Unis ont augmenté de 5 millions de barils la semaine du 25 décembre, alors que les analystes attendaient une baisse, selon l'agence américaine EIA citée par Reuters. Cette nouvelle a pesé davantage que les attaques revendiquées par les Houthis contre des installations saoudiennes. Le Brent a perdu 2,34 $ et le WTI 2,57 $. Les deux références restent en route vers leur plus forte hausse annuelle depuis 2021, après la flambée liée à la guerre contre l'Iran. Des analystes anticipent une offre supérieure à la demande en 2027.",
-   "figures": [
-    "Brent : 87,03 $ (−2,6 %) · WTI : 76,36 $ (−3,3 %) le 30/12",
-    "Stocks US : +5 millions de barils, à 428,3 millions",
-    "2026 : Brent ≈ +43 %, WTI ≈ +33 %"
-   ],
-   "sources": [
-    {
-     "label": "Reuters via The Nation (30/12/2026)",
-     "url": "https://www.nationthailand.com/news/world/40075254"
-    },
-    {
-     "label": "Invezz (30/12/2026)",
-     "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
     }
    ]
   },
@@ -437,8 +466,8 @@
   }
  ],
  "gold": {
-  "asOf": "2026-12-31",
-  "spot": 3571.9,
+  "asOf": "2027-01-01",
+  "spot": 3576.69,
   "prevClose": 3521.12,
   "weekAgo": 3636.86,
   "monthAgo": 3630.81,
@@ -846,6 +875,10 @@
    [
     "2026-12-30",
     3521.12
+   ],
+   [
+    "2026-12-31",
+    3576.69
    ]
   ],
   "dailySource": [
@@ -853,11 +886,11 @@
    "https://metalcharts.org/xauusd-historical-data/2026"
   ],
   "fx": {
-   "EUR": 0.9434,
+   "EUR": 0.9447,
    "GHS": 12.03,
-   "XOF": 618.83
+   "XOF": 619.7
   },
-  "fxNote": "EUR/USD : ≈ 1,060 (FXStreet, 31/12 00 h 42 UTC) · USD/GHS : 12,03 (interbancaire, Citi Newsroom, 31/12) · 1 € = 655,957 F CFA"
+  "fxNote": "EUR/USD : 1,0585 (taux de référence BCE, 31/12/2026) · USD/GHS : 12,03 (interbancaire, Citi Newsroom, 31/12) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
@@ -877,16 +910,20 @@
   },
   {
    "icon": "📈",
-   "title": "Rebond vers 3 575 $ le 31 décembre, après un plus bas d'un mois",
-   "text": "Selon MetalCharts, l'or a clôturé le 30 décembre à 3 521,12 $ l'once (−0,6 %). Jeudi, il est tombé près de 3 500 $, au plus bas depuis le 25 novembre, puis est remonté vers 3 575 $ (+1,5 %) quand le dollar a marqué une pause, d'après FXStreet. Sur 2026, la baisse avoisine 18 %, la plus forte depuis 2013.",
+   "title": "Clôture 2026 à 3 576,69 $ après un rebond de 1,6 % le 31 décembre",
+   "text": "Selon MetalCharts, l'or a fini l'année à 3 576,69 $ l'once, après un plus bas d'un mois à 3 521,12 $ le 30 décembre. The Rio Times attribue le rebond à des achats à bon compte et à la fermeture de positions vendeuses. Sur 2026, la baisse avoisine 17 %, la plus forte depuis 2013. Les marchés sont fermés le 1er janvier.",
    "src": [
     [
      "MetalCharts",
-     "https://metalcharts.org/xauusd-historical-data"
+     "https://metalcharts.org/xauusd-historical-data/2026"
     ],
     [
-     "FXStreet (31/12)",
-     "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
+     "The Rio Times (31/12)",
+     "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/"
+    ],
+    [
+     "El Fondo (01/01)",
+     "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
     ]
    ]
   },
@@ -981,10 +1018,6 @@
    "https://metalcharts.org/xauusd-historical-data/2025"
   ],
   [
-   "FXStreet – or (31/12)",
-   "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
-  ],
-  [
    "FXStreet – analyse (31/12)",
    "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
   ],
@@ -995,10 +1028,6 @@
   [
    "Axios – compte rendu de la Fed (30/12)",
    "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
-  ],
-  [
-   "FXStreet – euro (31/12)",
-   "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
   ],
   [
    "GhanaWeb – or et réserves (18/12)",
@@ -1013,12 +1042,20 @@
    "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
   ],
   [
-   "Kitco – cours spot (31/12)",
-   "https://www.kitco.com/price/precious-metals"
-  ],
-  [
    "Citi Newsroom – cédi (31/12)",
    "https://www.citinewsroom.com/2026/12/cedi-ends-2026-at-gh%C2%A212-03-to-dollar-on-interbank-market-as-seasonal-demand-persists/"
+  ],
+  [
+   "The Rio Times – or (31/12)",
+   "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/"
+  ],
+  [
+   "El Fondo – bilan 2026",
+   "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
+  ],
+  [
+   "BCE – taux de référence (31/12)",
+   "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
   ]
  ],
  "coinPremiums": {
