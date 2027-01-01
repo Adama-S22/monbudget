@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:48:39",
+ "updatedAt": "2027-01-01T18:42:01",
  "news": [
   {
    "id": "fr-1er-janvier-2027-changements",
@@ -51,6 +51,31 @@
    ]
   },
   {
+   "id": "france-janvier-2027-retraites-gaz",
+   "zone": "france",
+   "cat": "Pouvoir d'achat",
+   "date": "2026-12-28",
+   "title": "Janvier 2027 : retraites de base +1,8 %, prix repère du gaz +3,9 % et chèque énergie envoyé dès le 14",
+   "summary": "Depuis le 1er janvier, les pensions de base sont revalorisées de 1,8 % tandis que le prix repère du gaz passe à 214,37 €/MWh.",
+   "details": "Le gel partiel des retraites évoqué un temps n'a finalement pas été retenu : les pensions de base augmentent de 1,8 % au 1er janvier. Côté énergie, le prix repère du gaz grimpe de 206,26 à 214,37 €/MWh, soit environ 12 € TTC de plus par facture en moyenne ; les contrats à prix fixe ne bougent pas. Le chèque énergie commencera à être envoyé le 14 janvier. Le malus automobile se déclenche désormais dès 103 g de CO2/km, avec un plafond porté à 90 000 €. Le tabac augmente aussi, jusqu'à 1,40 € par paquet selon les marques.",
+   "figures": [
+    "Retraites de base : +1,8 % au 1er janvier",
+    "Prix repère du gaz : 214,37 €/MWh (+3,9 %)",
+    "Malus CO2 : dès 103 g/km, plafond 90 000 €",
+    "Chèque énergie : envoi à partir du 14 janvier"
+   ],
+   "sources": [
+    {
+     "label": "Moneyvox (22/12/2026)",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
+    },
+    {
+     "label": "Économie Matin (28/12/2026)",
+     "url": "https://www.economiematin.fr/janvier-2027-impots-retraites-chomage-gaz"
+    }
+   ]
+  },
+  {
    "id": "fr-budget-2027-conseil-constit",
    "zone": "france",
    "cat": "Budget",
@@ -72,27 +97,6 @@
     {
      "label": "Légifiscal (18/12)",
      "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
-    }
-   ]
-  },
-  {
-   "id": "fr-smic-pass-2027",
-   "zone": "france",
-   "cat": "Salaires",
-   "date": "2026-12-21",
-   "title": "Paie 2027 : Smic à 12,51 € brut de l'heure et plafond de la Sécu relevé à 4 075 €",
-   "summary": "Le Smic a été revalorisé de 1,6 % au 1er décembre 2026. Au 1er janvier, le plafond mensuel de la Sécurité sociale passe de 4 005 € à 4 075 €.",
-   "details": "Depuis le 1er décembre 2026, le Smic horaire brut s'élève à 12,51 €, contre 12,31 € auparavant, soit 1 897,35 € brut par mois pour 35 heures. Au 21 décembre, aucune nouvelle revalorisation n'était annoncée pour le 1er janvier 2027. Le plafond de la Sécurité sociale, qui sert à calculer plusieurs cotisations et prestations, passe à 4 075 € par mois et 224 € par jour en 2027. Le plafond journalier d'utilisation des titres-restaurant reste à 25 €.",
-   "figures": [
-    "Smic : 12,51 € brut/heure (+1,6 %)",
-    "Smic mensuel brut : 1 897,35 €",
-    "Plafond Sécu 2027 : 4 075 €/mois",
-    "Titres-restaurant : 25 €/jour"
-   ],
-   "sources": [
-    {
-     "label": "RH Mag (21/12)",
-     "url": "https://rhmag.fr/2026/12/21/ce-qui-change-au-1er-janvier-2027/"
     }
    ]
   },
@@ -170,6 +174,27 @@
    ]
   },
   {
+   "id": "ghana-janvier-2027-depots-tva-numerique",
+   "zone": "ghana",
+   "cat": "Réformes",
+   "date": "2026-12-30",
+   "title": "Ghana, 1er janvier : garantie des dépôts doublée, TVA sur les services numériques étrangers, électricité +3,80 %",
+   "summary": "Plusieurs mesures entrent en vigueur en janvier : protection des dépôts bancaires portée à 12 500 GH¢, taxe de 20 % sur les services numériques étrangers et hausse des tarifs d'eau et d'électricité.",
+   "details": "La garantie des dépôts bancaires passe de 6 250 à 12 500 GH¢ par déposant ; celle des caisses d'épargne, microfinances et banques rurales monte de 1 250 à 5 000 GH¢, et les soldes mobile money sont couverts jusqu'à 2 000 GH¢. La GRA prélève désormais 20 % (TVA, NHIL et GETFund) au moment du paiement des services numériques étrangers, et en attend au moins 2,5 milliards de GH¢ la première année. L'électricité augmente de 3,80 % et l'eau de 2,35 %. La carte Ghana est acceptée comme document de voyage aux frontières de la CEDEAO, sauf pour le Mali, le Burkina Faso et le Niger. Les allocations du service national passent à 1 200 GH¢ par mois.",
+   "figures": [
+    "Garantie des dépôts bancaires : 12 500 GH¢ (contre 6 250)",
+    "Services numériques étrangers : 20 % prélevés au paiement",
+    "Électricité +3,80 %, eau +2,35 %",
+    "Allocation du service national : 1 200 GH¢/mois"
+   ],
+   "sources": [
+    {
+     "label": "MyJoyOnline (30/12/2026)",
+     "url": "https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/"
+    }
+   ]
+  },
+  {
    "id": "gh-salaire-minimum-2027-tuc",
    "zone": "ghana",
    "cat": "Salaires",
@@ -210,30 +235,6 @@
     {
      "label": "Citi Newsroom (22/12)",
      "url": "https://www.citinewsroom.com/2026/12/goldbod-adjusts-gold-pricing-schedule-for-christmas-new-year-holidays/"
-    }
-   ]
-  },
-  {
-   "id": "gh-electricite-eau-janvier",
-   "zone": "ghana",
-   "cat": "Prix",
-   "date": "2026-12-22",
-   "title": "Électricité +3,80 % et eau +2,35 % dès le 1er janvier, surtout à cause du cédi",
-   "summary": "Le régulateur PURC relève les tarifs de l'électricité et de l'eau pour le premier trimestre 2027, en invoquant d'abord la baisse du cédi face au dollar.",
-   "details": "Les nouveaux tarifs s'appliquent depuis le 1er janvier 2027 et valent pour le premier trimestre. Pour ses calculs, la PURC a retenu un taux de 11,976 GH¢ pour 1 $, contre 11,5646 lors de l'ajustement précédent, soit une dépréciation de 3,56 %. Selon The Rio Times, le change explique environ 89 % de l'écart de coûts à couvrir dans l'électricité (environ 206 millions de GH¢ sur 230). Pour l'eau, le change pèse 55 % et le coût de l'électricité 40 %.",
-   "figures": [
-    "Électricité : +3,80 % · Eau : +2,35 %",
-    "Taux retenu : 11,976 GH¢/$ (contre 11,5646)",
-    "Change ≈ 89 % de l'écart de coûts de l'électricité"
-   ],
-   "sources": [
-    {
-     "label": "The Chronicle (22/12/2026)",
-     "url": "https://thechronicle.com.gh/electricity-water-tariffs-go-up-in-january-2027/"
-    },
-    {
-     "label": "The Rio Times (22/12/2026)",
-     "url": "https://www.riotimesonline.com/ghana-purc-cedi-drives-january-electricity-tariff-rise"
     }
    ]
   },
