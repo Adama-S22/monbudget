@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:42:01",
+ "updatedAt": "2027-01-02T06:58:00",
  "news": [
   {
    "id": "fr-1er-janvier-2027-changements",
@@ -101,51 +101,48 @@
    ]
   },
   {
-   "id": "cedi-fin-2026-12-03",
+   "id": "cedi-bog-taux-fin-2026",
    "zone": "ghana",
    "cat": "Cédi",
-   "date": "2026-12-31",
-   "title": "Le cédi termine 2026 à environ 12,03 GH¢ pour 1 $ sur le marché interbancaire",
-   "summary": "Le dernier jour de l'année, le dollar valait environ 12,03 GH¢ entre banques et 12,64 GH¢ dans les bureaux de change, sous l'effet de la demande saisonnière.",
-   "details": "D'après Citi Newsroom, l'euro s'échangeait vers 12,74 GH¢ et la livre vers 15,28 GH¢ sur le marché interbancaire le 31 décembre ; en bureau de change, il fallait environ 13,70 GH¢ pour 1 € et 16,35 GH¢ pour 1 £. La pression vient des paiements de fin d'année, des importateurs qui règlent leurs factures et des voyages des ménages. La Banque du Ghana intervient pour fournir des dollars au marché. Le cédi avait fini 2025 à 10,45 GH¢ pour 1 $.",
+   "date": "2027-01-01",
+   "title": "Banque du Ghana : le taux officiel de fin 2026 révisé de 11,85 à 11,60 GH¢ pour 1 $ du jour au lendemain",
+   "summary": "Le taux de référence du 31 décembre affiché par la Banque du Ghana est passé dans la nuit de 11,85 à 11,6030 GH¢ pour 1 $, sans explication publique ; la baisse du cédi sur 2026 ressort ainsi à 9,9 % au lieu de 11,8 %.",
+   "details": "Selon 3News, le site de la banque centrale indiquait encore 11,85 GH¢ le soir du 31 décembre, puis 11,6030 GH¢ le lendemain matin. L'euro a été ramené de 12,50 à 12,24 GH¢ et la livre de 15,03 à 14,72 GH¢. Ce taux est une moyenne pondérée des transactions déclarées par les banques avant 15h30. Le député NPP Gideon Boako demande qui a validé ce changement. Au guichet, les banques vendaient le dollar entre 12,10 et 12,50 GH¢ le 31 décembre. Le prochain taux officiel est attendu le lundi 4 janvier.",
    "figures": [
-    "Interbancaire : ≈ 12,03 GH¢ / $ ; 12,74 GH¢ / €",
-    "Bureaux de change : ≈ 12,64 GH¢ / $ ; 13,70 GH¢ / €",
-    "Fin 2025 : 10,45 GH¢ / $"
+    "Taux BoG 31/12 : 11,6030 GH¢ / $ (contre 11,85 affiché la veille au soir)",
+    "Euro : 12,2420 GH¢ · Livre : 14,7167 GH¢",
+    "Cédi sur 2026 : −9,9 % face au dollar (fin 2025 : 10,45)",
+    "Guichets bancaires (31/12) : 12,10 à 12,50 GH¢ / $"
    ],
    "sources": [
     {
-     "label": "Citi Newsroom (31/12/2026)",
-     "url": "https://www.citinewsroom.com/2026/12/cedi-ends-2026-at-gh%C2%A212-03-to-dollar-on-interbank-market-as-seasonal-demand-persists/"
+     "label": "3News (01/01/2027)",
+     "url": "https://3news.com/business/economy/bank-of-ghana-changes-last-dollar-rate-2026"
     },
     {
-     "label": "YEN.com.gh (24/09/2026)",
-     "url": "https://yen.com.gh/business-economy/money/312496-ghana-cedi-depreciation-widens-95-dollar-2026/"
+     "label": "Ghanamma / NewsGhana (01/01/2027)",
+     "url": "https://www.ghanamma.com/2027/01/01/bank-of-ghana-lists-gh%C2%A211-6030-year-end-dollar-rate/"
     }
    ]
   },
   {
-   "id": "gh-bilan-2026-fondamentaux",
+   "id": "gh-pied-bilan-2026",
    "zone": "ghana",
    "cat": "Conjoncture",
-   "date": "2026-12-31",
-   "title": "Bilan 2026 : inflation à 5,4 %, croissance de 6,9 %, mais réserves en baisse",
-   "summary": "Selon le bulletin investisseurs de novembre de la Banque du Ghana, l'inflation est sous la cible et les taux des prêts reculent ; les réserves et la dette évoluent moins bien.",
-   "details": "L'inflation est tombée à 5,4 % en novembre, sous la fourchette cible de 6 à 10 % de la Banque du Ghana. Le PIB a progressé de 6,9 % au 3e trimestre, porté par les services (+9 %). Le taux moyen des prêts bancaires est passé de 20,58 % en janvier à 15,79 % en octobre. En revanche, les réserves brutes ont reculé de 13,8 à 11,9 milliards $ entre fin 2025 et octobre (4,4 mois d'importations), et la dette publique atteint 47,5 % du PIB.",
+   "date": "2027-01-01",
+   "title": "Bilan 2026 : stabilité retrouvée selon le think-tank PIED, qui réclame une hausse du niveau de vie en 2027",
+   "summary": "Pour le PIED, les grands équilibres du Ghana sont rétablis (inflation 5,4 %, taux directeur 11 %), mais l'État doit maintenant traduire ces progrès dans le quotidien des ménages.",
+   "details": "Son économiste en chef, Daniel Ameteye Amin-Prempeh, juge l'année 2026 bonne sur le plan macroéconomique et salue l'appui du FMI. Il rappelle que l'inflation est tombée à 5,4 % en novembre, que le taux directeur a été abaissé à 11 % et que le taux moyen des prêts est passé d'environ 22,2 % à 15,8 % en un an. La croissance a atteint 6,4 % en moyenne sur neuf mois, mais l'agriculture a ralenti à 3,8 % au 3e trimestre. Il appelle à investir dans la mécanisation, le stockage et la transformation agricoles. Le budget 2027 prévoit 389,2 milliards GH¢ de dépenses, sans nouvel impôt.",
    "figures": [
-    "Inflation (nov.) : 5,4 %",
-    "PIB T3 2026 : +6,9 %",
-    "Taux moyen des prêts : 15,79 % (oct.)",
-    "Réserves : 11,9 Md$ (oct.)"
+    "Inflation (nov. 2026) : 5,4 % · taux directeur : 11 %",
+    "Taux moyen des prêts : ≈ 15,8 % (oct.), contre 22,2 % un an plus tôt",
+    "Croissance : 6,4 % en moyenne sur 9 mois",
+    "Dette publique : 47,5 % du PIB (fin oct.)"
    ],
    "sources": [
     {
-     "label": "Ghana Business News / GNA (31/12/2026)",
-     "url": "https://www.ghanabusinessnews.com/2026/12/31/ghana-ends-2026-with-stronger-economic-fundamentals/"
-    },
-    {
-     "label": "3News",
-     "url": "https://3news.com/business/ghana-economy-grows-q3-2026"
+     "label": "Ghana Business News / GNA (01/01/2027)",
+     "url": "https://www.ghanabusinessnews.com/2027/01/01/ghanas-2026-macro-stability-good-government-must-improve-living-standards-pied/"
     }
    ]
   },
@@ -298,6 +295,30 @@
    ]
   },
   {
+   "id": "cedeao-eco-2027-2030",
+   "zone": "afrique",
+   "cat": "CEDEAO",
+   "date": "2026-12-15",
+   "title": "CEDEAO : l'ECO n'a plus de date fixe, lancement progressif visé entre 2027 et 2030",
+   "summary": "Au sommet d'Abuja du 13 décembre, les chefs d'État ont pris note d'un calendrier 2027-2030 pour la monnaie unique, au lieu d'un lancement en 2027 comme prévu depuis 2021.",
+   "details": "Le pacte de 2021 prévoyait une convergence de 2022 à 2026, puis une phase de stabilité dès le 1er janvier 2027. Le communiqué final défend désormais une approche graduelle fondée sur la convergence macroéconomique, alors que les seuils (inflation de 5 % et déficit de 3 %) ne sont pas respectés en moyenne. Le même sommet prévoit que la carte d'identité biométrique CEDEAO soit acceptée à toutes les frontières à partir du 1er janvier 2027. Le prochain sommet ordinaire se tiendra au Sénégal.",
+   "figures": [
+    "Calendrier de l'ECO : 2027-2030, sans date unique",
+    "Seuils visés : inflation 5 %, déficit budgétaire 3 %",
+    "Carte biométrique CEDEAO : acceptée aux frontières dès le 01/01/2027"
+   ],
+   "sources": [
+    {
+     "label": "Oeil d'Afrique (14/12/2026)",
+     "url": "https://oeildafrique.com/2026/12/14/cedeao-eco-agenda-2030-abuja/"
+    },
+    {
+     "label": "Les Faits d'Ici (15/12/2026)",
+     "url": "https://lesfaitsdici.com/sommet-abuja-2027-heure-de-verite-cedeao/"
+    }
+   ]
+  },
+  {
    "id": "or-bilan-2026",
    "zone": "monde",
    "cat": "Or",
@@ -426,26 +447,6 @@
    ]
   },
   {
-   "id": "noel-commerces-volumes-baisse",
-   "zone": "conso",
-   "cat": "Commerce",
-   "date": "2026-12-23",
-   "title": "Noël 2026 : ventes en grande distribution en baisse de 3,5 % en volume avant les fêtes",
-   "summary": "Le rebond de fin d'année n'est pas venu dans les magasins : la dernière enquête Circana avant Noël montre un net recul des ventes.",
-   "details": "Selon Circana, les ventes ont reculé de 3,5 % en volume et de 3,9 % en valeur lors de la dernière semaine mesurée avant Noël, après une petite hausse début décembre. Les produits frais coûtaient 9,5 % de plus en novembre qu'un an plus tôt. CCI France estime que les commerçants ont perdu 40 % de leur chiffre d'affaires le 19 décembre, jour de mobilisation contre la vie chère. En Auvergne-Rhône-Alpes, les ménages prévoyaient 549 € de budget pour les fêtes, plus qu'en 2025 mais moins qu'en 2024.",
-   "figures": [
-    "Ventes : −3,5 % en volume, −3,9 % en valeur",
-    "Produits frais : +9,5 % sur un an",
-    "19 décembre : −40 % de chiffre d'affaires (CCI)"
-   ],
-   "sources": [
-    {
-     "label": "Acteur éco (23/12)",
-     "url": "https://acteureco.fr/consommation-baisse-noel-2026-commerces-auvergne-rhone-alpes/"
-    }
-   ]
-  },
-  {
    "id": "soldes-hiver-2027",
    "zone": "conso",
    "cat": "Soldes",
@@ -468,8 +469,8 @@
  ],
  "gold": {
   "asOf": "2027-01-01",
-  "spot": 3576.69,
-  "prevClose": 3521.12,
+  "spot": 3575.88,
+  "prevClose": 3576.69,
   "weekAgo": 3636.86,
   "monthAgo": 3630.81,
   "yearAgo": 4311.27,
@@ -888,10 +889,10 @@
   ],
   "fx": {
    "EUR": 0.9447,
-   "GHS": 12.03,
+   "GHS": 11.603,
    "XOF": 619.7
   },
-  "fxNote": "EUR/USD : 1,0585 (taux de référence BCE, 31/12/2026) · USD/GHS : 12,03 (interbancaire, Citi Newsroom, 31/12) · 1 € = 655,957 F CFA"
+  "fxNote": "EUR/USD : 1,0585 (taux de référence BCE, 31/12/2026) · USD/GHS : 11,6030 (taux interbancaire Banque du Ghana, 31/12/2026, révisé) · 1 € = 655,957 F CFA"
  },
  "goldDrivers": [
   {
@@ -985,11 +986,11 @@
   {
    "icon": "💱",
    "title": "GoldBod, principal fournisseur de dollars aux banques",
-   "text": "GoldBod vend aux banques, via sa plateforme GoFX, les dollars tirés de l'or artisanal, en principe le mardi et le jeudi. L'or a rapporté 20,92 milliards de dollars de janvier à octobre, 69 % des exportations de biens. Malgré ces ventes, le dollar a bondi de 11,76 à 12,02 GH¢ le 30 décembre, selon la Banque du Ghana.",
+   "text": "GoldBod vend aux banques, via sa plateforme GoFX, les dollars tirés de l'or artisanal, en principe le mardi et le jeudi. L'or a rapporté 20,92 milliards de dollars de janvier à octobre, 69 % des exportations de biens. Le taux officiel du 31 décembre a été ramené dans la nuit de 11,85 à 11,6030 GH¢ pour 1 $ par la Banque du Ghana, sans explication publique.",
    "src": [
     [
-     "3News (30/12)",
-     "https://3news.com/business/economy/dollar-biggest-rise-since-january-2023-cedi"
+     "3News (01/01/2027)",
+     "https://3news.com/business/economy/bank-of-ghana-changes-last-dollar-rate-2026"
     ],
     [
      "3News (09/12)",
@@ -1043,10 +1044,6 @@
    "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
   ],
   [
-   "Citi Newsroom – cédi (31/12)",
-   "https://www.citinewsroom.com/2026/12/cedi-ends-2026-at-gh%C2%A212-03-to-dollar-on-interbank-market-as-seasonal-demand-persists/"
-  ],
-  [
    "The Rio Times – or (31/12)",
    "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/"
   ],
@@ -1057,6 +1054,10 @@
   [
    "BCE – taux de référence (31/12)",
    "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+  ],
+  [
+   "3News – taux BoG du 31/12 révisé",
+   "https://3news.com/business/economy/bank-of-ghana-changes-last-dollar-rate-2026"
   ]
  ],
  "coinPremiums": {
