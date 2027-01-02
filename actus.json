@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T06:58:00",
+ "updatedAt": "2027-01-02T18:55:00",
  "news": [
   {
    "id": "fr-1er-janvier-2027-changements",
@@ -76,27 +76,27 @@
    ]
   },
   {
-   "id": "fr-budget-2027-conseil-constit",
+   "id": "fr-budget-2027-valide",
    "zone": "france",
    "cat": "Budget",
-   "date": "2026-12-25",
-   "title": "Budget 2027 : adopté le 18 décembre, il attend le feu vert du Conseil constitutionnel",
-   "summary": "Les lois de finances et de financement de la Sécurité sociale pour 2027 sont votées mais pas encore promulguées ; le Conseil constitutionnel doit se prononcer avant la fin de l'année.",
-   "details": "Le Parlement a définitivement adopté le budget de l'État et celui de la Sécurité sociale le 18 décembre au soir, après le rejet des dernières motions de censure liées au 49.3. Les deux textes ont été transmis au Conseil constitutionnel : six saisines visent la loi de finances, dont une du Premier ministre lui-même, surtout pour des dispositions rétroactives, et trois la loi de Sécurité sociale. Pour s'appliquer dès le 1er janvier 2027, la loi de finances doit paraître au Journal officiel avant le 31 décembre. Parmi les mesures contestées : le plafonnement à 1 000 € de l'abattement de 10 % sur les pensions de retraite.",
+   "date": "2026-12-31",
+   "title": "Budget 2027 validé par le Conseil constitutionnel et publié au Journal officiel le 31 décembre",
+   "summary": "Les budgets de l'État et de la Sécurité sociale sont en vigueur dès le 1er janvier, une première depuis la dissolution de 2024 ; seule la « taxe lapin » est censurée.",
+   "details": "Le 30 décembre, le Conseil constitutionnel a validé l'essentiel des deux lois, y compris le plafonnement de l'avantage fiscal sur les indemnités de rupture et la fin anticipée de certains contrats solaires. Il a censuré la pénalité visant les patients qui manquent un rendez-vous médical, jugée trop imprécise. L'abattement de 10 % sur les pensions de retraite est désormais plafonné à 1 000 € par foyer, contre 4 439 € auparavant. Les textes ont paru au Journal officiel le 31 décembre. Le gouvernement vise un déficit public de 5 % du PIB en 2027, contre 5,4 % attendu en 2026.",
    "figures": [
-    "Adoption définitive : 18 décembre 2026",
-    "Saisines : 6 (budget de l'État) et 3 (Sécurité sociale)",
-    "Publication nécessaire avant le 31 décembre",
-    "Abattement retraites plafonné à 1 000 €"
+    "Décision du Conseil constitutionnel : 30/12/2026 · JO : 31/12/2026",
+    "Abattement retraites : plafond 1 000 € (contre 4 439 €)",
+    "Indemnités de rupture : ≈ 800 M€ de recettes attendues en 2027",
+    "Déficit visé : 5 % du PIB en 2027 (5,4 % en 2026)"
    ],
    "sources": [
     {
-     "label": "Stéphane Larue (25/12)",
-     "url": "https://stephanelarue.com/budget-2027-au-25-decembre-aucune-des-deux-lois-n-est-encore-en-vigueur/"
+     "label": "LCP (30/12/2026)",
+     "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
     },
     {
-     "label": "Légifiscal (18/12)",
-     "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
+     "label": "MoneyVox (31/12/2026)",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111939/budget-2027-toutes-les-mesures-officialisees-au-journal-officiel"
     }
    ]
   },
@@ -217,21 +217,27 @@
    ]
   },
   {
-   "id": "gh-goldbod-prix-fetes",
+   "id": "gh-eurobond-590m-janvier",
    "zone": "ghana",
-   "cat": "Or / GoldBod",
-   "date": "2026-12-22",
-   "title": "GoldBod : un prix de l'or unique pour le 31 décembre et le 1er janvier, retour à la normale le 4 janvier",
-   "summary": "L'agence ghanéenne de l'or a fixé un calendrier spécial pour les fêtes : certains prix publiés le matin s'appliquent sur plusieurs jours.",
-   "details": "Selon Citi Newsroom, GoldBod a annoncé que le prix du matin publié le 24 décembre servait aussi pour les achats du 25 et du lundi 28 décembre. Le prix du matin du 31 décembre vaudra également pour le 1er janvier 2027. La publication habituelle de deux prix par jour, matin et après-midi, reprendra le lundi 4 janvier. Les acheteurs sont invités à se référer à ces prix de référence plutôt que d'attendre une mise à jour quotidienne pendant ces dates.",
+   "cat": "Dette",
+   "date": "2027-01-02",
+   "title": "Dette : une échéance d'eurobond de 590 millions $ tombe ce 2 janvier",
+   "summary": "L'État avait prévu de la régler avant le 31 décembre grâce à un fonds d'amortissement en dollars ; aucune confirmation officielle du paiement n'avait été relevée le 2 janvier au matin.",
+   "details": "Cette échéance représente environ 7 milliards de GH¢. Le fonds d'amortissement en dollars contenait environ 480 millions $ le 11 novembre, avec un objectif d'environ 600 millions $ en décembre. Selon NewsGhana, le paiement de 709 millions $ qui circule en ligne date de décembre 2025 et ne concerne pas cette échéance. D'autres remboursements suivent en 2027 : 40,1 milliards de GH¢ d'obligations intérieures le 16 février et 580 millions $ d'eurobond le 2 juillet. Les réserves brutes s'élevaient à 11,9 milliards $ fin octobre, soit 4,4 mois d'importations.",
    "figures": [
-    "Prix du 31/12 valable aussi le 01/01/2027",
-    "Reprise des prix matin et après-midi : 04/01/2027"
+    "Eurobond dû le 02/01/2027 : 590 M$ (≈ 7 Md GH¢)",
+    "Fonds d'amortissement $ : ≈ 480 M$ au 11/11",
+    "Obligations intérieures dues le 16/02 : 40,1 Md GH¢",
+    "Réserves brutes fin oct. : 11,9 Md$ (4,4 mois d'importations)"
    ],
    "sources": [
     {
-     "label": "Citi Newsroom (22/12)",
-     "url": "https://www.citinewsroom.com/2026/12/goldbod-adjusts-gold-pricing-schedule-for-christmas-new-year-holidays/"
+     "label": "NewsGhana (mis à jour le 02/01/2027)",
+     "url": "https://newsghana.com.gh/ghana-eurobond-bill-january-2027/"
+    },
+    {
+     "label": "GhanaWeb (29/12/2026)",
+     "url": "https://www.ghanaweb.com/wap/article.php?ID=2067944"
     }
    ]
   },
@@ -295,26 +301,27 @@
    ]
   },
   {
-   "id": "cedeao-eco-2027-2030",
+   "id": "ng-cbn-perspectives-2027",
    "zone": "afrique",
-   "cat": "CEDEAO",
-   "date": "2026-12-15",
-   "title": "CEDEAO : l'ECO n'a plus de date fixe, lancement progressif visé entre 2027 et 2030",
-   "summary": "Au sommet d'Abuja du 13 décembre, les chefs d'État ont pris note d'un calendrier 2027-2030 pour la monnaie unique, au lieu d'un lancement en 2027 comme prévu depuis 2021.",
-   "details": "Le pacte de 2021 prévoyait une convergence de 2022 à 2026, puis une phase de stabilité dès le 1er janvier 2027. Le communiqué final défend désormais une approche graduelle fondée sur la convergence macroéconomique, alors que les seuils (inflation de 5 % et déficit de 3 %) ne sont pas respectés en moyenne. Le même sommet prévoit que la carte d'identité biométrique CEDEAO soit acceptée à toutes les frontières à partir du 1er janvier 2027. Le prochain sommet ordinaire se tiendra au Sénégal.",
+   "cat": "Nigeria",
+   "date": "2026-12-30",
+   "title": "Nigeria : la banque centrale prévoit 5,13 % de croissance et une inflation moyenne de 12,64 % en 2027",
+   "summary": "Dans ses perspectives pour 2027, la CBN table sur une accélération de l'activité et un nouveau recul de l'inflation, mais cite les dépenses électorales parmi les risques.",
+   "details": "La croissance passerait de 4,63 % estimés en 2026 à 5,13 % en 2027, et l'inflation moyenne de 15,25 % à 12,64 %. Le scénario repose sur un baril à 84 $, un naira à 1 320 pour 1 $ et une production de pétrole de 1,72 million de barils par jour. Le déficit fédéral est estimé à 22 550 milliards de nairas, environ 3,2 % du PIB, financé surtout par l'emprunt. La banque centrale cite comme risques les dépenses de campagne électorale, l'insécurité dans les zones agricoles, la météo et la volatilité du pétrole.",
    "figures": [
-    "Calendrier de l'ECO : 2027-2030, sans date unique",
-    "Seuils visés : inflation 5 %, déficit budgétaire 3 %",
-    "Carte biométrique CEDEAO : acceptée aux frontières dès le 01/01/2027"
+    "Croissance 2027 : 5,13 % (4,63 % en 2026)",
+    "Inflation moyenne 2027 : 12,64 % (15,25 % en 2026)",
+    "Hypothèses : baril 84 $, 1 320 ₦ pour 1 $",
+    "Déficit : 22 550 Md ₦ (≈ 3,2 % du PIB)"
    ],
    "sources": [
     {
-     "label": "Oeil d'Afrique (14/12/2026)",
-     "url": "https://oeildafrique.com/2026/12/14/cedeao-eco-agenda-2030-abuja/"
+     "label": "Reuters via TimesLIVE (30/12/2026)",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-30-nigerias-central-bank-expects-economy-to-grow-by-513-in-2027/"
     },
     {
-     "label": "Les Faits d'Ici (15/12/2026)",
-     "url": "https://lesfaitsdici.com/sommet-abuja-2027-heure-de-verite-cedeao/"
+     "label": "Arise News (31/12/2026)",
+     "url": "https://arise.tv/cbn-projects-5-13-growth-12-64-inflation-n22-55trn-deficit-for-2027"
     }
    ]
   },
@@ -376,12 +383,12 @@
    "cat": "Pétrole",
    "date": "2026-12-31",
    "title": "Pétrole : bond de 6 % le 31 décembre sur fond de menaces de frappes contre l'Iran",
-   "summary": "Le Brent a dépassé 89 $ le baril le dernier jour de l'année. Il termine 2026 sur sa plus forte hausse annuelle depuis 2021, autour de +43 à +47 %.",
-   "details": "Selon Mansfield Energy, le Brent gagnait 6,1 % à 89,46 $ et le WTI 6,2 % à 81,12 $ jeudi matin (heure de New York). En cause : des informations du New York Times sur de possibles nouvelles frappes américaines contre l'Iran, des pétroliers touchés par des mines dans le détroit d'Ormuz et des attaques houthies contre l'Arabie saoudite. La faible activité des fêtes a amplifié le mouvement. Pour 2027, la plupart des prévisionnistes anticipent toutefois des prix plus bas et un excédent d'offre : l'EIA table sur un Brent moyen d'environ 85 $.",
+   "summary": "Le Brent a dépassé 89 $ le baril le dernier jour de l'année. Il termine 2026 sur sa plus forte hausse annuelle depuis 2021, autour de +43 à +48 % selon les sources.",
+   "details": "Selon Mansfield Energy, le Brent gagnait 6,1 % à 89,46 $ et le WTI 6,2 % à 81,12 $ jeudi matin (heure de New York). En cause : des informations du New York Times sur de possibles nouvelles frappes américaines contre l'Iran, des pétroliers touchés par des mines dans le détroit d'Ormuz et des attaques houthies contre l'Arabie saoudite. La faible activité des fêtes a amplifié le mouvement. Pour 2027, la plupart des prévisionnistes anticipent toutefois des prix plus bas et un excédent d'offre : l'EIA table sur un Brent moyen d'environ 85 $ et l'AIE sur un surplus mondial d'environ 2,5 millions de barils par jour.",
    "figures": [
     "Brent : 89,46 $ (+6,1 %) · WTI : 81,12 $ (+6,2 %) le 31/12 au matin",
-    "2026 : Brent ≈ +43 à +47 %",
-    "Prévision EIA 2027 : Brent ≈ 85 $ en moyenne"
+    "2026 : Brent ≈ +43 à +48 %, pic à 126,41 $ en avril",
+    "Prévision EIA 2027 : Brent ≈ 85 $ · AIE : surplus ≈ 2,5 Mb/j"
    ],
    "sources": [
     {
@@ -391,6 +398,10 @@
     {
      "label": "Eastern Herald (31/12/2026)",
      "url": "https://easternherald.com/2026/12/31/oil-ends-2026-with-its-biggest-annual-gain-in-five-years-as-traders-brace-for-a-2027-glut/"
+    },
+    {
+     "label": "Energy Connects / Bloomberg (31/12/2026)",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/oil-braces-for-2027-surplus-as-year-ends-on-fresh-iran-threats/"
     }
    ]
   },
